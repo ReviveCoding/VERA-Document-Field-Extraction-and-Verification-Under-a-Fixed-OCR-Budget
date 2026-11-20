@@ -13,6 +13,10 @@ python3 -m unittest discover -s tests -v
 
 These commands run offline using the standard library. The audit verifies the archived measurement files against SHA-256, re-scores the primary field records, reconciles the OCR calls, and checks the independent earlier OCR and follow-up studies against their saved receipts.
 
+## Continuous integration
+
+[VERA CI](https://github.com/ReviveCoding/VERA-Document-Field-Extraction-and-Verification-Under-a-Fixed-OCR-Budget/actions/workflows/ci.yml) runs on pushes to `main`, pull requests and manual dispatch. It checks the archived outputs and regression tests on Python 3.11, 3.12 and 3.13. A separate CPU job runs the pilot integrity suite with the pinned scientific dependencies. Full OCR and model inference can be reproduced separately using the instructions below.
+
 ## Measured results
 
 | Comparison | Cohort | Outcome |
