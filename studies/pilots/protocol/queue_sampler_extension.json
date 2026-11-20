@@ -1,0 +1,5 @@
+{
+  "recorded_utc": "2026-11-20T04:41:52.125845+00:00",
+  "queue": "two-server FIFO, per-job losses from actual disjoint image test, all timings simulated; no human/factory claim",
+  "sampler_audit": "exploratory diagnostic after weak DDIM sample proxy; compare DDPM100 vs DDIM40 using frozen weights, new latent seeds; unequal sampler compute, not primary efficacy evidence"
+}

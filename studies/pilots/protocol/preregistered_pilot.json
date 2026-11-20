@@ -1,0 +1,48 @@
+{
+  "project": "VERA: Verifier-Aware Evidence Recovery and Allocation (working title)",
+  "seeds": [
+    11,
+    23,
+    37,
+    51,
+    71
+  ],
+  "created_before_experiments_utc": "2026-11-20T04:30:43.126576+00:00",
+  "primary_questions": [
+    "Does independent-evidence accounting prevent duplicate-evidence confidence inflation?",
+    "Does recover-then-correct beat direct correction on held-out localization mechanisms?",
+    "Does state alignment transfer when step counts lose meaning?",
+    "Does calibrating on an imperfect judge control true rather than proxy risk?",
+    "Can action-conditional risk reduce errors under a fixed tool budget?",
+    "Do distillation and actual INT8 reduce resource use without unacceptable error?",
+    "Can small conditional diffusion survive post-training quantization?"
+  ],
+  "evaluation_rules": [
+    "Fix splits by original source identity before generating views",
+    "Never use test labels in model, threshold or budget selection",
+    "Preserve negative outcomes and all planned baselines",
+    "Five random seeds for small experiments; uncertainty descriptive, not five independent datasets",
+    "Synthetic results are mechanism checks, not application benchmarks",
+    "Finite-action SFT/DPO/policy gradients are not LLM post-training",
+    "CPU latency is not Apple-device latency or energy",
+    "IID calibration guarantees do not extend automatically to distribution shift",
+    "No publication-first novelty claim without exhaustive literature review"
+  ],
+  "data": {
+    "synthetic": "explicit simulators with hidden truth for scoring only",
+    "real": "sklearn bundled UCI optical digits, 1797 8x8 images; labels and generated structured text only"
+  },
+  "thresholds": {
+    "risk_target": 0.1,
+    "delta": 0.05,
+    "candidate_threshold_count": 21
+  },
+  "unrun_large_scale": [
+    "pretrained VLM fine-tuning",
+    "LLM GRPO/RLVR on long-horizon tasks",
+    "human-rated image generation grading",
+    "natural-image large diffusion PTQ/QAT",
+    "Apple device energy and latency",
+    "actual fraud data and factory production deployment"
+  ]
+}

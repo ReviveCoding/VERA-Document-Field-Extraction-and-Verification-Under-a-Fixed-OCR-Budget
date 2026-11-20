@@ -1,0 +1,93 @@
+[
+  {
+    "id": "L01",
+    "title": "Conformal Thinking: Risk Control for Reasoning on a Compute Budget",
+    "url": "https://machinelearning.apple.com/research/conformal-thinking-risk-control",
+    "use": "Risk/compute stopping already studied; not a novelty claim for VERA.",
+    "access_date_utc": "2026-11-20"
+  },
+  {
+    "id": "L02",
+    "title": "Conformal Risk Control",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/f3549ef9b5ff520a7e41ff3cc306ab2b-Abstract-Conference.html",
+    "use": "Expected monotone loss control; distinguish from conditional binomial accepted-error bounds.",
+    "access_date_utc": "2026-11-20"
+  },
+  {
+    "id": "L03",
+    "title": "Learn then Test",
+    "url": "https://www.gsb.stanford.edu/faculty-research/publications/learn-then-test-calibrating-predictive-algorithms-achieve-risk",
+    "use": "Finite-sample hypothesis-testing risk calibration; our simple finite-threshold CP gate is not a new theorem.",
+    "access_date_utc": "2026-11-20"
+  },
+  {
+    "id": "L04",
+    "title": "RouteLLM",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/5503a7c69d48a2f86fc00b3dc09de686-Abstract-Conference.html",
+    "use": "Learned quality/cost routing is prior art.",
+    "access_date_utc": "2026-11-20"
+  },
+  {
+    "id": "L05",
+    "title": "TIFA",
+    "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Hu_TIFA_Accurate_and_Interpretable_Text-to-Image_Faithfulness_Evaluation_with_Question_Answering_ICCV_2023_paper.html",
+    "use": "Question decomposition for image faithfulness is prior art.",
+    "access_date_utc": "2026-11-20"
+  },
+  {
+    "id": "L06",
+    "title": "VQAScore / GenAI-Bench",
+    "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1435_ECCV_2024_paper.php",
+    "use": "Image-text alignment scoring and compositional benchmark.",
+    "access_date_utc": "2026-11-20"
+  },
+  {
+    "id": "L07",
+    "title": "VLM Judges Can Rank but Cannot Score",
+    "url": "https://arxiv.org/abs/2604.25235",
+    "use": "2026 preprint; scoring uncertainty and annotation quality already studied.",
+    "access_date_utc": "2026-11-20"
+  },
+  {
+    "id": "L08",
+    "title": "Inference-time Unlearning Using Conformal Prediction",
+    "url": "https://arxiv.org/abs/2602.03787",
+    "use": "2026 preprint; approximately-correct verifier feedback with conformal control is adjacent prior art.",
+    "access_date_utc": "2026-11-20"
+  },
+  {
+    "id": "L09",
+    "title": "Q-Diffusion",
+    "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Li_Q-Diffusion_Quantizing_Diffusion_Models_ICCV_2023_paper.html",
+    "use": "Diffusion PTQ including timestep-sensitive calibration already studied.",
+    "access_date_utc": "2026-11-20"
+  },
+  {
+    "id": "L10",
+    "title": "QuEST",
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_QuEST_Low-bit_Diffusion_Model_Quantization_via_Efficient_Selective_Finetuning_ICCV_2025_paper.html",
+    "use": "Selective finetuning for low-bit diffusion already studied.",
+    "access_date_utc": "2026-11-20"
+  },
+  {
+    "id": "L11",
+    "title": "QLIP",
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Lee_Text_Embedding_Knows_How_to_Quantize_Text-Guided_Diffusion_Models_ICCV_2025_paper.html",
+    "use": "Prompt-conditioned diffusion quantization already studied.",
+    "access_date_utc": "2026-11-20"
+  },
+  {
+    "id": "L12",
+    "title": "Direct Preference Optimization",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/a85b405ed65c6477a4fe8302b5e06ce7-Abstract-Conference.html",
+    "use": "DPO is reused baseline, not a new algorithm.",
+    "access_date_utc": "2026-11-20"
+  },
+  {
+    "id": "D01",
+    "title": "scikit-learn optical digits dataset",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html",
+    "use": "1797 8x8 images; original-image disjoint, not writer-disjoint, local microbenchmark only.",
+    "access_date_utc": "2026-11-20"
+  }
+]

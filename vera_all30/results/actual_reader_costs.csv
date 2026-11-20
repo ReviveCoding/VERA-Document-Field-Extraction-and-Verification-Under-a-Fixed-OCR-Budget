@@ -1,0 +1,5 @@
+﻿reader,unique_roi_evaluations,sum_attributed_wall_seconds,inference_batches
+ctc,1519,3.1257140020316,76
+psm6,2442,1904.3882682061667,2442
+psm7,7745,5394.757898899043,7745
+trocr,710,1293.6783671208832,178

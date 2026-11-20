@@ -1,0 +1,101 @@
+id,category,ocr,prediction,gold,method,out,correct
+0,abbreviation,degree Ph.D.,Ph.D.,Ph.D.,raw,Ph.D.,1
+0,abbreviation,degree Ph.D.,Ph.D.,Ph.D.,strip,Ph.D,0
+0,abbreviation,degree Ph.D.,Ph.D.,Ph.D.,acronym,Ph.D.,1
+0,abbreviation,degree Ph.D.,Ph.D.,Ph.D.,evidence,Ph.D.,1
+1,abbreviation,located in U.S.,U.S.,U.S.,raw,U.S.,1
+1,abbreviation,located in U.S.,U.S.,U.S.,strip,U.S,0
+1,abbreviation,located in U.S.,U.S.,U.S.,acronym,U.S.,1
+1,abbreviation,located in U.S.,U.S.,U.S.,evidence,U.S.,1
+2,abbreviation,manufacturer Acme Inc.,Acme Inc.,Acme Inc.,raw,Acme Inc.,1
+2,abbreviation,manufacturer Acme Inc.,Acme Inc.,Acme Inc.,strip,Acme Inc,0
+2,abbreviation,manufacturer Acme Inc.,Acme Inc.,Acme Inc.,acronym,Acme Inc.,1
+2,abbreviation,manufacturer Acme Inc.,Acme Inc.,Acme Inc.,evidence,Acme Inc.,1
+3,abbreviation,John Jr.,John Jr.,John Jr.,raw,John Jr.,1
+3,abbreviation,John Jr.,John Jr.,John Jr.,strip,John Jr,0
+3,abbreviation,John Jr.,John Jr.,John Jr.,acronym,John Jr.,1
+3,abbreviation,John Jr.,John Jr.,John Jr.,evidence,John Jr.,1
+4,abbreviation,A.B.C.,A.B.C.,A.B.C.,raw,A.B.C.,1
+4,abbreviation,A.B.C.,A.B.C.,A.B.C.,strip,A.B.C,0
+4,abbreviation,A.B.C.,A.B.C.,A.B.C.,acronym,A.B.C.,1
+4,abbreviation,A.B.C.,A.B.C.,A.B.C.,evidence,A.B.C.,1
+5,abbreviation,Ltd.,Ltd.,Ltd.,raw,Ltd.,1
+5,abbreviation,Ltd.,Ltd.,Ltd.,strip,Ltd,0
+5,abbreviation,Ltd.,Ltd.,Ltd.,acronym,Ltd.,1
+5,abbreviation,Ltd.,Ltd.,Ltd.,evidence,Ltd.,1
+6,abbreviation,Co.,Co.,Co.,raw,Co.,1
+6,abbreviation,Co.,Co.,Co.,strip,Co,0
+6,abbreviation,Co.,Co.,Co.,acronym,Co.,1
+6,abbreviation,Co.,Co.,Co.,evidence,Co.,1
+7,abbreviation,Dr.,Dr.,Dr.,raw,Dr.,1
+7,abbreviation,Dr.,Dr.,Dr.,strip,Dr,0
+7,abbreviation,Dr.,Dr.,Dr.,acronym,Dr.,1
+7,abbreviation,Dr.,Dr.,Dr.,evidence,Dr.,1
+8,extraneous,fiscal year 1997,1997.,1997,raw,1997.,0
+8,extraneous,fiscal year 1997,1997.,1997,strip,1997,1
+8,extraneous,fiscal year 1997,1997.,1997,acronym,1997,1
+8,extraneous,fiscal year 1997,1997.,1997,evidence,1997,1
+9,extraneous,ratio 3.14,3.14.,3.14,raw,3.14.,0
+9,extraneous,ratio 3.14,3.14.,3.14,strip,3.14,1
+9,extraneous,ratio 3.14,3.14.,3.14,acronym,3.14,1
+9,extraneous,ratio 3.14,3.14.,3.14,evidence,3.14,1
+10,extraneous,state New York,New York.,New York,raw,New York.,0
+10,extraneous,state New York,New York.,New York,strip,New York,1
+10,extraneous,state New York,New York.,New York,acronym,New York,1
+10,extraneous,state New York,New York.,New York,evidence,New York,1
+11,extraneous,total $40.00,$40.00.,$40.00,raw,$40.00.,0
+11,extraneous,total $40.00,$40.00.,$40.00,strip,$40.00,1
+11,extraneous,total $40.00,$40.00.,$40.00,acronym,$40.00,1
+11,extraneous,total $40.00,$40.00.,$40.00,evidence,$40.00,1
+12,extraneous,form F12,F12.,F12,raw,F12.,0
+12,extraneous,form F12,F12.,F12,strip,F12,1
+12,extraneous,form F12,F12.,F12,acronym,F12,1
+12,extraneous,form F12,F12.,F12,evidence,F12,1
+13,extraneous,month June,June.,June,raw,June.,0
+13,extraneous,month June,June.,June,strip,June,1
+13,extraneous,month June,June.,June,acronym,June,1
+13,extraneous,month June,June.,June,evidence,June,1
+14,conflict,Acme Inc,Acme Inc.,Acme Inc,raw,Acme Inc.,0
+14,conflict,Acme Inc,Acme Inc.,Acme Inc,strip,Acme Inc,1
+14,conflict,Acme Inc,Acme Inc.,Acme Inc,acronym,Acme Inc.,0
+14,conflict,Acme Inc,Acme Inc.,Acme Inc,evidence,Acme Inc,1
+15,conflict,U.S,U.S.,U.S,raw,U.S.,0
+15,conflict,U.S,U.S.,U.S,strip,U.S,1
+15,conflict,U.S,U.S.,U.S,acronym,U.S.,0
+15,conflict,U.S,U.S.,U.S,evidence,U.S,1
+16,conflict,Mr,Mr.,Mr,raw,Mr.,0
+16,conflict,Mr,Mr.,Mr,strip,Mr,1
+16,conflict,Mr,Mr.,Mr,acronym,Mr.,0
+16,conflict,Mr,Mr.,Mr,evidence,Mr,1
+17,conflict,Dept,Dept.,Dept,raw,Dept.,0
+17,conflict,Dept,Dept.,Dept,strip,Dept,1
+17,conflict,Dept,Dept.,Dept,acronym,Dept.,0
+17,conflict,Dept,Dept.,Dept,evidence,Dept,1
+18,conflict,no.,no.,no.,raw,no.,1
+18,conflict,no.,no.,no.,strip,no,0
+18,conflict,no.,no.,no.,acronym,no,0
+18,conflict,no.,no.,no.,evidence,no.,1
+19,identity,4.50,4.50,4.50,raw,4.50,1
+19,identity,4.50,4.50,4.50,strip,4.50,1
+19,identity,4.50,4.50,4.50,acronym,4.50,1
+19,identity,4.50,4.50,4.50,evidence,4.50,1
+20,identity,A..,A..,A..,raw,A..,1
+20,identity,A..,A..,A..,strip,A..,1
+20,identity,A..,A..,A..,acronym,A..,1
+20,identity,A..,A..,A..,evidence,A..,1
+21,identity,...,...,...,raw,...,1
+21,identity,...,...,...,strip,...,1
+21,identity,...,...,...,acronym,...,1
+21,identity,...,...,...,evidence,...,1
+22,identity,2022-01-01,2022-01-01,2022-01-01,raw,2022-01-01,1
+22,identity,2022-01-01,2022-01-01,2022-01-01,strip,2022-01-01,1
+22,identity,2022-01-01,2022-01-01,2022-01-01,acronym,2022-01-01,1
+22,identity,2022-01-01,2022-01-01,2022-01-01,evidence,2022-01-01,1
+23,missing,unreadable,Jr.,Jr.,raw,Jr.,1
+23,missing,unreadable,Jr.,Jr.,strip,Jr,0
+23,missing,unreadable,Jr.,Jr.,acronym,Jr.,1
+23,missing,unreadable,Jr.,Jr.,evidence,Jr.,1
+24,missing,unreadable,Mass.,Mass.,raw,Mass.,1
+24,missing,unreadable,Mass.,Mass.,strip,Mass,0
+24,missing,unreadable,Mass.,Mass.,acronym,Mass,0
+24,missing,unreadable,Mass.,Mass.,evidence,Mass,0

@@ -1,0 +1,411 @@
+{
+  "models": [
+    {
+      "seed": 11,
+      "condition": "clean",
+      "model": "teacher_fp32",
+      "accuracy": 0.9721448467966574,
+      "nll": 0.08909568935632706,
+      "confidence_ece": 0.012736844153125301
+    },
+    {
+      "seed": 11,
+      "condition": "iid_noise",
+      "model": "teacher_fp32",
+      "accuracy": 0.9164345403899722,
+      "nll": 0.34740570187568665,
+      "confidence_ece": 0.050546025333298245
+    },
+    {
+      "seed": 11,
+      "condition": "noise_occlusion_shift",
+      "model": "teacher_fp32",
+      "accuracy": 0.50974930362117,
+      "nll": 4.060817718505859,
+      "confidence_ece": 0.3961310306963482
+    },
+    {
+      "seed": 11,
+      "condition": "clean",
+      "model": "student_CE_fp32",
+      "accuracy": 0.9637883008356546,
+      "nll": 0.09502170979976654,
+      "confidence_ece": 0.017162925685680674
+    },
+    {
+      "seed": 11,
+      "condition": "iid_noise",
+      "model": "student_CE_fp32",
+      "accuracy": 0.9275766016713092,
+      "nll": 0.23215371370315552,
+      "confidence_ece": 0.020298134649696428
+    },
+    {
+      "seed": 11,
+      "condition": "noise_occlusion_shift",
+      "model": "student_CE_fp32",
+      "accuracy": 0.5543175487465182,
+      "nll": 2.161226749420166,
+      "confidence_ece": 0.2654288530681791
+    },
+    {
+      "seed": 11,
+      "condition": "clean",
+      "model": "student_KD_fp32",
+      "accuracy": 0.9554317548746518,
+      "nll": 0.1020786389708519,
+      "confidence_ece": 0.026514318992168457
+    },
+    {
+      "seed": 11,
+      "condition": "iid_noise",
+      "model": "student_KD_fp32",
+      "accuracy": 0.9192200557103064,
+      "nll": 0.2688831388950348,
+      "confidence_ece": 0.036757101255539035
+    },
+    {
+      "seed": 11,
+      "condition": "noise_occlusion_shift",
+      "model": "student_KD_fp32",
+      "accuracy": 0.5376044568245125,
+      "nll": 3.0647525787353516,
+      "confidence_ece": 0.3391152331423959
+    },
+    {
+      "seed": 11,
+      "condition": "clean",
+      "model": "student_KD_int8",
+      "accuracy": 0.9554317548746518,
+      "nll": 0.10299385339021683,
+      "confidence_ece": 0.02420215561861447
+    },
+    {
+      "seed": 11,
+      "condition": "iid_noise",
+      "model": "student_KD_int8",
+      "accuracy": 0.9164345403899722,
+      "nll": 0.2690281271934509,
+      "confidence_ece": 0.04159045310737695
+    },
+    {
+      "seed": 11,
+      "condition": "noise_occlusion_shift",
+      "model": "student_KD_int8",
+      "accuracy": 0.5376044568245125,
+      "nll": 3.0710737705230713,
+      "confidence_ece": 0.33915023269095457
+    }
+  ],
+  "latency": [
+    {
+      "seed": 11,
+      "model": "student_fp32",
+      "batch": 1,
+      "p50_ms": 0.014238500000000001,
+      "p95_ms": 0.024521399999999985,
+      "state_dict_bytes": 11933,
+      "threads": 1
+    },
+    {
+      "seed": 11,
+      "model": "student_int8",
+      "batch": 1,
+      "p50_ms": 0.047592499999999996,
+      "p95_ms": 0.1341560999999999,
+      "state_dict_bytes": 6157,
+      "threads": 1
+    },
+    {
+      "seed": 11,
+      "model": "student_fp32",
+      "batch": 32,
+      "p50_ms": 0.017951,
+      "p95_ms": 0.04641504999999999,
+      "state_dict_bytes": 11933,
+      "threads": 1
+    },
+    {
+      "seed": 11,
+      "model": "student_int8",
+      "batch": 32,
+      "p50_ms": 0.0500495,
+      "p95_ms": 0.08317819999999997,
+      "state_dict_bytes": 6157,
+      "threads": 1
+    }
+  ],
+  "routing": [
+    {
+      "seed": 11,
+      "condition": "clean",
+      "method": "cheap",
+      "accuracy": 0.9554317548746518,
+      "tool_cost_per_item": 1.0,
+      "teacher_or_ensemble_fraction": 0.0,
+      "solve_ms_per_item": 0.0,
+      "predicted_error": 0.06608680894660014,
+      "tool_budget_satisfied": true
+    },
+    {
+      "seed": 11,
+      "condition": "clean",
+      "method": "teacher_all",
+      "accuracy": 0.9721448467966574,
+      "tool_cost_per_item": 3.0,
+      "teacher_or_ensemble_fraction": 1.0,
+      "solve_ms_per_item": 0.0,
+      "predicted_error": 0.06873269161993277,
+      "tool_budget_satisfied": false
+    },
+    {
+      "seed": 11,
+      "condition": "clean",
+      "method": "entropy_cascade",
+      "accuracy": 0.9721448467966574,
+      "tool_cost_per_item": 1.9972144846796658,
+      "teacher_or_ensemble_fraction": 0.4986072423398329,
+      "solve_ms_per_item": 0.0,
+      "predicted_error": 0.06872599566964349,
+      "tool_budget_satisfied": true
+    },
+    {
+      "seed": 11,
+      "condition": "clean",
+      "method": "risk_greedy",
+      "accuracy": 0.9637883008356546,
+      "tool_cost_per_item": 1.2172701949860725,
+      "teacher_or_ensemble_fraction": 0.06406685236768803,
+      "solve_ms_per_item": 0.0,
+      "predicted_error": 0.06434508654494163,
+      "tool_budget_satisfied": true
+    },
+    {
+      "seed": 11,
+      "condition": "clean",
+      "method": "risk_milp",
+      "accuracy": 0.9637883008356546,
+      "tool_cost_per_item": 1.2172701949860725,
+      "teacher_or_ensemble_fraction": 0.06406685236768803,
+      "solve_ms_per_item": 0.07576657103046047,
+      "predicted_error": 0.06434508654494163,
+      "tool_budget_satisfied": true
+    },
+    {
+      "seed": 11,
+      "condition": "iid_noise",
+      "method": "cheap",
+      "accuracy": 0.9192200557103064,
+      "tool_cost_per_item": 1.0,
+      "teacher_or_ensemble_fraction": 0.0,
+      "solve_ms_per_item": 0.0,
+      "predicted_error": 0.10929946656362652,
+      "tool_budget_satisfied": true
+    },
+    {
+      "seed": 11,
+      "condition": "iid_noise",
+      "method": "teacher_all",
+      "accuracy": 0.9164345403899722,
+      "tool_cost_per_item": 3.0,
+      "teacher_or_ensemble_fraction": 1.0,
+      "solve_ms_per_item": 0.0,
+      "predicted_error": 0.11710038092983853,
+      "tool_budget_satisfied": false
+    },
+    {
+      "seed": 11,
+      "condition": "iid_noise",
+      "method": "entropy_cascade",
+      "accuracy": 0.9164345403899722,
+      "tool_cost_per_item": 1.9972144846796658,
+      "teacher_or_ensemble_fraction": 0.4986072423398329,
+      "solve_ms_per_item": 0.0,
+      "predicted_error": 0.11709482473941624,
+      "tool_budget_satisfied": true
+    },
+    {
+      "seed": 11,
+      "condition": "iid_noise",
+      "method": "risk_greedy",
+      "accuracy": 0.9303621169916434,
+      "tool_cost_per_item": 1.350974930362117,
+      "teacher_or_ensemble_fraction": 0.10306406685236769,
+      "solve_ms_per_item": 0.0,
+      "predicted_error": 0.10713026964079132,
+      "tool_budget_satisfied": true
+    },
+    {
+      "seed": 11,
+      "condition": "iid_noise",
+      "method": "risk_milp",
+      "accuracy": 0.9303621169916434,
+      "tool_cost_per_item": 1.350974930362117,
+      "teacher_or_ensemble_fraction": 0.10306406685236769,
+      "solve_ms_per_item": 0.05240458495800112,
+      "predicted_error": 0.10713026964079132,
+      "tool_budget_satisfied": true
+    },
+    {
+      "seed": 11,
+      "condition": "noise_occlusion_shift",
+      "method": "cheap",
+      "accuracy": 0.5376044568245125,
+      "tool_cost_per_item": 1.0,
+      "teacher_or_ensemble_fraction": 0.0,
+      "solve_ms_per_item": 0.0,
+      "predicted_error": 0.2834094968582122,
+      "tool_budget_satisfied": true
+    },
+    {
+      "seed": 11,
+      "condition": "noise_occlusion_shift",
+      "method": "teacher_all",
+      "accuracy": 0.50974930362117,
+      "tool_cost_per_item": 3.0,
+      "teacher_or_ensemble_fraction": 1.0,
+      "solve_ms_per_item": 0.0,
+      "predicted_error": 0.29401112821527936,
+      "tool_budget_satisfied": false
+    },
+    {
+      "seed": 11,
+      "condition": "noise_occlusion_shift",
+      "method": "entropy_cascade",
+      "accuracy": 0.50974930362117,
+      "tool_cost_per_item": 1.9972144846796658,
+      "teacher_or_ensemble_fraction": 0.4986072423398329,
+      "solve_ms_per_item": 0.0,
+      "predicted_error": 0.2923299775211666,
+      "tool_budget_satisfied": true
+    },
+    {
+      "seed": 11,
+      "condition": "noise_occlusion_shift",
+      "method": "risk_greedy",
+      "accuracy": 0.5376044568245125,
+      "tool_cost_per_item": 1.8245125348189415,
+      "teacher_or_ensemble_fraction": 0.2618384401114206,
+      "solve_ms_per_item": 0.0,
+      "predicted_error": 0.2761592393641401,
+      "tool_budget_satisfied": true
+    },
+    {
+      "seed": 11,
+      "condition": "noise_occlusion_shift",
+      "method": "risk_milp",
+      "accuracy": 0.5376044568245125,
+      "tool_cost_per_item": 1.8245125348189415,
+      "teacher_or_ensemble_fraction": 0.2618384401114206,
+      "solve_ms_per_item": 0.08510565181076976,
+      "predicted_error": 0.2761592393641401,
+      "tool_budget_satisfied": true
+    }
+  ],
+  "policies": [
+    {
+      "seed": 11,
+      "condition": "clean",
+      "policy": "continued_SFT",
+      "coverage": 0.9860724233983287,
+      "selective_error": 0.03954802259887006,
+      "tool_cost_per_item": 0.9860724233983287,
+      "utility": 0.7772980501392758
+    },
+    {
+      "seed": 11,
+      "condition": "clean",
+      "policy": "SFT_plus_DPO",
+      "coverage": 1.0,
+      "selective_error": 0.04456824512534819,
+      "tool_cost_per_item": 1.0,
+      "utility": 0.7717270194986072
+    },
+    {
+      "seed": 11,
+      "condition": "clean",
+      "policy": "SFT_plus_group_relative_PG",
+      "coverage": 0.9972144846796658,
+      "selective_error": 0.0446927374301676,
+      "tool_cost_per_item": 0.9972144846796658,
+      "utility": 0.7683844011142061
+    },
+    {
+      "seed": 11,
+      "condition": "iid_noise",
+      "policy": "continued_SFT",
+      "coverage": 0.9610027855153204,
+      "selective_error": 0.06086956521739131,
+      "tool_cost_per_item": 0.9610027855153204,
+      "utility": 0.6692200557103064
+    },
+    {
+      "seed": 11,
+      "condition": "iid_noise",
+      "policy": "SFT_plus_DPO",
+      "coverage": 1.0,
+      "selective_error": 0.0807799442896936,
+      "tool_cost_per_item": 1.0,
+      "utility": 0.6268802228412257
+    },
+    {
+      "seed": 11,
+      "condition": "iid_noise",
+      "policy": "SFT_plus_group_relative_PG",
+      "coverage": 0.9832869080779945,
+      "selective_error": 0.0679886685552408,
+      "tool_cost_per_item": 0.9832869080779945,
+      "utility": 0.6625348189415042
+    },
+    {
+      "seed": 11,
+      "condition": "noise_occlusion_shift",
+      "policy": "continued_SFT",
+      "coverage": 0.7715877437325905,
+      "selective_error": 0.37545126353790614,
+      "tool_cost_per_item": 0.7715877437325905,
+      "utility": -0.48286908077994417
+    },
+    {
+      "seed": 11,
+      "condition": "noise_occlusion_shift",
+      "policy": "SFT_plus_DPO",
+      "coverage": 1.0,
+      "selective_error": 0.4623955431754875,
+      "tool_cost_per_item": 1.0,
+      "utility": -0.8995821727019498
+    },
+    {
+      "seed": 11,
+      "condition": "noise_occlusion_shift",
+      "policy": "SFT_plus_group_relative_PG",
+      "coverage": 0.871866295264624,
+      "selective_error": 0.4057507987220447,
+      "tool_cost_per_item": 0.871866295264624,
+      "utility": -0.6188022284122561
+    }
+  ],
+  "certification": [
+    {
+      "seed": 11,
+      "condition": "clean",
+      "coverage": 0.9721448467966574,
+      "selective_error": 0.034383954154727794,
+      "certified_calibration_bound": 0.09246011194460804
+    },
+    {
+      "seed": 11,
+      "condition": "iid_noise",
+      "coverage": 0.9331476323119777,
+      "selective_error": 0.056716417910447764,
+      "certified_calibration_bound": 0.09246011194460804
+    },
+    {
+      "seed": 11,
+      "condition": "noise_occlusion_shift",
+      "coverage": 0.6908077994428969,
+      "selective_error": 0.34274193548387094,
+      "certified_calibration_bound": 0.09246011194460804
+    }
+  ]
+}

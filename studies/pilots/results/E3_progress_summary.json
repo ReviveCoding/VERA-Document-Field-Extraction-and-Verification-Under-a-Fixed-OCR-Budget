@@ -1,0 +1,68 @@
+[
+  {
+    "distribution": "iid",
+    "method": "step_count",
+    "runs": 5,
+    "brier_mean": 0.1736752461359576,
+    "brier_sd": 0.0018710814001668568,
+    "ece_mean": 0.02039307020173737,
+    "ece_sd": 0.004845870828985576,
+    "accuracy_mean": 0.7494500000000001,
+    "accuracy_sd": 0.0046178999556075176
+  },
+  {
+    "distribution": "iid",
+    "method": "observable_state",
+    "runs": 5,
+    "brier_mean": 0.1472972473945982,
+    "brier_sd": 0.0019126033098017885,
+    "ece_mean": 0.019758979209311456,
+    "ece_sd": 0.004525257834300145,
+    "accuracy_mean": 0.7887500000000001,
+    "accuracy_sd": 0.002904737509655532
+  },
+  {
+    "distribution": "iid",
+    "method": "state_plus_count",
+    "runs": 5,
+    "brier_mean": 0.14688083187247114,
+    "brier_sd": 0.0017416062972920355,
+    "ece_mean": 0.020563296376538132,
+    "ece_sd": 0.004766538729368298,
+    "accuracy_mean": 0.78865,
+    "accuracy_sd": 0.0026844459391092168
+  },
+  {
+    "distribution": "duplicate_stall_shift",
+    "method": "step_count",
+    "runs": 5,
+    "brier_mean": 0.29497410016827325,
+    "brier_sd": 0.0035129811770927733,
+    "ece_mean": 0.3741716678125201,
+    "ece_sd": 0.005679540565451063,
+    "accuracy_mean": 0.5490999999999999,
+    "accuracy_sd": 0.006513447627792851
+  },
+  {
+    "distribution": "duplicate_stall_shift",
+    "method": "observable_state",
+    "runs": 5,
+    "brier_mean": 0.09430781045677739,
+    "brier_sd": 0.002799579477731748,
+    "ece_mean": 0.024468003891970347,
+    "ece_sd": 0.014009276145601577,
+    "accuracy_mean": 0.8815000000000002,
+    "accuracy_sd": 0.0032929849680798894
+  },
+  {
+    "distribution": "duplicate_stall_shift",
+    "method": "state_plus_count",
+    "runs": 5,
+    "brier_mean": 0.09482453907761274,
+    "brier_sd": 0.0016081410361745458,
+    "ece_mean": 0.031488652568080276,
+    "ece_sd": 0.022258821602435697,
+    "accuracy_mean": 0.8810500000000001,
+    "accuracy_sd": 0.002231871412066539
+  }
+]

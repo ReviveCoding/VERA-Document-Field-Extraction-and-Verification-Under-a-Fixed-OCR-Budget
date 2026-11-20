@@ -1,0 +1,52 @@
+[
+  {
+    "model": "fp32",
+    "runs": 5,
+    "generated_class_agreement_proxy_mean": 0.119,
+    "generated_class_agreement_proxy_sd": 0.024341322889276172,
+    "sample_seconds_200_mean": 0.014167545000032079,
+    "sample_seconds_200_sd": 0.0027482149740294883,
+    "state_dict_bytes_mean": 152589.0,
+    "state_dict_bytes_sd": 0.0
+  },
+  {
+    "model": "int8_PTQ_actual",
+    "runs": 5,
+    "generated_class_agreement_proxy_mean": 0.11199999999999999,
+    "generated_class_agreement_proxy_sd": 0.02307596151842865,
+    "sample_seconds_200_mean": 0.01790813600000547,
+    "sample_seconds_200_sd": 0.0029714099176873557,
+    "state_dict_bytes_mean": 44089.0,
+    "state_dict_bytes_sd": 0.0
+  },
+  {
+    "model": "W4_PTQ_simulated",
+    "runs": 5,
+    "generated_class_agreement_proxy_mean": 0.068,
+    "generated_class_agreement_proxy_sd": 0.012041594578792298,
+    "sample_seconds_200_mean": 0.020304087799991065,
+    "sample_seconds_200_sd": 0.0028020954326536678,
+    "state_dict_bytes_mean": 152589.0,
+    "state_dict_bytes_sd": 0.0
+  },
+  {
+    "model": "W4_QAT_simulated",
+    "runs": 5,
+    "generated_class_agreement_proxy_mean": 0.077,
+    "generated_class_agreement_proxy_sd": 0.013509256086106296,
+    "sample_seconds_200_mean": 0.021387627400008567,
+    "sample_seconds_200_sd": 0.00530654550008493,
+    "state_dict_bytes_mean": 152589.0,
+    "state_dict_bytes_sd": 0.0
+  },
+  {
+    "model": "fp32_matched_extra_steps",
+    "runs": 5,
+    "generated_class_agreement_proxy_mean": 0.10600000000000001,
+    "generated_class_agreement_proxy_sd": 0.02815137652051849,
+    "sample_seconds_200_mean": 0.0112318716000118,
+    "sample_seconds_200_sd": 0.0013480515059630502,
+    "state_dict_bytes_mean": 152589.0,
+    "state_dict_bytes_sd": 0.0
+  }
+]

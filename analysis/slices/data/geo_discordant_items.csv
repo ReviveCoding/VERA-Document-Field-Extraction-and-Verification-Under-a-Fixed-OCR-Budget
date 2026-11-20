@@ -1,0 +1,98 @@
+id,page,dataset,form,field,change,truth,baseline,geo,baseline_iou,geo_iou,baseline_accept,geo_accept
+82200067_0069-q1,82200067_0069,FUNSD,FUNSD,from,loss,T. D. Blachly,T. D. Blachly,"1.0, etacnty",0.746307,0.746307,True,False
+82250337_0338-q0,82250337_0338,FUNSD,FUNSD,to,fix,Sam Zolot,to have 100% distribution of new packings.,Sam Zolot,0.000000,0.603787,False,True
+82253058_3059-q8,82253058_3059,FUNSD,FUNSD,nov,fix,X,_x,X,0.319997,0.319998,False,True
+82253362_3364-q2,82253362_3364,FUNSD,FUNSD,subject,loss,MAVERICK SPECIALS MENTHOL - PROGRESS REPORT,MAVERICK SPECIALS MENTHOL - PROGRESS REPORT,RICK =,0.453653,0.453653,True,True
+82254765-q21,82254765,FUNSD,FUNSD,,loss,3/18/97,3/18/97,NEWPORT LTS. KS.,0.842097,0.000000,True,True
+82491256-q6,82491256,FUNSD,FUNSD,date filed,fix,"July 23, 1998","Suly 23, 1998","July 23, 1998",0.681666,0.681666,False,True
+82837252-q7,82837252,FUNSD,FUNSD,reported by,fix,"BOBBY MILLS, REGIONAL SALES MGR., INDIANAPOLIS, IN",n,"BOBBY MILLS, REGIONAL SALES MGR., INDIANAPOLIS, IN",0.000000,0.758020,False,True
+83823750-q3,83823750,FUNSD,FUNSD,to,fix,"Robert H. Shaw, Esq.",Dats,"Robert H. Shaw, Esq.",0.000000,0.836379,False,True
+83823750-q5,83823750,FUNSD,FUNSD,company,fix,Lorillard Tobacco Company,910-336-7477,Lorillard Tobacco Company,0.000000,0.809388,False,False
+83823750-q6,83823750,FUNSD,FUNSD,sender,fix,Charles Duggan,Number of Pages (this page included),Charles Duggan,0.000000,0.770002,True,True
+86075409_5410-q1,86075409_5410,FUNSD,FUNSD,to,fix,Kelli Scruggs,Kelli Suess,Kelli Scruggs,0.392325,0.392325,False,True
+86075409_5410-q53,86075409_5410,FUNSD,FUNSD,est. redemption,fix,13%,"Est, Redemption",13%,0.000000,0.567297,True,True
+86236474_6476-q12,86236474_6476,FUNSD,FUNSD,direct account/ wholesalers,loss,Distribution allowance was very effective in accomplishing our objectives. All accounts have purchased introductory products.,Distribution allowance was very effective in accomplishing our objectives. All accounts have purchased introductory products.,Distribution allowance was very effective in accomplishing our objectives. All accounts,0.857771,0.555515,False,True
+86236474_6476-q14,86236474_6476,FUNSD,FUNSD,direct account chains,fix,Eagle Foods is the only Void.,Eagle Foods isthe only Voi.,Eagle Foods is the only Void.,0.638484,0.638485,True,True
+86328049_8050-q1,86328049_8050,FUNSD,FUNSD,name,fix,Ken Forrest,FrorHaTon WIL,Ken Forrest,0.000000,0.735984,False,True
+87093315_87093318-q1,87093315_87093318,FUNSD,FUNSD,on,loss,2/15/90,2/15/90,James,0.645534,0.000000,True,True
+87093315_87093318-q86,87093315_87093318,FUNSD,FUNSD,pressure drop,loss,400 mm,400 mm,400 nm,0.719040,0.719041,True,True
+87125460-q18,87125460,FUNSD,FUNSD,part of final report to be amended (exact location),fix,Page 14 and Table 4,PART OF,Page 14 and Table 4,0.000000,0.514301,True,True
+87125460-q22,87125460,FUNSD,FUNSD,amendment (attach additional sheets as necessary),fix,see attached,AMENDMENT,see attached,0.000000,0.593379,False,True
+87137840-q16,87137840,FUNSD,FUNSD,test article identification,loss,B220,B220,TA #:___7072810,0.407914,0.000000,True,False
+87528321-q35,87528321,FUNSD,FUNSD,rfc,loss,880029,880029,TX Routine,0.733732,0.000000,True,False
+87528380-q80,87528380,FUNSD,FUNSD,per carton,loss,10,10,_10__,0.309836,0.309837,True,False
+89856243-q1,89856243,FUNSD,FUNSD,product,fix,Triumph,negatives,Triumph,0.000000,0.326000,True,False
+91814768_91814769-q30,91814768_91814769,FUNSD,FUNSD,2. name of corporation,loss,Lorillard Tobacco Company,Lorillard Tobacco Company,"Lorillard Tobacco Company,",0.546257,0.546257,True,True
+91814768_91814769-q44,91814768_91814769,FUNSD,FUNSD,reporting period beginning,loss,"October 16,","October 16,",October 16.,0.618038,0.618039,False,True
+92380595-q41,92380595,FUNSD,FUNSD,or statutory,fix,x,__Monday_next 20 days s from date ite of of service servi,x,0.000000,0.420088,False,True
+92380595-q63,92380595,FUNSD,FUNSD,case no.,loss,"475,592","475,592",—_A—HAHOCOC ooo,0.301850,0.000000,False,False
+92380595-q74,92380595,FUNSD,FUNSD,fed x,loss,X,x,1 GULF +WESTE,0.000000,0.000000,True,True
+93106788-q4,93106788,FUNSD,FUNSD,product,loss,NEWPORT,NEWPORT,NEWF,0.200194,0.200194,True,True
+93106788-q8,93106788,FUNSD,FUNSD,caption,fix,FOUNTAIN COUPLE,_sPace:,FOUNTAIN COUPLE,0.000000,0.516509,False,True
+vrdu_0471e1dabb251383-registrant_name,vrdu_0471e1dabb251383,VRDU,registration-form,registrant_name,fix,ITALIAN GOVERNMENT TRAVEL OFFICE,2. Registration No.,ITALIAN GOVERNMENT TRAVEL OFFICE,0.000000,0.660571,True,True
+vrdu_061c1e65283d697d-registrant_name,vrdu_061c1e65283d697d,VRDU,registration-form,registrant_name,fix,"theGROUP DC, LLC",tof,"theGROUP DC, LLC",0.000000,0.638596,True,True
+vrdu_061c1e65283d697d-registration_num,vrdu_061c1e65283d697d,VRDU,registration-form,registration_num,fix,6388,"statement,",6388,0.000000,0.265568,False,True
+vrdu_06fcff46b5f307f2-registration_num,vrdu_06fcff46b5f307f2,VRDU,registration-form,registration_num,fix,5939,statement,5939,0.000000,0.170088,False,True
+vrdu_1577f54710859fea-registrant_name,vrdu_1577f54710859fea,VRDU,registration-form,registrant_name,fix,Arnold & Porter,2. Registration No. |,Arnold & Porter,0.000000,0.261348,True,True
+vrdu_1577f54710859fea-registration_num,vrdu_1577f54710859fea,VRDU,registration-form,registration_num,fix,1750,comments,1750,0.000000,0.169884,False,True
+vrdu_1aa594b71541ce59-registration_num,vrdu_1aa594b71541ce59,VRDU,registration-form,registration_num,fix,6227,22,6227,0.000000,0.338710,False,True
+vrdu_1d11a0aac701e64a-foreign_principle_name,vrdu_1d11a0aac701e64a,VRDU,registration-form,foreign_principle_name,fix,His Holiness the Dalai Lama,on who,His Holiness the Dalai Lama,0.000000,0.532228,True,True
+vrdu_1d11a0aac701e64a-registration_num,vrdu_1d11a0aac701e64a,VRDU,registration-form,registration_num,fix,1699,12. List names and addresses of persons or organizations,1699,0.000000,0.308936,True,True
+vrdu_1fd727ba8db05226-registration_num,vrdu_1fd727ba8db05226,VRDU,registration-form,registration_num,fix,2165,| statement,2165,0.000000,0.159544,True,True
+vrdu_2e70582a50c480ea-advertiser,vrdu_2e70582a50c480ea,VRDU,ad-buy-form,advertiser,loss,Bernie Sanders for President-D,Bernie Sanders for President-D,| Bernie Sanders for President-D,0.540052,0.540052,True,True
+vrdu_2e70582a50c480ea-gross_amount,vrdu_2e70582a50c480ea,VRDU,ad-buy-form,gross_amount,fix,$65.00,$55.25,$65.00,0.000000,0.547368,True,True
+vrdu_2fb63ba6f97c5ff2-registrant_name,vrdu_2fb63ba6f97c5ff2,VRDU,registration-form,registrant_name,fix,Holland & Knight,2. Registration No.,Holland & Knight,0.000000,0.522337,True,True
+vrdu_2fb63ba6f97c5ff2-registration_num,vrdu_2fb63ba6f97c5ff2,VRDU,registration-form,registration_num,fix,3718,". 31, 1983",3718,0.000000,0.149216,True,True
+vrdu_323e73d1e1ff042c-registrant_name,vrdu_323e73d1e1ff042c,VRDU,registration-form,registrant_name,fix,"JETRO,
+Houston",of politic,"JETRO, Houston",0.000000,0.462245,True,True
+vrdu_323e73d1e1ff042c-registration_num,vrdu_323e73d1e1ff042c,VRDU,registration-form,registration_num,fix,2277,"Division, Depar",2277,0.000000,0.356364,True,True
+vrdu_3d3be5f420d97b57-registrant_name,vrdu_3d3be5f420d97b57,VRDU,registration-form,registrant_name,fix,Korea Trade Promotion Center,of,Korea Trade Promotion Center,0.000000,0.514412,False,True
+vrdu_3d3be5f420d97b57-registration_num,vrdu_3d3be5f420d97b57,VRDU,registration-form,registration_num,fix,1619,activities,1619,0.000000,0.420627,False,True
+vrdu_5261b40c2b9628e3-foreign_principle_name,vrdu_5261b40c2b9628e3,VRDU,registration-form,foreign_principle_name,fix,Japan External Trade Organization,| on who:,Japan External Trade Organization,0.000000,0.704762,True,True
+vrdu_5261b40c2b9628e3-registrant_name,vrdu_5261b40c2b9628e3,VRDU,registration-form,registrant_name,fix,"JETRO, New York",3. Nature of material (A concise account of sidiaaisiid of the propaganda material filed),"JETRO, New York",0.000000,0.487179,True,True
+vrdu_54b4682eaeaf61f0-registrant_name,vrdu_54b4682eaeaf61f0,VRDU,registration-form,registrant_name,fix,KINGERY SAMET & SORINI PLLC,tof,KINGERY SAMET & SORINI PLLC,0.000000,0.515581,True,True
+vrdu_54b4682eaeaf61f0-registration_num,vrdu_54b4682eaeaf61f0,VRDU,registration-form,registration_num,fix,6465,short,6465,0.000000,0.652681,False,True
+vrdu_5e2bbb9bc334fbd4-foreign_principle_name,vrdu_5e2bbb9bc334fbd4,VRDU,registration-form,foreign_principle_name,loss,Georgian Dream,Georgian Dream,kglobal,0.598388,0.000000,False,True
+vrdu_5e2bbb9bc334fbd4-registrant_name,vrdu_5e2bbb9bc334fbd4,VRDU,registration-form,registrant_name,fix,kglobal,"2001 L Street NW, Suite 650, Washington, D.C. 20036",kglobal,0.000000,0.400000,True,True
+vrdu_5f1fbd4f9e9c293c-gross_amount,vrdu_5f1fbd4f9e9c293c,VRDU,ad-buy-form,gross_amount,fix,$360.00,$306.00,$360.00,0.000000,0.539945,True,True
+vrdu_5f1fbd4f9e9c293c-property,vrdu_5f1fbd4f9e9c293c,VRDU,ad-buy-form,property,loss,KPTH,KPTH,| KPTH,0.406612,0.406612,True,True
+vrdu_70b44178f5a1a104-foreign_principle_name,vrdu_70b44178f5a1a104,VRDU,registration-form,foreign_principle_name,fix,Canadian Forest Industries Council,on whe,Canadian Forest Industries Council,0.000000,0.720310,True,True
+vrdu_70b44178f5a1a104-registrant_name,vrdu_70b44178f5a1a104,VRDU,registration-form,registrant_name,fix,"Robinson, Lake, Lerer & Montgomery","3, Nature of material (A concise account of the nature of the propaganda material filed)","Robinson, Lake, Lerer & Montgomery",0.000000,0.670925,True,True
+vrdu_70b44178f5a1a104-registration_num,vrdu_70b44178f5a1a104,VRDU,registration-form,registration_num,fix,3911,12. List names and addresses of persons or organizations,3911,0.000000,0.496241,True,True
+vrdu_72946b2a289ece21-foreign_principle_name,vrdu_72946b2a289ece21,VRDU,registration-form,foreign_principle_name,fix,UMC,| on who:,UMC,0.000000,0.232558,True,True
+vrdu_72946b2a289ece21-registration_num,vrdu_72946b2a289ece21,VRDU,registration-form,registration_num,fix,2244,of,2244,0.000000,0.295139,False,True
+vrdu_757a00ef0d65bcc3-file_date,vrdu_757a00ef0d65bcc3,VRDU,registration-form,file_date,fix,4/27/92,Name and title,4/27/92,0.000000,0.671827,True,False
+vrdu_757a00ef0d65bcc3-registrant_name,vrdu_757a00ef0d65bcc3,VRDU,registration-form,registrant_name,fix,Locate in Scotland,3. Nature of material (4 concise account of the nature of the propaganda material filed),Locate in Scotland,0.016295,0.568047,False,True
+vrdu_757a00ef0d65bcc3-registration_num,vrdu_757a00ef0d65bcc3,VRDU,registration-form,registration_num,fix,3013,12. List ‘fames and addresses of persons or organizations,3013,0.000000,0.609375,True,False
+vrdu_7f61456a7174a9e0-foreign_principle_name,vrdu_7f61456a7174a9e0,VRDU,registration-form,foreign_principle_name,loss,Government of Bermuda,Government of Bermuda,DLA Piper LLP (US),0.577205,0.000000,True,True
+vrdu_7f61456a7174a9e0-registrant_name,vrdu_7f61456a7174a9e0,VRDU,registration-form,registrant_name,fix,DLA Piper LLP (US),"Address Washington, DC 20004",DLA Piper LLP (US),0.000000,0.467034,True,True
+vrdu_7f61456a7174a9e0-registration_num,vrdu_7f61456a7174a9e0,VRDU,registration-form,registration_num,fix,3712,statement,3712,0.000000,0.234203,False,True
+vrdu_7fce1c0a89db12f3-gross_amount,vrdu_7fce1c0a89db12f3,VRDU,ad-buy-form,gross_amount,fix,"$14,750.00",Agency Comm. Ne,"$14,750.00",0.000000,0.563300,True,True
+vrdu_8d44f301b35b1b7d-registrant_name,vrdu_8d44f301b35b1b7d,VRDU,registration-form,registrant_name,fix,JETRO Atlanta,3. Nature of material (A concise account of the nature of the prreeeia said pa) .,JETRO Atlanta,0.000000,0.505327,True,True
+vrdu_8ff94a0862bfb92d-registration_num,vrdu_8ff94a0862bfb92d,VRDU,registration-form,registration_num,fix,430,2. Registration No.,430,0.000000,0.334186,True,True
+vrdu_920837f654569fd6-registrant_name,vrdu_920837f654569fd6,VRDU,registration-form,registrant_name,fix,Ketchum,Information,Ketchum,0.000000,0.346890,False,True
+vrdu_920837f654569fd6-registration_num,vrdu_920837f654569fd6,VRDU,registration-form,registration_num,fix,5758,in ormation is,5758,0.000000,0.309582,False,False
+vrdu_9bf3e8ad708ba558-contract_num,vrdu_9bf3e8ad708ba558,VRDU,ad-buy-form,contract_num,loss,566898,566898,USA Action,0.715384,0.000000,True,False
+vrdu_a3c673c206c9c5be-registrant_name,vrdu_a3c673c206c9c5be,VRDU,registration-form,registrant_name,fix,"International Registries, Inc.",2. Registration No.,"International Registries, Inc.",0.000000,0.295516,True,True
+vrdu_abed419d61b995ee-registrant_name,vrdu_abed419d61b995ee,VRDU,registration-form,registrant_name,fix,Korea Economic Institute of America,during,Korea Economic Institute of America,0.000000,0.302755,False,True
+vrdu_b07d62cfef01772c-advertiser,vrdu_b07d62cfef01772c,VRDU,ad-buy-form,advertiser,fix,Mike Bloomberg 2020,‘Original Date T Revision,Mike Bloomberg 2020,0.000000,0.553907,False,False
+vrdu_b763517501774fbb-product,vrdu_b763517501774fbb,VRDU,ad-buy-form,product,fix,TV,Di2a7eei3t,TV,0.000000,0.767045,False,False
+vrdu_b979c2ef40320dab-registration_num,vrdu_b979c2ef40320dab,VRDU,registration-form,registration_num,fix,5483,or unless the services he renders to the registrant,5483,0.000000,0.402477,False,True
+vrdu_c5dfb02f2e88bcc3-registrant_name,vrdu_c5dfb02f2e88bcc3,VRDU,registration-form,registrant_name,fix,Hong Kong Trade Development Council,2. Registration No.,Hong Kong Trade Development Council,0.000000,0.419721,True,True
+vrdu_cd8e241e12583204-registrant_name,vrdu_cd8e241e12583204,VRDU,registration-form,registrant_name,fix,"JETRO, Los Angeles",pursuant,"JETRO, Los Angeles",0.000000,0.624448,False,True
+vrdu_cd8e241e12583204-registration_num,vrdu_cd8e241e12583204,VRDU,registration-form,registration_num,fix,1833,items,1833,0.000000,0.261538,False,True
+vrdu_d3e2013674494f84-gross_amount,vrdu_d3e2013674494f84,VRDU,ad-buy-form,gross_amount,loss,$445.00,$445.00,$300.00,0.606509,0.000000,True,True
+vrdu_d3eaef47ea0be2f8-gross_amount,vrdu_d3eaef47ea0be2f8,VRDU,ad-buy-form,gross_amount,fix,$575.00,$527.24,$575.00,0.000000,0.330261,True,True
+vrdu_df31c0e4aba2741c-advertiser,vrdu_df31c0e4aba2741c,VRDU,ad-buy-form,advertiser,fix,Amy McGrath for Senate,Name:,Amy McGrath for Senate,0.000000,0.662957,True,True
+vrdu_df31c0e4aba2741c-product,vrdu_df31c0e4aba2741c,VRDU,ad-buy-form,product,fix,Political,Candidates,Political,0.000000,0.348560,False,True
+vrdu_e89a7906b6c6ba18-advertiser,vrdu_e89a7906b6c6ba18,VRDU,ad-buy-form,advertiser,fix,Citizens to Elect David Gill (33926),ti,Citizens to Elect David Gill (33926),0.031304,0.687648,False,True
+vrdu_ea899b7be9459eea-registrant_name,vrdu_ea899b7be9459eea,VRDU,registration-form,registrant_name,fix,"Far East Trade Service, Inc.",3. Nature of naieriall A concise aotoiast of the nature of the propaganda material filed) ~,"Far East Trade Service, Inc.",0.012915,0.705094,True,True
+vrdu_ea899b7be9459eea-registration_num,vrdu_ea899b7be9459eea,VRDU,registration-form,registration_num,fix,2985,"Division, Depar",2985,0.000000,0.631579,True,True
+vrdu_f346913c2e4e692f-product,vrdu_f346913c2e4e692f,VRDU,ad-buy-form,product,loss,JILL FOR JUSTICE,JILL FOR JUSTICE,| JILL FOR JUSTICE,0.531071,0.531070,True,True
+vrdu_f84915f759a0c59f-registration_num,vrdu_f84915f759a0c59f,VRDU,registration-form,registration_num,fix,5334,ftcaat,5334,0.000000,0.483871,False,True
+vrdu_fafe3f1822ca9c43-registration_num,vrdu_fafe3f1822ca9c43,VRDU,registration-form,registration_num,fix,1619,statement,1619,0.000000,0.287791,False,True
+vrdu_fc1fec10295e127c-registrant_name,vrdu_fc1fec10295e127c,VRDU,registration-form,registrant_name,fix,Pillsbury Winthrop Shaw Pittman LLP,2. Registration No.,Pillsbury Winthrop Shaw Pittman LLP,0.000000,0.354663,True,True
+vrdu_fc1fec10295e127c-registration_num,vrdu_fc1fec10295e127c,VRDU,registration-form,registration_num,fix,5198,"statement, short",5198,0.000000,0.281008,True,True
+vrdu_fffb7f9ea0a78bf9-foreign_principle_name,vrdu_fffb7f9ea0a78bf9,VRDU,registration-form,foreign_principle_name,fix,Québec Government,on who:,Québec Government,0.000000,0.355114,True,True
+vrdu_fffb7f9ea0a78bf9-registrant_name,vrdu_fffb7f9ea0a78bf9,VRDU,registration-form,registrant_name,fix,Québec Government House,3. Nature of material (A concise account of the nature of the propaganda material filed),Québec Government House,0.000000,0.380037,True,True
+vrdu_fffb7f9ea0a78bf9-registration_num,vrdu_fffb7f9ea0a78bf9,VRDU,registration-form,registration_num,fix,1787,of,1787,0.000000,0.151829,False,True

@@ -1,0 +1,25 @@
+{
+  "before_run_utc": "2026-11-20T04:43:04.932793+00:00",
+  "purpose": "Test action-conditional residual correction of a cheap imperfect verifier with a limited gold audit budget",
+  "new_seeds_offset": 170000,
+  "proxy_train_n": 8000,
+  "audit_train_n": [
+    200,
+    600,
+    1800
+  ],
+  "test_n_per_distribution": 5000,
+  "baselines": [
+    "proxy only",
+    "gold logistic",
+    "gold HistGB",
+    "proxy-logit fixed offset plus fitted intercept",
+    "proxy-logit fixed offset plus action/precision/context residual"
+  ],
+  "endpoints": [
+    "Brier",
+    "ECE",
+    "NLL"
+  ],
+  "no_guarantees": "No novelty priority, no risk bound, no LLM/fraud outcome claim"
+}

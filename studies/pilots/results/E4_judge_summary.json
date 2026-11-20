@@ -1,0 +1,80 @@
+[
+  {
+    "distribution": "iid",
+    "method": "proxy_only_certificate",
+    "runs": 5,
+    "coverage_mean": 0.55844,
+    "coverage_sd": 0.08044854255982516,
+    "true_error_mean": 0.10818297103130443,
+    "true_error_sd": 0.02053322995024467,
+    "judge_error_mean": 0.06822487973128008,
+    "judge_error_sd": 0.01163603225890579,
+    "calibrated_bound_mean": 0.09271676497661241,
+    "calibrated_bound_sd": 0.005409777018821377
+  },
+  {
+    "distribution": "shift",
+    "method": "proxy_only_certificate",
+    "runs": 5,
+    "coverage_mean": 0.5471600000000001,
+    "coverage_sd": 0.08788986289669588,
+    "true_error_mean": 0.18791180915456993,
+    "true_error_sd": 0.03027234865958242,
+    "judge_error_mean": 0.0701492518145413,
+    "judge_error_sd": 0.01046702597844104,
+    "calibrated_bound_mean": 0.09271676497661241,
+    "calibrated_bound_sd": 0.005409777018821377
+  },
+  {
+    "distribution": "iid",
+    "method": "gold_direct_certificate",
+    "runs": 5,
+    "coverage_mean": 0.23032,
+    "coverage_sd": 0.13047801347353508,
+    "true_error_mean": 0.06137785192313056,
+    "true_error_sd": 0.008531682584226345,
+    "judge_error_mean": 0.04498662943128887,
+    "judge_error_sd": 0.006733104052472508,
+    "calibrated_bound_mean": 0.09076441555564041,
+    "calibrated_bound_sd": 0.0076292393862491745
+  },
+  {
+    "distribution": "shift",
+    "method": "gold_direct_certificate",
+    "runs": 5,
+    "coverage_mean": 0.20271999999999996,
+    "coverage_sd": 0.11523945504904126,
+    "true_error_mean": 0.10464081270266809,
+    "true_error_sd": 0.004157654692483279,
+    "judge_error_mean": 0.04650348358202917,
+    "judge_error_sd": 0.005534829521377511,
+    "calibrated_bound_mean": 0.09076441555564041,
+    "calibrated_bound_sd": 0.0076292393862491745
+  },
+  {
+    "distribution": "iid",
+    "method": "proxy_plus_missed_failure_bound",
+    "runs": 5,
+    "coverage_mean": 0.0,
+    "coverage_sd": 0.0,
+    "true_error_mean": null,
+    "true_error_sd": null,
+    "judge_error_mean": null,
+    "judge_error_sd": null,
+    "calibrated_bound_mean": null,
+    "calibrated_bound_sd": null
+  },
+  {
+    "distribution": "shift",
+    "method": "proxy_plus_missed_failure_bound",
+    "runs": 5,
+    "coverage_mean": 0.0,
+    "coverage_sd": 0.0,
+    "true_error_mean": null,
+    "true_error_sd": null,
+    "judge_error_mean": null,
+    "judge_error_sd": null,
+    "calibrated_bound_mean": null,
+    "calibrated_bound_sd": null
+  }
+]

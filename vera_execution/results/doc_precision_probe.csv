@@ -1,0 +1,3 @@
+arm,paired_questions,BF16_correct,INT8_correct,strings_equal,repair,harm,sampling
+V,8,0,0,0,0,0,convenience overlap of short prompts; batch sizes differ
+O,12,3,1,2,0,2,convenience overlap of short prompts; batch sizes differ

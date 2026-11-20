@@ -1,0 +1,9 @@
+VERA field extraction analysis. Main report: VERA_Field_Slices_KO.md.
+To reproduce, extract the original VERA_Original_Experiments_Records.zip, then:
+  python analyze.py /path/to/original /path/to/analysis
+  python extend.py /path/to/original /path/to/analysis
+  python report.py /path/to/analysis VERA_Field_Slices_KO.md
+Requires Python 3.11+, pandas, NumPy and SciPy. No OCR inference is required.
+Each arm ID keeps its original meaning, see arm_definitions.json. All primary text endpoints refer to full-field normalized exact match unless named ANLS or character error rate. Character error rate divides the total character edit distance by the total normalized reference length. Digit/text-only relaxed scoring removes spaces and nonword punctuation and excludes empty relaxed references from hits. PSM7 is single-line, PSM6 block. Gold is available only for evaluation.
+paired_slices.csv includes number of documents, corrected/regressed fields, pointwise page-cluster bootstrap bounds, document-macro differences and exploratory multiplicity-adjusted p values. Missing p-values indicate fewer than ten documents; missing intervals indicate fewer than two. Developed-OCR and original pixel experiments are distinct. The case flags in field_slices.csv match IDs in the original package. Oracle read opportunities are stored-evidence diagnostics. Time budget tables use the original offline replay; neural region times therein are batch-attributed.
+separate_prior_994.csv uses all 994 older records and provides model contrasts only where both models' field results exist. separate_prior_study_slices.csv adds IoU where both measurements are available. Script 'report.py' combines computed tables and a fixed written interpretation of this particular immutable dataset. No new labels or production traffic are implied.

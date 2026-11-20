@@ -1,0 +1,1 @@
+{"train_pages": 89, "actual_source_pages": 83, "linked_fields": 397, "training_pairs": 19056, "development_source_pages": 30, "development_fields": 126, "dev_heur_learned_target_utility": [0.30709075329983043, 0.6809765027910926], "empty": 0}

@@ -1,0 +1,32 @@
+[
+  {
+    "condition": "clean",
+    "runs": 5,
+    "coverage_mean": 0.9559888579387186,
+    "coverage_sd": 0.013416818472191967,
+    "selective_error_mean": 0.023305876233896024,
+    "selective_error_sd": 0.009386863870243048,
+    "certified_calibration_bound_mean": 0.09151272311249802,
+    "certified_calibration_bound_sd": 0.00911371454018911
+  },
+  {
+    "condition": "iid_noise",
+    "runs": 5,
+    "coverage_mean": 0.9052924791086351,
+    "coverage_sd": 0.039195674873176295,
+    "selective_error_mean": 0.047051207794155225,
+    "selective_error_sd": 0.01301170347570006,
+    "certified_calibration_bound_mean": 0.09151272311249802,
+    "certified_calibration_bound_sd": 0.00911371454018911
+  },
+  {
+    "condition": "noise_occlusion_shift",
+    "runs": 5,
+    "coverage_mean": 0.7153203342618385,
+    "coverage_sd": 0.09599728039847022,
+    "selective_error_mean": 0.392923537959935,
+    "selective_error_sd": 0.03331688814370075,
+    "certified_calibration_bound_mean": 0.09151272311249802,
+    "certified_calibration_bound_sd": 0.00911371454018911
+  }
+]

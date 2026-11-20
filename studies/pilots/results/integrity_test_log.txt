@@ -1,0 +1,19 @@
+test_actual_int8_linear_dtype (__main__.Integrity.test_actual_int8_linear_dtype) ... ok
+test_all_abstentions_retained (__main__.Integrity.test_all_abstentions_retained) ... ok
+test_all_expected_results_finite (__main__.Integrity.test_all_expected_results_finite) ... ok
+test_binomial_upper_monotone (__main__.Integrity.test_binomial_upper_monotone) ... ok
+test_duplicate_only_invariance (__main__.Integrity.test_duplicate_only_invariance) ... ok
+test_empty_selection_not_zero_risk (__main__.Integrity.test_empty_selection_not_zero_risk) ... ok
+test_equal_box_metrics (__main__.Integrity.test_equal_box_metrics) ... ok
+test_greedy_budget (__main__.Integrity.test_greedy_budget) ... ok
+test_milp_matches_exhaustive_small (__main__.Integrity.test_milp_matches_exhaustive_small) ... ok
+test_queue_hand_computable (__main__.Integrity.test_queue_hand_computable) ... ok
+test_revision_v2_five_fresh_runs (__main__.Integrity.test_revision_v2_five_fresh_runs) ... ok
+test_risk_features_no_expensive_prediction (__main__.Integrity.test_risk_features_no_expensive_prediction) ... ok
+test_split_disjoint_complete (__main__.Integrity.test_split_disjoint_complete) ... ok
+test_union_loss_identity (__main__.Integrity.test_union_loss_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.117s
+
+OK

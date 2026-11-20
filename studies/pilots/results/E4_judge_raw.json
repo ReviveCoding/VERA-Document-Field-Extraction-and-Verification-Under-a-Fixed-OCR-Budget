@@ -1,0 +1,302 @@
+[
+  {
+    "seed": 11,
+    "method": "proxy_only_certificate",
+    "distribution": "iid",
+    "coverage": 0.6278,
+    "true_error": 0.11564192417967506,
+    "judge_error": 0.07645747053201657,
+    "calibrated_bound": 0.09883623546385661,
+    "test_target_exceeded": true
+  },
+  {
+    "seed": 11,
+    "method": "proxy_only_certificate",
+    "distribution": "shift",
+    "coverage": 0.6402,
+    "true_error": 0.21274601686972822,
+    "judge_error": 0.077475788815995,
+    "calibrated_bound": 0.09883623546385661,
+    "test_target_exceeded": true
+  },
+  {
+    "seed": 11,
+    "method": "gold_direct_certificate",
+    "distribution": "iid",
+    "coverage": 0.296,
+    "true_error": 0.07094594594594594,
+    "judge_error": 0.05202702702702703,
+    "calibrated_bound": 0.09917234262420922,
+    "test_target_exceeded": false
+  },
+  {
+    "seed": 11,
+    "method": "gold_direct_certificate",
+    "distribution": "shift",
+    "coverage": 0.257,
+    "true_error": 0.11050583657587548,
+    "judge_error": 0.045136186770428015,
+    "calibrated_bound": 0.09917234262420922,
+    "test_target_exceeded": true
+  },
+  {
+    "seed": 11,
+    "method": "proxy_plus_missed_failure_bound",
+    "distribution": "iid",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "test_target_exceeded": false
+  },
+  {
+    "seed": 11,
+    "method": "proxy_plus_missed_failure_bound",
+    "distribution": "shift",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "test_target_exceeded": false
+  },
+  {
+    "seed": 23,
+    "method": "proxy_only_certificate",
+    "distribution": "iid",
+    "coverage": 0.4758,
+    "true_error": 0.09163514081546868,
+    "judge_error": 0.059688944934846576,
+    "calibrated_bound": 0.09662098361627239,
+    "test_target_exceeded": false
+  },
+  {
+    "seed": 23,
+    "method": "proxy_only_certificate",
+    "distribution": "shift",
+    "coverage": 0.4568,
+    "true_error": 0.165061295971979,
+    "judge_error": 0.06217162872154115,
+    "calibrated_bound": 0.09662098361627239,
+    "test_target_exceeded": true
+  },
+  {
+    "seed": 23,
+    "method": "gold_direct_certificate",
+    "distribution": "iid",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "test_target_exceeded": false
+  },
+  {
+    "seed": 23,
+    "method": "gold_direct_certificate",
+    "distribution": "shift",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "test_target_exceeded": false
+  },
+  {
+    "seed": 23,
+    "method": "proxy_plus_missed_failure_bound",
+    "distribution": "iid",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "test_target_exceeded": false
+  },
+  {
+    "seed": 23,
+    "method": "proxy_plus_missed_failure_bound",
+    "distribution": "shift",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "test_target_exceeded": false
+  },
+  {
+    "seed": 37,
+    "method": "proxy_only_certificate",
+    "distribution": "iid",
+    "coverage": 0.5966,
+    "true_error": 0.10995641971169963,
+    "judge_error": 0.06503519946362722,
+    "calibrated_bound": 0.08554809969158891,
+    "test_target_exceeded": true
+  },
+  {
+    "seed": 37,
+    "method": "proxy_only_certificate",
+    "distribution": "shift",
+    "coverage": 0.5946,
+    "true_error": 0.20417087117389843,
+    "judge_error": 0.07097208207198116,
+    "calibrated_bound": 0.08554809969158891,
+    "test_target_exceeded": true
+  },
+  {
+    "seed": 37,
+    "method": "gold_direct_certificate",
+    "distribution": "iid",
+    "coverage": 0.3,
+    "true_error": 0.05266666666666667,
+    "judge_error": 0.03666666666666667,
+    "calibrated_bound": 0.08489767922146878,
+    "test_target_exceeded": false
+  },
+  {
+    "seed": 37,
+    "method": "gold_direct_certificate",
+    "distribution": "shift",
+    "coverage": 0.2692,
+    "true_error": 0.1025260029717682,
+    "judge_error": 0.03937592867756315,
+    "calibrated_bound": 0.08489767922146878,
+    "test_target_exceeded": true
+  },
+  {
+    "seed": 37,
+    "method": "proxy_plus_missed_failure_bound",
+    "distribution": "iid",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "test_target_exceeded": false
+  },
+  {
+    "seed": 37,
+    "method": "proxy_plus_missed_failure_bound",
+    "distribution": "shift",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "test_target_exceeded": false
+  },
+  {
+    "seed": 51,
+    "method": "proxy_only_certificate",
+    "distribution": "iid",
+    "coverage": 0.625,
+    "true_error": 0.1376,
+    "judge_error": 0.08384,
+    "calibrated_bound": 0.09339953322728381,
+    "test_target_exceeded": true
+  },
+  {
+    "seed": 51,
+    "method": "proxy_only_certificate",
+    "distribution": "shift",
+    "coverage": 0.5948,
+    "true_error": 0.21116341627437793,
+    "judge_error": 0.08271687962340282,
+    "calibrated_bound": 0.09339953322728381,
+    "test_target_exceeded": true
+  },
+  {
+    "seed": 51,
+    "method": "gold_direct_certificate",
+    "distribution": "iid",
+    "coverage": 0.2516,
+    "true_error": 0.06597774244833068,
+    "judge_error": 0.04848966613672496,
+    "calibrated_bound": 0.08373729246512056,
+    "test_target_exceeded": false
+  },
+  {
+    "seed": 51,
+    "method": "gold_direct_certificate",
+    "distribution": "shift",
+    "coverage": 0.2182,
+    "true_error": 0.10449129239230064,
+    "judge_error": 0.04949587534372136,
+    "calibrated_bound": 0.08373729246512056,
+    "test_target_exceeded": true
+  },
+  {
+    "seed": 51,
+    "method": "proxy_plus_missed_failure_bound",
+    "distribution": "iid",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "test_target_exceeded": false
+  },
+  {
+    "seed": 51,
+    "method": "proxy_plus_missed_failure_bound",
+    "distribution": "shift",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "test_target_exceeded": false
+  },
+  {
+    "seed": 71,
+    "method": "proxy_only_certificate",
+    "distribution": "iid",
+    "coverage": 0.467,
+    "true_error": 0.0860813704496788,
+    "judge_error": 0.056102783725910065,
+    "calibrated_bound": 0.08917897288406026,
+    "test_target_exceeded": false
+  },
+  {
+    "seed": 71,
+    "method": "proxy_only_certificate",
+    "distribution": "shift",
+    "coverage": 0.4494,
+    "true_error": 0.14641744548286603,
+    "judge_error": 0.05740987983978638,
+    "calibrated_bound": 0.08917897288406026,
+    "test_target_exceeded": true
+  },
+  {
+    "seed": 71,
+    "method": "gold_direct_certificate",
+    "distribution": "iid",
+    "coverage": 0.304,
+    "true_error": 0.05592105263157895,
+    "judge_error": 0.04276315789473684,
+    "calibrated_bound": 0.09525034791176305,
+    "test_target_exceeded": false
+  },
+  {
+    "seed": 71,
+    "method": "gold_direct_certificate",
+    "distribution": "shift",
+    "coverage": 0.2692,
+    "true_error": 0.10104011887072809,
+    "judge_error": 0.05200594353640416,
+    "calibrated_bound": 0.09525034791176305,
+    "test_target_exceeded": true
+  },
+  {
+    "seed": 71,
+    "method": "proxy_plus_missed_failure_bound",
+    "distribution": "iid",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "test_target_exceeded": false
+  },
+  {
+    "seed": 71,
+    "method": "proxy_plus_missed_failure_bound",
+    "distribution": "shift",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "test_target_exceeded": false
+  }
+]

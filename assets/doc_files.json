@@ -1,0 +1,14 @@
+[
+  {
+    "file": "doc/test-00000-of-00001-41a63b2e1b4ecc5e.parquet",
+    "url": "https://huggingface.co/datasets/nielsr/docvqa_1200_examples/resolve/dc77ab0c3d98855d0f3cb3a00832f2423fbe7528/data/test-00000-of-00001-41a63b2e1b4ecc5e.parquet?download=true",
+    "bytes": 25223448,
+    "sha256": "b5748cd588d0b74edafc741a27f997d87de496558a7156166d8a24deb93e1b6b"
+  },
+  {
+    "file": "doc/train-00000-of-00001-f795527aa19f0f90.parquet",
+    "url": "https://huggingface.co/datasets/nielsr/docvqa_1200_examples/resolve/dc77ab0c3d98855d0f3cb3a00832f2423fbe7528/data/train-00000-of-00001-f795527aa19f0f90.parquet?download=true",
+    "bytes": 123144537,
+    "sha256": "56a67d1e9b6f7680b9dacabbf58e38125b3330f93689f1c1f7563d33c65f3137"
+  }
+]

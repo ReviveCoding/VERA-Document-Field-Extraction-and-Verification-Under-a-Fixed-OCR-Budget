@@ -1,0 +1,38 @@
+[
+  {
+    "model": "fp32",
+    "sampler": "DDIM40_original",
+    "runs": 5,
+    "class_agreement_proxy_mean": 0.152,
+    "class_agreement_proxy_sd": 0.03438749772809879,
+    "sample_seconds_200_mean": 0.011928910399979032,
+    "sample_seconds_200_sd": 0.0015405207728622465
+  },
+  {
+    "model": "fp32",
+    "sampler": "DDPM100_diagnostic",
+    "runs": 5,
+    "class_agreement_proxy_mean": 0.893,
+    "class_agreement_proxy_sd": 0.04535967372016691,
+    "sample_seconds_200_mean": 0.034350907399993955,
+    "sample_seconds_200_sd": 0.0025374333832263725
+  },
+  {
+    "model": "int8_PTQ_actual",
+    "sampler": "DDIM40_original",
+    "runs": 5,
+    "class_agreement_proxy_mean": 0.135,
+    "class_agreement_proxy_sd": 0.024999999999999994,
+    "sample_seconds_200_mean": 0.01588030120001349,
+    "sample_seconds_200_sd": 0.004824335969808846
+  },
+  {
+    "model": "int8_PTQ_actual",
+    "sampler": "DDPM100_diagnostic",
+    "runs": 5,
+    "class_agreement_proxy_mean": 0.8949999999999999,
+    "class_agreement_proxy_sd": 0.046502688094345684,
+    "sample_seconds_200_mean": 0.04465289079998911,
+    "sample_seconds_200_sd": 0.0048681454268079734
+  }
+]

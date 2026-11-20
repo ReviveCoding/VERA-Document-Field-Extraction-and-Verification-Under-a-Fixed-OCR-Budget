@@ -1,0 +1,16 @@
+{
+  "preverified_decisions": 25956,
+  "verified_fields": 927,
+  "verified_field_arm_records": 27170,
+  "verified_physical_region_keys": 12416,
+  "verified_summary_rows": 175,
+  "verified_exact": true,
+  "verified_anls_unique_pairs": 6616,
+  "reference": "02",
+  "external_policy": "25",
+  "unrecovered_historical_arm": "03 original field ledger, separate 03R observed reconstruction",
+  "verified_secondary_full_grid_records": 927,
+  "verified_secondary_eight_action_field_rows": 7416,
+  "verified_additional_official_trocr_regions": 809,
+  "verified_additional_official_trocr_batches": 203
+}

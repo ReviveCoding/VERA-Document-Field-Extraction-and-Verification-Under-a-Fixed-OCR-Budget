@@ -1,0 +1,42 @@
+[
+  {
+    "seed": 11,
+    "development_iou": {
+      "direct_residual": 0.848446499029358,
+      "constrained_recover_correct": 0.8256237832455982
+    },
+    "selected": "direct_residual"
+  },
+  {
+    "seed": 23,
+    "development_iou": {
+      "direct_residual": 0.8423089266155518,
+      "constrained_recover_correct": 0.8230396333307974
+    },
+    "selected": "direct_residual"
+  },
+  {
+    "seed": 37,
+    "development_iou": {
+      "direct_residual": 0.8433379213099186,
+      "constrained_recover_correct": 0.8211315928996922
+    },
+    "selected": "direct_residual"
+  },
+  {
+    "seed": 51,
+    "development_iou": {
+      "direct_residual": 0.8442862627965533,
+      "constrained_recover_correct": 0.8218625139682855
+    },
+    "selected": "direct_residual"
+  },
+  {
+    "seed": 71,
+    "development_iou": {
+      "direct_residual": 0.8467726278120837,
+      "constrained_recover_correct": 0.8188953385174136
+    },
+    "selected": "direct_residual"
+  }
+]

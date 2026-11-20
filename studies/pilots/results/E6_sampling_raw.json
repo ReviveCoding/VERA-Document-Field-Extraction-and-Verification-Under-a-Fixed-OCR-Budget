@@ -1,0 +1,227 @@
+[
+  {
+    "seed": 11,
+    "model": "fp32",
+    "generated_class_agreement_proxy": 0.16,
+    "sample_seconds_200": 0.011309795000101985,
+    "state_dict_bytes": 152589,
+    "native_quantized": false,
+    "quantization_scope": "fp32"
+  },
+  {
+    "seed": 11,
+    "model": "int8_PTQ_actual",
+    "generated_class_agreement_proxy": 0.145,
+    "sample_seconds_200": 0.016222631000005094,
+    "state_dict_bytes": 44089,
+    "native_quantized": true,
+    "quantization_scope": "int8_PTQ_actual"
+  },
+  {
+    "seed": 11,
+    "model": "W4_PTQ_simulated",
+    "generated_class_agreement_proxy": 0.085,
+    "sample_seconds_200": 0.020315637999942737,
+    "state_dict_bytes": 152589,
+    "native_quantized": false,
+    "quantization_scope": "FP32 fake W4 weights, no packed int4 kernels"
+  },
+  {
+    "seed": 11,
+    "model": "W4_QAT_simulated",
+    "generated_class_agreement_proxy": 0.085,
+    "sample_seconds_200": 0.016249826000034773,
+    "state_dict_bytes": 152589,
+    "native_quantized": false,
+    "quantization_scope": "FP32 fake W4 weights, no packed int4 kernels"
+  },
+  {
+    "seed": 11,
+    "model": "fp32_matched_extra_steps",
+    "generated_class_agreement_proxy": 0.15,
+    "sample_seconds_200": 0.010085757000069862,
+    "state_dict_bytes": 152589,
+    "native_quantized": false,
+    "quantization_scope": "fp32_matched_extra_steps"
+  },
+  {
+    "seed": 23,
+    "model": "fp32",
+    "generated_class_agreement_proxy": 0.095,
+    "sample_seconds_200": 0.011848932000020795,
+    "state_dict_bytes": 152589,
+    "native_quantized": false,
+    "quantization_scope": "fp32"
+  },
+  {
+    "seed": 23,
+    "model": "int8_PTQ_actual",
+    "generated_class_agreement_proxy": 0.08,
+    "sample_seconds_200": 0.015368752000085806,
+    "state_dict_bytes": 44089,
+    "native_quantized": true,
+    "quantization_scope": "int8_PTQ_actual"
+  },
+  {
+    "seed": 23,
+    "model": "W4_PTQ_simulated",
+    "generated_class_agreement_proxy": 0.055,
+    "sample_seconds_200": 0.01597264399993037,
+    "state_dict_bytes": 152589,
+    "native_quantized": false,
+    "quantization_scope": "FP32 fake W4 weights, no packed int4 kernels"
+  },
+  {
+    "seed": 23,
+    "model": "W4_QAT_simulated",
+    "generated_class_agreement_proxy": 0.06,
+    "sample_seconds_200": 0.01802504600004795,
+    "state_dict_bytes": 152589,
+    "native_quantized": false,
+    "quantization_scope": "FP32 fake W4 weights, no packed int4 kernels"
+  },
+  {
+    "seed": 23,
+    "model": "fp32_matched_extra_steps",
+    "generated_class_agreement_proxy": 0.08,
+    "sample_seconds_200": 0.010555824999983088,
+    "state_dict_bytes": 152589,
+    "native_quantized": false,
+    "quantization_scope": "fp32_matched_extra_steps"
+  },
+  {
+    "seed": 37,
+    "model": "fp32",
+    "generated_class_agreement_proxy": 0.11,
+    "sample_seconds_200": 0.015962228000034884,
+    "state_dict_bytes": 152589,
+    "native_quantized": false,
+    "quantization_scope": "fp32"
+  },
+  {
+    "seed": 37,
+    "model": "int8_PTQ_actual",
+    "generated_class_agreement_proxy": 0.11,
+    "sample_seconds_200": 0.022197046999963277,
+    "state_dict_bytes": 44089,
+    "native_quantized": true,
+    "quantization_scope": "int8_PTQ_actual"
+  },
+  {
+    "seed": 37,
+    "model": "W4_PTQ_simulated",
+    "generated_class_agreement_proxy": 0.075,
+    "sample_seconds_200": 0.022097555000073044,
+    "state_dict_bytes": 152589,
+    "native_quantized": false,
+    "quantization_scope": "FP32 fake W4 weights, no packed int4 kernels"
+  },
+  {
+    "seed": 37,
+    "model": "W4_QAT_simulated",
+    "generated_class_agreement_proxy": 0.075,
+    "sample_seconds_200": 0.02910131199996613,
+    "state_dict_bytes": 152589,
+    "native_quantized": false,
+    "quantization_scope": "FP32 fake W4 weights, no packed int4 kernels"
+  },
+  {
+    "seed": 37,
+    "model": "fp32_matched_extra_steps",
+    "generated_class_agreement_proxy": 0.085,
+    "sample_seconds_200": 0.01200303600001007,
+    "state_dict_bytes": 152589,
+    "native_quantized": false,
+    "quantization_scope": "fp32_matched_extra_steps"
+  },
+  {
+    "seed": 51,
+    "model": "fp32",
+    "generated_class_agreement_proxy": 0.115,
+    "sample_seconds_200": 0.01389251700004479,
+    "state_dict_bytes": 152589,
+    "native_quantized": false,
+    "quantization_scope": "fp32"
+  },
+  {
+    "seed": 51,
+    "model": "int8_PTQ_actual",
+    "generated_class_agreement_proxy": 0.115,
+    "sample_seconds_200": 0.01592280700003812,
+    "state_dict_bytes": 44089,
+    "native_quantized": true,
+    "quantization_scope": "int8_PTQ_actual"
+  },
+  {
+    "seed": 51,
+    "model": "W4_PTQ_simulated",
+    "generated_class_agreement_proxy": 0.065,
+    "sample_seconds_200": 0.019801306000090335,
+    "state_dict_bytes": 152589,
+    "native_quantized": false,
+    "quantization_scope": "FP32 fake W4 weights, no packed int4 kernels"
+  },
+  {
+    "seed": 51,
+    "model": "W4_QAT_simulated",
+    "generated_class_agreement_proxy": 0.07,
+    "sample_seconds_200": 0.019031124999969506,
+    "state_dict_bytes": 152589,
+    "native_quantized": false,
+    "quantization_scope": "FP32 fake W4 weights, no packed int4 kernels"
+  },
+  {
+    "seed": 51,
+    "model": "fp32_matched_extra_steps",
+    "generated_class_agreement_proxy": 0.1,
+    "sample_seconds_200": 0.010282351000000745,
+    "state_dict_bytes": 152589,
+    "native_quantized": false,
+    "quantization_scope": "fp32_matched_extra_steps"
+  },
+  {
+    "seed": 71,
+    "model": "fp32",
+    "generated_class_agreement_proxy": 0.115,
+    "sample_seconds_200": 0.017824252999957935,
+    "state_dict_bytes": 152589,
+    "native_quantized": false,
+    "quantization_scope": "fp32"
+  },
+  {
+    "seed": 71,
+    "model": "int8_PTQ_actual",
+    "generated_class_agreement_proxy": 0.11,
+    "sample_seconds_200": 0.019829442999935054,
+    "state_dict_bytes": 44089,
+    "native_quantized": true,
+    "quantization_scope": "int8_PTQ_actual"
+  },
+  {
+    "seed": 71,
+    "model": "W4_PTQ_simulated",
+    "generated_class_agreement_proxy": 0.06,
+    "sample_seconds_200": 0.023333295999918846,
+    "state_dict_bytes": 152589,
+    "native_quantized": false,
+    "quantization_scope": "FP32 fake W4 weights, no packed int4 kernels"
+  },
+  {
+    "seed": 71,
+    "model": "W4_QAT_simulated",
+    "generated_class_agreement_proxy": 0.095,
+    "sample_seconds_200": 0.024530828000024485,
+    "state_dict_bytes": 152589,
+    "native_quantized": false,
+    "quantization_scope": "FP32 fake W4 weights, no packed int4 kernels"
+  },
+  {
+    "seed": 71,
+    "model": "fp32_matched_extra_steps",
+    "generated_class_agreement_proxy": 0.115,
+    "sample_seconds_200": 0.013232388999995237,
+    "state_dict_bytes": 152589,
+    "native_quantized": false,
+    "quantization_scope": "fp32_matched_extra_steps"
+  }
+]

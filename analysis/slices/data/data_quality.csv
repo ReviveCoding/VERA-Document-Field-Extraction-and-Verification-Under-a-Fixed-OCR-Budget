@@ -1,0 +1,7 @@
+split,fields,pages,blank_truth,duplicate_IDs,question_answer_seen_in_fit,repeated_question_answer_within_split
+additional,429,45,0,0,10,11
+external,287,60,0,0,0,14
+fit,397,83,0,0,,6
+gate,60,30,0,0,1,1
+original,93,47,0,0,2,2
+select,58,29,0,0,2,0

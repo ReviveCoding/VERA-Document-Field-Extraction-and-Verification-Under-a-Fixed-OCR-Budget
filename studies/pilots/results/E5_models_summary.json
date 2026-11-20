@@ -1,0 +1,134 @@
+[
+  {
+    "condition": "clean",
+    "model": "teacher_fp32",
+    "runs": 5,
+    "accuracy_mean": 0.9732590529247911,
+    "accuracy_sd": 0.010895602905631168,
+    "nll_mean": 0.13087770938873292,
+    "nll_sd": 0.060258999584747605,
+    "confidence_ece_mean": 0.021445959457779988,
+    "confidence_ece_sd": 0.009039226709428888
+  },
+  {
+    "condition": "iid_noise",
+    "model": "teacher_fp32",
+    "runs": 5,
+    "accuracy_mean": 0.9158774373259053,
+    "accuracy_sd": 0.010310170207978657,
+    "nll_mean": 0.37593990564346313,
+    "nll_sd": 0.10916440759679982,
+    "confidence_ece_mean": 0.05348903043688506,
+    "confidence_ece_sd": 0.011699299318123869
+  },
+  {
+    "condition": "noise_occlusion_shift",
+    "model": "teacher_fp32",
+    "runs": 5,
+    "accuracy_mean": 0.47966573816155994,
+    "accuracy_sd": 0.020221383189840174,
+    "nll_mean": 4.563046073913574,
+    "nll_sd": 0.35012561164042,
+    "confidence_ece_mean": 0.42487932345661283,
+    "confidence_ece_sd": 0.01819359974744949
+  },
+  {
+    "condition": "clean",
+    "model": "student_CE_fp32",
+    "runs": 5,
+    "accuracy_mean": 0.9665738161559888,
+    "accuracy_sd": 0.007369780810764891,
+    "nll_mean": 0.11692938506603241,
+    "nll_sd": 0.029828175207980992,
+    "confidence_ece_mean": 0.01848010020667797,
+    "confidence_ece_sd": 0.005807396757418929
+  },
+  {
+    "condition": "iid_noise",
+    "model": "student_CE_fp32",
+    "runs": 5,
+    "accuracy_mean": 0.9225626740947076,
+    "accuracy_sd": 0.010310170207978657,
+    "nll_mean": 0.2477449506521225,
+    "nll_sd": 0.03916491625833774,
+    "confidence_ece_mean": 0.02682958213731771,
+    "confidence_ece_sd": 0.006479680650472709
+  },
+  {
+    "condition": "noise_occlusion_shift",
+    "model": "student_CE_fp32",
+    "runs": 5,
+    "accuracy_mean": 0.5181058495821728,
+    "accuracy_sd": 0.022629633439097404,
+    "nll_mean": 2.2999009132385253,
+    "nll_sd": 0.14411161199377187,
+    "confidence_ece_mean": 0.2941114008426666,
+    "confidence_ece_sd": 0.023128105876025793
+  },
+  {
+    "condition": "clean",
+    "model": "student_KD_fp32",
+    "runs": 5,
+    "accuracy_mean": 0.962674094707521,
+    "accuracy_sd": 0.008024991805508582,
+    "nll_mean": 0.13317103534936905,
+    "nll_sd": 0.04660225906817901,
+    "confidence_ece_mean": 0.019238389584347395,
+    "confidence_ece_sd": 0.006919556486082085
+  },
+  {
+    "condition": "iid_noise",
+    "model": "student_KD_fp32",
+    "runs": 5,
+    "accuracy_mean": 0.9197771587743733,
+    "accuracy_sd": 0.01236342118171149,
+    "nll_mean": 0.28565179109573363,
+    "nll_sd": 0.06259509382092053,
+    "confidence_ece_mean": 0.03831429659158073,
+    "confidence_ece_sd": 0.008785870453338038
+  },
+  {
+    "condition": "noise_occlusion_shift",
+    "model": "student_KD_fp32",
+    "runs": 5,
+    "accuracy_mean": 0.5186629526462395,
+    "accuracy_sd": 0.01466038703837412,
+    "nll_mean": 3.26177716255188,
+    "nll_sd": 0.20450105666180862,
+    "confidence_ece_mean": 0.36364221930669877,
+    "confidence_ece_sd": 0.019190359672654266
+  },
+  {
+    "condition": "clean",
+    "model": "student_KD_int8",
+    "runs": 5,
+    "accuracy_mean": 0.962674094707521,
+    "accuracy_sd": 0.008024991805508582,
+    "nll_mean": 0.13379562497138978,
+    "nll_sd": 0.04574909526125969,
+    "confidence_ece_mean": 0.020758003793387027,
+    "confidence_ece_sd": 0.006545967526588439
+  },
+  {
+    "condition": "iid_noise",
+    "model": "student_KD_int8",
+    "runs": 5,
+    "accuracy_mean": 0.9192200557103064,
+    "accuracy_sd": 0.012457203217269008,
+    "nll_mean": 0.28577401041984557,
+    "nll_sd": 0.0625221775653316,
+    "confidence_ece_mean": 0.03856940377389491,
+    "confidence_ece_sd": 0.010084982018509513
+  },
+  {
+    "condition": "noise_occlusion_shift",
+    "model": "student_KD_int8",
+    "runs": 5,
+    "accuracy_mean": 0.5203342618384401,
+    "accuracy_sd": 0.014660387038374103,
+    "nll_mean": 3.2660537719726563,
+    "nll_sd": 0.2016627105999001,
+    "confidence_ece_mean": 0.36344061415839657,
+    "confidence_ece_sd": 0.021049979214045788
+  }
+]

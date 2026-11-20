@@ -1,0 +1,153 @@
+﻿dataset,arm,arm_name,comparator,comparator_name,metric,observed,baseline,primary_correct,baseline_correct
+FUNSD,01,기본 ROI,02,고정 우측 ROI,p50_region_seconds,0.91359,0.939772,80,87
+FUNSD,01,기본 ROI,02,고정 우측 ROI,p95_region_seconds,1.386708,1.463561,80,87
+VRDU,01,기본 ROI,02,고정 우측 ROI,char_error_rate,1.105104,1.111156,27,30
+FUNSD,03R,기존 쌍 보정 재구현,02,고정 우측 ROI,p50_region_seconds,0.91359,0.939772,80,87
+FUNSD,03R,기존 쌍 보정 재구현,02,고정 우측 ROI,p95_region_seconds,1.386708,1.463561,80,87
+VRDU,03R,기존 쌍 보정 재구현,02,고정 우측 ROI,char_error_rate,1.105104,1.111156,27,30
+FUNSD,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,anls,0.335606,0.318021,89,87
+FUNSD,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,alnum_only_nonempty_exact,142.0,130.0,89,87
+FUNSD,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,p50_region_seconds,0.454649,0.939772,89,87
+FUNSD,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,p95_region_seconds,1.221377,1.463561,89,87
+VRDU,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,anls,0.34649,0.133015,82,30
+VRDU,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,char_error_rate,0.951987,1.111156,82,30
+VRDU,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,alnum_only_nonempty_exact,91.0,35.0,82,30
+VRDU,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,p50_region_seconds,0.148088,0.315639,82,30
+FUNSD,05,정답 좌표 진단,02,고정 우측 ROI,anls,0.570061,0.318021,161,87
+FUNSD,05,정답 좌표 진단,02,고정 우측 ROI,char_error_rate,0.567625,0.79823,161,87
+FUNSD,05,정답 좌표 진단,02,고정 우측 ROI,alnum_only_nonempty_exact,263.0,130.0,161,87
+FUNSD,05,정답 좌표 진단,02,고정 우측 ROI,p50_region_seconds,0.918026,0.939772,161,87
+FUNSD,05,정답 좌표 진단,02,고정 우측 ROI,p95_region_seconds,1.438691,1.463561,161,87
+VRDU,05,정답 좌표 진단,02,고정 우측 ROI,anls,0.582201,0.133015,99,30
+VRDU,05,정답 좌표 진단,02,고정 우측 ROI,char_error_rate,0.572524,1.111156,99,30
+VRDU,05,정답 좌표 진단,02,고정 우측 ROI,alnum_only_nonempty_exact,167.0,35.0,99,30
+VRDU,05,정답 좌표 진단,02,고정 우측 ROI,p50_region_seconds,0.313813,0.315639,99,30
+FUNSD,06,자연 라벨 MLP,02,고정 우측 ROI,p50_region_seconds,0.863694,0.939772,77,87
+VRDU,06,자연 라벨 MLP,02,고정 우측 ROI,anls,0.17321,0.133015,40,30
+VRDU,06,자연 라벨 MLP,02,고정 우측 ROI,alnum_only_nonempty_exact,45.0,35.0,40,30
+FUNSD,07,목표 칸 교체,02,고정 우측 ROI,p50_region_seconds,0.860155,0.939772,69,87
+FUNSD,07,목표 칸 교체,02,고정 우측 ROI,p95_region_seconds,1.462668,1.463561,69,87
+VRDU,07,목표 칸 교체,02,고정 우측 ROI,anls,0.160939,0.133015,37,30
+VRDU,07,목표 칸 교체,02,고정 우측 ROI,alnum_only_nonempty_exact,42.0,35.0,37,30
+FUNSD,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,p50_region_seconds,0.884393,0.939772,63,87
+VRDU,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,anls,0.200354,0.133015,46,30
+VRDU,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,char_error_rate,0.961267,1.111156,46,30
+VRDU,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,alnum_only_nonempty_exact,52.0,35.0,46,30
+FUNSD,09,판독 가능 쌍,02,고정 우측 ROI,p50_region_seconds,0.848443,0.939772,65,87
+FUNSD,09,판독 가능 쌍,02,고정 우측 ROI,p95_region_seconds,1.402601,1.463561,65,87
+VRDU,09,판독 가능 쌍,02,고정 우측 ROI,anls,0.133576,0.133015,31,30
+VRDU,09,판독 가능 쌍,02,고정 우측 ROI,char_error_rate,1.025015,1.111156,31,30
+FUNSD,10,연속 관측 오류 보정,02,고정 우측 ROI,p50_region_seconds,0.859531,0.939772,77,87
+VRDU,10,연속 관측 오류 보정,02,고정 우측 ROI,anls,0.182203,0.133015,42,30
+VRDU,10,연속 관측 오류 보정,02,고정 우측 ROI,char_error_rate,1.060924,1.111156,42,30
+VRDU,10,연속 관측 오류 보정,02,고정 우측 ROI,alnum_only_nonempty_exact,47.0,35.0,42,30
+FUNSD,11,국소 네 변 직접 회귀,02,고정 우측 ROI,p50_region_seconds,0.800656,0.939772,59,87
+FUNSD,11,국소 네 변 직접 회귀,02,고정 우측 ROI,p95_region_seconds,1.341166,1.463561,59,87
+FUNSD,12,확장만 적용,02,고정 우측 ROI,p50_region_seconds,0.846139,0.939772,69,87
+FUNSD,12,확장만 적용,02,고정 우측 ROI,p95_region_seconds,1.424485,1.463561,69,87
+FUNSD,13,국소 확장 후 잔차 보정,02,고정 우측 ROI,p50_region_seconds,0.836117,0.939772,64,87
+FUNSD,13,국소 확장 후 잔차 보정,02,고정 우측 ROI,p95_region_seconds,1.315769,1.463561,64,87
+FUNSD,14,전역 후보 재선택,02,고정 우측 ROI,p50_region_seconds,0.881429,0.939772,71,87
+FUNSD,14,전역 후보 재선택,02,고정 우측 ROI,p95_region_seconds,1.42637,1.463561,71,87
+VRDU,14,전역 후보 재선택,02,고정 우측 ROI,anls,0.181163,0.133015,40,30
+VRDU,14,전역 후보 재선택,02,고정 우측 ROI,char_error_rate,1.041557,1.111156,40,30
+VRDU,14,전역 후보 재선택,02,고정 우측 ROI,alnum_only_nonempty_exact,47.0,35.0,40,30
+FUNSD,15,전역 재선택 후 ABC,02,고정 우측 ROI,p50_region_seconds,0.830688,0.939772,56,87
+FUNSD,15,전역 재선택 후 ABC,02,고정 우측 ROI,p95_region_seconds,1.438637,1.463561,56,87
+VRDU,15,전역 재선택 후 ABC,02,고정 우측 ROI,anls,0.174506,0.133015,33,30
+VRDU,15,전역 재선택 후 ABC,02,고정 우측 ROI,char_error_rate,1.006052,1.111156,33,30
+VRDU,15,전역 재선택 후 ABC,02,고정 우측 ROI,alnum_only_nonempty_exact,43.0,35.0,33,30
+FUNSD,16,순서 없는 MLP,02,고정 우측 ROI,p50_region_seconds,0.863694,0.939772,77,87
+VRDU,16,순서 없는 MLP,02,고정 우측 ROI,anls,0.17321,0.133015,40,30
+VRDU,16,순서 없는 MLP,02,고정 우측 ROI,alnum_only_nonempty_exact,45.0,35.0,40,30
+FUNSD,17,일반 LSTM,02,고정 우측 ROI,p50_region_seconds,0.863174,0.939772,82,87
+FUNSD,17,일반 LSTM,02,고정 우측 ROI,p95_region_seconds,1.459627,1.463561,82,87
+VRDU,17,일반 LSTM,02,고정 우측 ROI,anls,0.165902,0.133015,40,30
+VRDU,17,일반 LSTM,02,고정 우측 ROI,alnum_only_nonempty_exact,45.0,35.0,40,30
+FUNSD,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,p50_region_seconds,0.859531,0.939772,80,87
+FUNSD,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,p95_region_seconds,1.414435,1.463561,80,87
+VRDU,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,anls,0.169552,0.133015,41,30
+VRDU,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,alnum_only_nonempty_exact,46.0,35.0,41,30
+VRDU,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,p50_region_seconds,0.315448,0.315639,41,30
+FUNSD,19,PHT 관측 순서 치환,02,고정 우측 ROI,p50_region_seconds,0.863694,0.939772,81,87
+FUNSD,19,PHT 관측 순서 치환,02,고정 우측 ROI,p95_region_seconds,1.459627,1.463561,81,87
+VRDU,19,PHT 관측 순서 치환,02,고정 우측 ROI,anls,0.169552,0.133015,41,30
+VRDU,19,PHT 관측 순서 치환,02,고정 우측 ROI,alnum_only_nonempty_exact,46.0,35.0,41,30
+FUNSD,20,PHT 관측 두 번 중복,02,고정 우측 ROI,p50_region_seconds,0.859531,0.939772,80,87
+FUNSD,20,PHT 관측 두 번 중복,02,고정 우측 ROI,p95_region_seconds,1.414435,1.463561,80,87
+VRDU,20,PHT 관측 두 번 중복,02,고정 우측 ROI,anls,0.169552,0.133015,41,30
+VRDU,20,PHT 관측 두 번 중복,02,고정 우측 ROI,alnum_only_nonempty_exact,46.0,35.0,41,30
+VRDU,20,PHT 관측 두 번 중복,02,고정 우측 ROI,p50_region_seconds,0.315448,0.315639,41,30
+VRDU,21,Tesseract PSM7 원문,02,고정 우측 ROI,char_error_rate,1.071616,1.111156,29,30
+VRDU,21,Tesseract PSM7 원문,02,고정 우측 ROI,alnum_only_nonempty_exact,36.0,35.0,29,30
+VRDU,22,Tesseract PSM6 원문,02,고정 우측 ROI,anls,0.135597,0.133015,28,30
+VRDU,22,Tesseract PSM6 원문,02,고정 우측 ROI,alnum_only_nonempty_exact,36.0,35.0,28,30
+FUNSD,23,CNN-BiLSTM-CTC 원문,02,고정 우측 ROI,p50_region_seconds,0.001488,0.939772,6,87
+FUNSD,23,CNN-BiLSTM-CTC 원문,02,고정 우측 ROI,p95_region_seconds,0.004127,1.463561,6,87
+VRDU,23,CNN-BiLSTM-CTC 원문,02,고정 우측 ROI,char_error_rate,0.964898,1.111156,3,30
+VRDU,23,CNN-BiLSTM-CTC 원문,02,고정 우측 ROI,p50_region_seconds,0.001577,0.315639,3,30
+VRDU,23,CNN-BiLSTM-CTC 원문,02,고정 우측 ROI,p95_region_seconds,0.004698,0.667708,3,30
+FUNSD,24,공식 TrOCR 원문,02,고정 우측 ROI,anls,0.322089,0.318021,77,87
+VRDU,24,공식 TrOCR 원문,02,고정 우측 ROI,anls,0.139272,0.133015,28,30
+VRDU,25,판독기 사전 선택,02,고정 우측 ROI,char_error_rate,1.07444,1.111156,25,30
+VRDU,26,새 판독 항상 승인,02,고정 우측 ROI,char_error_rate,1.071616,1.111156,29,30
+VRDU,26,새 판독 항상 승인,02,고정 우측 ROI,alnum_only_nonempty_exact,36.0,35.0,29,30
+FUNSD,28,위치·판독 근거 사후 승인,02,고정 우측 ROI,anls,0.319571,0.318021,85,87
+FUNSD,28,위치·판독 근거 사후 승인,02,고정 우측 ROI,char_error_rate,0.79762,0.79823,85,87
+VRDU,28,위치·판독 근거 사후 승인,02,고정 우측 ROI,alnum_only_nonempty_exact,36.0,35.0,29,30
+FUNSD,29,위치와 판독기 결합 후 승인,02,고정 우측 ROI,anls,0.319161,0.318021,81,87
+FUNSD,29,위치와 판독기 결합 후 승인,02,고정 우측 ROI,char_error_rate,0.795103,0.79823,81,87
+VRDU,29,위치와 판독기 결합 후 승인,02,고정 우측 ROI,anls,0.133329,0.133015,25,30
+VRDU,29,위치와 판독기 결합 후 승인,02,고정 우측 ROI,char_error_rate,1.102885,1.111156,25,30
+FUNSD,18,PHT 상태 감독 LSTM,17,일반 LSTM,char_error_rate,0.910138,0.913952,80,82
+FUNSD,18,PHT 상태 감독 LSTM,17,일반 LSTM,p50_region_seconds,0.859531,0.863174,80,82
+FUNSD,18,PHT 상태 감독 LSTM,17,일반 LSTM,p95_region_seconds,1.414435,1.459627,80,82
+VRDU,18,PHT 상태 감독 LSTM,17,일반 LSTM,anls,0.169552,0.165902,41,40
+VRDU,18,PHT 상태 감독 LSTM,17,일반 LSTM,char_error_rate,1.243696,1.713335,41,40
+VRDU,18,PHT 상태 감독 LSTM,17,일반 LSTM,alnum_only_nonempty_exact,46.0,45.0,41,40
+VRDU,18,PHT 상태 감독 LSTM,17,일반 LSTM,p50_region_seconds,0.315448,0.328873,41,40
+VRDU,18,PHT 상태 감독 LSTM,17,일반 LSTM,p95_region_seconds,0.743351,0.747109,41,40
+FUNSD,17,일반 LSTM,16,순서 없는 MLP,anls,0.297782,0.278499,82,77
+FUNSD,17,일반 LSTM,16,순서 없는 MLP,char_error_rate,0.913952,0.920513,82,77
+FUNSD,17,일반 LSTM,16,순서 없는 MLP,alnum_only_nonempty_exact,126.0,118.0,82,77
+FUNSD,17,일반 LSTM,16,순서 없는 MLP,p50_region_seconds,0.863174,0.863694,82,77
+FUNSD,17,일반 LSTM,16,순서 없는 MLP,p95_region_seconds,1.459627,1.468795,82,77
+VRDU,17,일반 LSTM,16,순서 없는 MLP,p50_region_seconds,0.328873,0.347952,40,40
+FUNSD,15,전역 재선택 후 ABC,14,전역 후보 재선택,anls,0.271541,0.269467,56,71
+FUNSD,15,전역 재선택 후 ABC,14,전역 후보 재선택,char_error_rate,0.893051,0.909223,56,71
+FUNSD,15,전역 재선택 후 ABC,14,전역 후보 재선택,p50_region_seconds,0.830688,0.881429,56,71
+VRDU,15,전역 재선택 후 ABC,14,전역 후보 재선택,char_error_rate,1.006052,1.041557,33,40
+VRDU,15,전역 재선택 후 ABC,14,전역 후보 재선택,p50_region_seconds,0.333412,0.405398,33,40
+VRDU,15,전역 재선택 후 ABC,14,전역 후보 재선택,p95_region_seconds,0.809847,1.260942,33,40
+FUNSD,13,국소 확장 후 잔차 보정,11,국소 네 변 직접 회귀,anls,0.302062,0.29077,64,59
+FUNSD,13,국소 확장 후 잔차 보정,11,국소 네 변 직접 회귀,char_error_rate,0.809139,0.81013,64,59
+FUNSD,13,국소 확장 후 잔차 보정,11,국소 네 변 직접 회귀,alnum_only_nonempty_exact,108.0,103.0,64,59
+FUNSD,13,국소 확장 후 잔차 보정,11,국소 네 변 직접 회귀,p95_region_seconds,1.315769,1.341166,64,59
+VRDU,13,국소 확장 후 잔차 보정,11,국소 네 변 직접 회귀,char_error_rate,1.132742,1.13839,19,21
+VRDU,13,국소 확장 후 잔차 보정,11,국소 네 변 직접 회귀,p95_region_seconds,0.718558,0.775964,19,21
+FUNSD,10,연속 관측 오류 보정,08,목표 및 이웃 칸 교체,anls,0.277982,0.248631,77,63
+FUNSD,10,연속 관측 오류 보정,08,목표 및 이웃 칸 교체,char_error_rate,0.908536,0.938744,77,63
+FUNSD,10,연속 관측 오류 보정,08,목표 및 이웃 칸 교체,alnum_only_nonempty_exact,117.0,103.0,77,63
+FUNSD,10,연속 관측 오류 보정,08,목표 및 이웃 칸 교체,p50_region_seconds,0.859531,0.884393,77,63
+FUNSD,10,연속 관측 오류 보정,08,목표 및 이웃 칸 교체,p95_region_seconds,1.474784,1.511119,77,63
+VRDU,10,연속 관측 오류 보정,08,목표 및 이웃 칸 교체,p95_region_seconds,0.744735,0.769207,42,46
+FUNSD,10,연속 관측 오류 보정,06,자연 라벨 MLP,char_error_rate,0.908536,0.920513,77,77
+FUNSD,10,연속 관측 오류 보정,06,자연 라벨 MLP,p50_region_seconds,0.859531,0.863694,77,77
+VRDU,10,연속 관측 오류 보정,06,자연 라벨 MLP,anls,0.182203,0.17321,42,40
+VRDU,10,연속 관측 오류 보정,06,자연 라벨 MLP,char_error_rate,1.060924,1.264474,42,40
+VRDU,10,연속 관측 오류 보정,06,자연 라벨 MLP,alnum_only_nonempty_exact,47.0,45.0,42,40
+FUNSD,24,공식 TrOCR 원문,21,Tesseract PSM7 원문,anls,0.322089,0.288708,77,77
+FUNSD,24,공식 TrOCR 원문,21,Tesseract PSM7 원문,char_error_rate,0.807995,0.82554,77,77
+FUNSD,24,공식 TrOCR 원문,21,Tesseract PSM7 원문,alnum_only_nonempty_exact,125.0,120.0,77,77
+VRDU,24,공식 TrOCR 원문,21,Tesseract PSM7 원문,anls,0.139272,0.130389,28,29
+FUNSD,22,Tesseract PSM6 원문,21,Tesseract PSM7 원문,anls,0.303388,0.288708,82,77
+FUNSD,22,Tesseract PSM6 원문,21,Tesseract PSM7 원문,alnum_only_nonempty_exact,123.0,120.0,82,77
+VRDU,22,Tesseract PSM6 원문,21,Tesseract PSM7 원문,anls,0.135597,0.130389,28,29
+VRDU,08,목표 및 이웃 칸 교체,07,목표 칸 교체,anls,0.200354,0.160939,46,37
+VRDU,08,목표 및 이웃 칸 교체,07,목표 칸 교체,char_error_rate,0.961267,1.206577,46,37
+VRDU,08,목표 및 이웃 칸 교체,07,목표 칸 교체,alnum_only_nonempty_exact,52.0,42.0,46,37
+VRDU,08,목표 및 이웃 칸 교체,07,목표 칸 교체,p95_region_seconds,0.769207,0.76958,46,37
+FUNSD,09,판독 가능 쌍,08,목표 및 이웃 칸 교체,char_error_rate,0.930353,0.938744,65,63
+FUNSD,09,판독 가능 쌍,08,목표 및 이웃 칸 교체,p50_region_seconds,0.848443,0.884393,65,63
+FUNSD,09,판독 가능 쌍,08,목표 및 이웃 칸 교체,p95_region_seconds,1.402601,1.511119,65,63
+VRDU,09,판독 가능 쌍,08,목표 및 이웃 칸 교체,p95_region_seconds,0.689389,0.769207,31,46

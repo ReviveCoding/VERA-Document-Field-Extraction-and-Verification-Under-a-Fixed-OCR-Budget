@@ -1,0 +1,402 @@
+[
+  {
+    "seed": 11,
+    "method": "proxy_only",
+    "distribution": "iid",
+    "coverage": 0.4308,
+    "true_error": 0.08681522748375116,
+    "judge_error": 0.05385329619312906,
+    "calibrated_bound": 0.08878972972546605,
+    "risk_claim_valid_distribution": true
+  },
+  {
+    "seed": 11,
+    "method": "proxy_only",
+    "distribution": "shift",
+    "coverage": 0.4314,
+    "true_error": 0.1599443671766342,
+    "judge_error": 0.0584144645340751,
+    "calibrated_bound": 0.08878972972546605,
+    "risk_claim_valid_distribution": false
+  },
+  {
+    "seed": 11,
+    "method": "gold_direct",
+    "distribution": "iid",
+    "coverage": 0.2782,
+    "true_error": 0.06973400431344356,
+    "judge_error": 0.05176132278936017,
+    "calibrated_bound": 0.08871736305317318,
+    "risk_claim_valid_distribution": true
+  },
+  {
+    "seed": 11,
+    "method": "gold_direct",
+    "distribution": "shift",
+    "coverage": 0.2282,
+    "true_error": 0.10780017528483786,
+    "judge_error": 0.049079754601226995,
+    "calibrated_bound": 0.08871736305317318,
+    "risk_claim_valid_distribution": false
+  },
+  {
+    "seed": 11,
+    "method": "two_bound_sum",
+    "distribution": "iid",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "risk_claim_valid_distribution": true
+  },
+  {
+    "seed": 11,
+    "method": "two_bound_sum",
+    "distribution": "shift",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "risk_claim_valid_distribution": false
+  },
+  {
+    "seed": 11,
+    "method": "joint_error_envelope",
+    "distribution": "iid",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "risk_claim_valid_distribution": true
+  },
+  {
+    "seed": 11,
+    "method": "joint_error_envelope",
+    "distribution": "shift",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "risk_claim_valid_distribution": false
+  },
+  {
+    "seed": 23,
+    "method": "proxy_only",
+    "distribution": "iid",
+    "coverage": 0.231,
+    "true_error": 0.07705627705627706,
+    "judge_error": 0.050216450216450215,
+    "calibrated_bound": 0.08857381618822799,
+    "risk_claim_valid_distribution": true
+  },
+  {
+    "seed": 23,
+    "method": "proxy_only",
+    "distribution": "shift",
+    "coverage": 0.193,
+    "true_error": 0.10880829015544041,
+    "judge_error": 0.04766839378238342,
+    "calibrated_bound": 0.08857381618822799,
+    "risk_claim_valid_distribution": false
+  },
+  {
+    "seed": 23,
+    "method": "gold_direct",
+    "distribution": "iid",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "risk_claim_valid_distribution": true
+  },
+  {
+    "seed": 23,
+    "method": "gold_direct",
+    "distribution": "shift",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "risk_claim_valid_distribution": false
+  },
+  {
+    "seed": 23,
+    "method": "two_bound_sum",
+    "distribution": "iid",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "risk_claim_valid_distribution": true
+  },
+  {
+    "seed": 23,
+    "method": "two_bound_sum",
+    "distribution": "shift",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "risk_claim_valid_distribution": false
+  },
+  {
+    "seed": 23,
+    "method": "joint_error_envelope",
+    "distribution": "iid",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "risk_claim_valid_distribution": true
+  },
+  {
+    "seed": 23,
+    "method": "joint_error_envelope",
+    "distribution": "shift",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "risk_claim_valid_distribution": false
+  },
+  {
+    "seed": 37,
+    "method": "proxy_only",
+    "distribution": "iid",
+    "coverage": 0.4634,
+    "true_error": 0.09192921881743633,
+    "judge_error": 0.05912818299525248,
+    "calibrated_bound": 0.07917439361118678,
+    "risk_claim_valid_distribution": true
+  },
+  {
+    "seed": 37,
+    "method": "proxy_only",
+    "distribution": "shift",
+    "coverage": 0.4558,
+    "true_error": 0.1619131197893813,
+    "judge_error": 0.05923650724001755,
+    "calibrated_bound": 0.07917439361118678,
+    "risk_claim_valid_distribution": false
+  },
+  {
+    "seed": 37,
+    "method": "gold_direct",
+    "distribution": "iid",
+    "coverage": 0.3208,
+    "true_error": 0.064214463840399,
+    "judge_error": 0.04738154613466334,
+    "calibrated_bound": 0.08455033916238038,
+    "risk_claim_valid_distribution": true
+  },
+  {
+    "seed": 37,
+    "method": "gold_direct",
+    "distribution": "shift",
+    "coverage": 0.2914,
+    "true_error": 0.11393273850377487,
+    "judge_error": 0.04941660947151681,
+    "calibrated_bound": 0.08455033916238038,
+    "risk_claim_valid_distribution": false
+  },
+  {
+    "seed": 37,
+    "method": "two_bound_sum",
+    "distribution": "iid",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "risk_claim_valid_distribution": true
+  },
+  {
+    "seed": 37,
+    "method": "two_bound_sum",
+    "distribution": "shift",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "risk_claim_valid_distribution": false
+  },
+  {
+    "seed": 37,
+    "method": "joint_error_envelope",
+    "distribution": "iid",
+    "coverage": 0.3208,
+    "true_error": 0.064214463840399,
+    "judge_error": 0.04738154613466334,
+    "calibrated_bound": 0.09441712736426094,
+    "risk_claim_valid_distribution": true
+  },
+  {
+    "seed": 37,
+    "method": "joint_error_envelope",
+    "distribution": "shift",
+    "coverage": 0.2914,
+    "true_error": 0.11393273850377487,
+    "judge_error": 0.04941660947151681,
+    "calibrated_bound": 0.09441712736426094,
+    "risk_claim_valid_distribution": false
+  },
+  {
+    "seed": 51,
+    "method": "proxy_only",
+    "distribution": "iid",
+    "coverage": 0.6194,
+    "true_error": 0.11462705844365514,
+    "judge_error": 0.07168227316758154,
+    "calibrated_bound": 0.09550742131959558,
+    "risk_claim_valid_distribution": true
+  },
+  {
+    "seed": 51,
+    "method": "proxy_only",
+    "distribution": "shift",
+    "coverage": 0.6034,
+    "true_error": 0.19986741796486576,
+    "judge_error": 0.06927411335764004,
+    "calibrated_bound": 0.09550742131959558,
+    "risk_claim_valid_distribution": false
+  },
+  {
+    "seed": 51,
+    "method": "gold_direct",
+    "distribution": "iid",
+    "coverage": 0.2892,
+    "true_error": 0.0656984785615491,
+    "judge_error": 0.04495159059474412,
+    "calibrated_bound": 0.08986583343048493,
+    "risk_claim_valid_distribution": true
+  },
+  {
+    "seed": 51,
+    "method": "gold_direct",
+    "distribution": "shift",
+    "coverage": 0.2488,
+    "true_error": 0.1085209003215434,
+    "judge_error": 0.04903536977491962,
+    "calibrated_bound": 0.08986583343048493,
+    "risk_claim_valid_distribution": false
+  },
+  {
+    "seed": 51,
+    "method": "two_bound_sum",
+    "distribution": "iid",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "risk_claim_valid_distribution": true
+  },
+  {
+    "seed": 51,
+    "method": "two_bound_sum",
+    "distribution": "shift",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "risk_claim_valid_distribution": false
+  },
+  {
+    "seed": 51,
+    "method": "joint_error_envelope",
+    "distribution": "iid",
+    "coverage": 0.1358,
+    "true_error": 0.047128129602356406,
+    "judge_error": 0.030927835051546393,
+    "calibrated_bound": 0.0878268144428672,
+    "risk_claim_valid_distribution": true
+  },
+  {
+    "seed": 51,
+    "method": "joint_error_envelope",
+    "distribution": "shift",
+    "coverage": 0.0914,
+    "true_error": 0.08096280087527352,
+    "judge_error": 0.045951859956236324,
+    "calibrated_bound": 0.0878268144428672,
+    "risk_claim_valid_distribution": false
+  },
+  {
+    "seed": 71,
+    "method": "proxy_only",
+    "distribution": "iid",
+    "coverage": 0.455,
+    "true_error": 0.09230769230769231,
+    "judge_error": 0.06153846153846154,
+    "calibrated_bound": 0.08116476895965828,
+    "risk_claim_valid_distribution": true
+  },
+  {
+    "seed": 71,
+    "method": "proxy_only",
+    "distribution": "shift",
+    "coverage": 0.4694,
+    "true_error": 0.17213463996591394,
+    "judge_error": 0.06817213463996591,
+    "calibrated_bound": 0.08116476895965828,
+    "risk_claim_valid_distribution": false
+  },
+  {
+    "seed": 71,
+    "method": "gold_direct",
+    "distribution": "iid",
+    "coverage": 0.315,
+    "true_error": 0.061587301587301586,
+    "judge_error": 0.04507936507936508,
+    "calibrated_bound": 0.08568442540370307,
+    "risk_claim_valid_distribution": true
+  },
+  {
+    "seed": 71,
+    "method": "gold_direct",
+    "distribution": "shift",
+    "coverage": 0.3008,
+    "true_error": 0.11037234042553191,
+    "judge_error": 0.05518617021276596,
+    "calibrated_bound": 0.08568442540370307,
+    "risk_claim_valid_distribution": false
+  },
+  {
+    "seed": 71,
+    "method": "two_bound_sum",
+    "distribution": "iid",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "risk_claim_valid_distribution": true
+  },
+  {
+    "seed": 71,
+    "method": "two_bound_sum",
+    "distribution": "shift",
+    "coverage": 0.0,
+    "true_error": null,
+    "judge_error": null,
+    "calibrated_bound": null,
+    "risk_claim_valid_distribution": false
+  },
+  {
+    "seed": 71,
+    "method": "joint_error_envelope",
+    "distribution": "iid",
+    "coverage": 0.315,
+    "true_error": 0.061587301587301586,
+    "judge_error": 0.04507936507936508,
+    "calibrated_bound": 0.09476331291385721,
+    "risk_claim_valid_distribution": true
+  },
+  {
+    "seed": 71,
+    "method": "joint_error_envelope",
+    "distribution": "shift",
+    "coverage": 0.3008,
+    "true_error": 0.11037234042553191,
+    "judge_error": 0.05518617021276596,
+    "calibrated_bound": 0.09476331291385721,
+    "risk_claim_valid_distribution": false
+  }
+]

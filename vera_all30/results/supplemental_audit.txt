@@ -1,0 +1,63 @@
+dev eligible 337 pages 28
+  nearest 0
+  directional 20
+  geom 84
+  ocrhist 110
+ directional to geometry (0.18991097922848665, 0.12352941176470589, 0.27241379310344827)
+test eligible 522 pages 47
+  nearest 2
+  directional 32
+  geom 115
+  ocrhist 108
+ directional to geometry (0.15900383141762453, 0.11456628477905073, 0.2036036036036036)
+ intervention natural 125
+ intervention target 89
+ intervention paired 110
+ intervention readable 113
+ intervention bayes 91
+ shortlist mlp 48
+ shortlist lstm 54
+ shortlist pht 51
+ shortlist perm 53
+ shortlist dup 52
+external eligible 135 pages 48
+  nearest 0
+  directional 4
+  geom 9
+  ocrhist 3
+ directional to geometry (0.037037037037037035, -0.022222222222222223, 0.1)
+ intervention natural 10
+ intervention target 10
+ intervention paired 10
+ intervention readable 9
+ intervention bayes 9
+ shortlist mlp 3
+ shortlist lstm 4
+ shortlist pht 3
+ shortlist perm 4
+ shortlist dup 2
+given proposals nearest 77 0.10453506700342595
+given proposals direction 256 0.34857492542307383
+given proposals direction_direct 256 0.3637049663984972
+given proposals direction_expand 256 0.3491059428868781
+given proposals direction_abc 256 0.3656060885024046
+given proposals hist 456 0.6178739135649565
+given proposals hist_direct 456 0.646432927651843
+given proposals hist_expand 456 0.619987549198079
+given proposals hist_abc 456 0.6521740258313546
+given proposals mlp 449 0.6063708797413266
+given proposals lstm 450 0.6092876227311714
+given proposals pht 447 0.6042879559390549
+given proposals perm 445 0.6018924075491683
+given proposals dup 447 0.6047161735902835
+raw scan auto_direction [2, 2, 2]
+raw scan auto_direction_direct [2, 0, 0]
+raw scan auto_direction_expand [2, 1, 0]
+raw scan auto_direction_abc [2, 2, 0]
+raw scan auto_hist [2, 4, 2]
+raw scan auto_hist_direct [2, 2, 0]
+raw scan auto_hist_expand [2, 3, 0]
+raw scan auto_hist_abc [2, 2, 0]
+raw scan auto_pht [1, 4, 4]
+raw scan known_hist [7, 6, 2]
+correct CTC oracle crop 14

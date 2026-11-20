@@ -1,0 +1,17 @@
+track,component,row_unit,rows,denominator,result_file
+R0,기존 CPU 재현,평균 지표의 원본과 재실행 짝,648,원 패키지 5개 시드,pilot_paired_reproduction.csv
+R1,실제 문서 판독,본 실험과 네 진단 조건별 정답 문자열,3718,전체 학습·개발·보정·시험 및 64문항 진단,doc_generations.jsonl
+R2,호출 예산,예산×정책,25,200 시험 질문,doc_policy.csv
+R2 추가,유료 사전 검사,가격×이용률×예산×정책×평가 분할,216,관측 정답과 가정한 비용,doc_paid_screen.csv
+R3,고정 출력의 감사,판독기×gold 예산×검증법,60,같은 200 발췌본 시험 질문,doc_audit.csv
+R4,문서 위치,약한 정답과 방법별 평가,1152,192 위치 식별 가능 문항,doc_boxes.csv
+R5,실제 숫자 영상,시드 포함 조건 및 정책 행,2625,5개 원본 분할 및 인공 관측 훼손,digit_policies.csv
+R6,작은 diffusion,시드×생성기×고정 평가기,50,시드·생성기당 200개,diffusion_factorial.csv
+R7,영수증 자원 모의,시드×정확도×가격×검사 비율,480,"시드당 48,000 모의 요청",receipt_capacity.csv
+R8 코드,토큰 선택 후학습,시드×학습법×공개검사 조건,140,"128개 시험 문제, 별도 31 입력",code_posttraining.csv
+R8 거래,관측 라벨·개체 전이,시드×학습법×검토 용량,45,"시드마다 16,000건의 모의 거래",transaction_simulated.csv
+R8 서비스,실제 CPU HTTP,정상 입력 요청별 지연,1077,359개 질문을 3가지 동시성에서 반복,local_http_raw.csv
+추가 해상도,실제 문서의 타일·복제 대조,두 조건별 생성 답,400,동일 200문항 및 73페이지,doc_detail_predictions.jsonl
+추가 교호작용,상세 영상과 관련 OCR의 2×2,OCR 사용 두 조건의 새 생성 답,400,같은 200문항을 기존 400답과 짝지음,doc_detail_ocr_predictions.jsonl
+코드 검사 순서,세 단계까지의 조회와 정지,시험 문제×순서 정책,512,128문제·학습으로 정한 순서,code_sequential_rows.csv
+코드 정답 재감사,공개·기존 입력과 값이 다른 평가,문제별 4후보의 새 31개 검사,128,"15,872회 후보 실행",code_fresh_checks.jsonl

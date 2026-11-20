@@ -1,0 +1,11 @@
+{
+  "registered_utc": "2026-11-20T04:39:28.175363+00:00",
+  "trigger": "v1 overconservative two-bound sum; constrained repair loses to equal-information direct correction",
+  "new_rng_offset": 90000,
+  "fixed_design": [
+    "Single binary union loss max(true_error,proxy_error), calibrated on fresh gold audit examples",
+    "Geometry architecture selected on independent 1000-sample development set only; fresh test for confirmation",
+    "Retain original runs; do not tune on v2 test outcomes"
+  ],
+  "novelty_warning": "Union-event identity and model selection are standard, not original theorems"
+}

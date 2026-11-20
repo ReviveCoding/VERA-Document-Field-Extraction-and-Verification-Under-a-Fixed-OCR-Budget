@@ -1,0 +1,2 @@
+d0a3c64157f702ef56eaa1446ae9261ab077622396d6fc641ff919050c219fae  vera_next/protocol/design_v1.txt
+c5f3850b21f86c90fb604d6d774a68b10f652c818901ea7bf5500083a59cca8b  vera_next/protocol/design_v2.txt

@@ -1,0 +1,13 @@
+{
+  "access_utc": "2026-11-20T04:30:43.126576+00:00",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "torch": "2.10.0+cpu",
+  "cuda_available": false,
+  "mps_available": false,
+  "cpu_count": 5,
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0",
+  "thread_limit": 2
+}

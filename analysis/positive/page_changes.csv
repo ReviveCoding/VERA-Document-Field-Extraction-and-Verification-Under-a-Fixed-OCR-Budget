@@ -1,0 +1,468 @@
+﻿dataset,page,arm,arm_name,comparator,comparator_name,n,net
+FUNSD,82253058_3059,01,기본 ROI,02,고정 우측 ROI,13,1
+FUNSD,82253058_3059,03R,기존 쌍 보정 재구현,02,고정 우측 ROI,13,1
+FUNSD,82250337_0338,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,14,1
+FUNSD,82253058_3059,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,13,1
+FUNSD,82491256,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,7,1
+FUNSD,82837252,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,6,1
+FUNSD,83823750,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,10,3
+FUNSD,86075409_5410,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,15,2
+FUNSD,86328049_8050,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,36,1
+FUNSD,87125460,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,10,2
+FUNSD,89856243,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,11,1
+FUNSD,82200067_0069,05,정답 좌표 진단,02,고정 우측 ROI,10,2
+FUNSD,82250337_0338,05,정답 좌표 진단,02,고정 우측 ROI,14,3
+FUNSD,82251504,05,정답 좌표 진단,02,고정 우측 ROI,10,1
+FUNSD,82252956_2958,05,정답 좌표 진단,02,고정 우측 ROI,10,2
+FUNSD,82254765,05,정답 좌표 진단,02,고정 우측 ROI,13,3
+FUNSD,82491256,05,정답 좌표 진단,02,고정 우측 ROI,7,1
+FUNSD,82837252,05,정답 좌표 진단,02,고정 우측 ROI,6,2
+FUNSD,83573282,05,정답 좌표 진단,02,고정 우측 ROI,5,1
+FUNSD,83624198,05,정답 좌표 진단,02,고정 우측 ROI,12,1
+FUNSD,83641919_1921,05,정답 좌표 진단,02,고정 우측 ROI,17,7
+FUNSD,83772145,05,정답 좌표 진단,02,고정 우측 ROI,8,2
+FUNSD,83823750,05,정답 좌표 진단,02,고정 우측 ROI,10,3
+FUNSD,83996357,05,정답 좌표 진단,02,고정 우측 ROI,16,3
+FUNSD,86075409_5410,05,정답 좌표 진단,02,고정 우측 ROI,15,1
+FUNSD,86220490,05,정답 좌표 진단,02,고정 우측 ROI,8,2
+FUNSD,86230203_0206,05,정답 좌표 진단,02,고정 우측 ROI,5,1
+FUNSD,86236474_6476,05,정답 좌표 진단,02,고정 우측 ROI,8,1
+FUNSD,86328049_8050,05,정답 좌표 진단,02,고정 우측 ROI,36,5
+FUNSD,87086073,05,정답 좌표 진단,02,고정 우측 ROI,6,2
+FUNSD,87093315_87093318,05,정답 좌표 진단,02,고정 우측 ROI,40,9
+FUNSD,87125460,05,정답 좌표 진단,02,고정 우측 ROI,10,2
+FUNSD,87147607,05,정답 좌표 진단,02,고정 우측 ROI,8,3
+FUNSD,87428306,05,정답 좌표 진단,02,고정 우측 ROI,8,1
+FUNSD,87528321,05,정답 좌표 진단,02,고정 우측 ROI,16,1
+FUNSD,87594142_87594144,05,정답 좌표 진단,02,고정 우측 ROI,21,9
+FUNSD,89856243,05,정답 좌표 진단,02,고정 우측 ROI,11,4
+FUNSD,91814768_91814769,05,정답 좌표 진단,02,고정 우측 ROI,15,1
+FUNSD,92380595,05,정답 좌표 진단,02,고정 우측 ROI,20,2
+FUNSD,93106788,05,정답 좌표 진단,02,고정 우측 ROI,10,2
+FUNSD,82837252,06,자연 라벨 MLP,02,고정 우측 ROI,6,1
+FUNSD,87428306,06,자연 라벨 MLP,02,고정 우측 ROI,8,1
+FUNSD,87594142_87594144,06,자연 라벨 MLP,02,고정 우측 ROI,21,1
+FUNSD,87594142_87594144,07,목표 칸 교체,02,고정 우측 ROI,21,1
+FUNSD,87428306,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,8,1
+FUNSD,87594142_87594144,09,판독 가능 쌍,02,고정 우측 ROI,21,1
+FUNSD,87428306,10,연속 관측 오류 보정,02,고정 우측 ROI,8,1
+FUNSD,87594142_87594144,10,연속 관측 오류 보정,02,고정 우측 ROI,21,1
+FUNSD,86075409_5410,11,국소 네 변 직접 회귀,02,고정 우측 ROI,15,1
+FUNSD,82491256,12,확장만 적용,02,고정 우측 ROI,7,1
+FUNSD,86236474_6476,12,확장만 적용,02,고정 우측 ROI,8,1
+FUNSD,86236474_6476,13,국소 확장 후 잔차 보정,02,고정 우측 ROI,8,1
+FUNSD,82253058_3059,14,전역 후보 재선택,02,고정 우측 ROI,13,1
+FUNSD,87428306,14,전역 후보 재선택,02,고정 우측 ROI,8,1
+FUNSD,87594142_87594144,14,전역 후보 재선택,02,고정 우측 ROI,21,1
+FUNSD,87428306,15,전역 재선택 후 ABC,02,고정 우측 ROI,8,1
+FUNSD,87594142_87594144,15,전역 재선택 후 ABC,02,고정 우측 ROI,21,1
+FUNSD,82837252,16,순서 없는 MLP,02,고정 우측 ROI,6,1
+FUNSD,87428306,16,순서 없는 MLP,02,고정 우측 ROI,8,1
+FUNSD,87594142_87594144,16,순서 없는 MLP,02,고정 우측 ROI,21,1
+FUNSD,82837252,17,일반 LSTM,02,고정 우측 ROI,6,1
+FUNSD,87428306,17,일반 LSTM,02,고정 우측 ROI,8,1
+FUNSD,87594142_87594144,17,일반 LSTM,02,고정 우측 ROI,21,1
+FUNSD,82837252,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,6,1
+FUNSD,87428306,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,8,1
+FUNSD,87594142_87594144,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,21,1
+FUNSD,82837252,19,PHT 관측 순서 치환,02,고정 우측 ROI,6,1
+FUNSD,87428306,19,PHT 관측 순서 치환,02,고정 우측 ROI,8,1
+FUNSD,87594142_87594144,19,PHT 관측 순서 치환,02,고정 우측 ROI,21,1
+FUNSD,82837252,20,PHT 관측 두 번 중복,02,고정 우측 ROI,6,1
+FUNSD,87428306,20,PHT 관측 두 번 중복,02,고정 우측 ROI,8,1
+FUNSD,87594142_87594144,20,PHT 관측 두 번 중복,02,고정 우측 ROI,21,1
+FUNSD,82250337_0338,21,Tesseract PSM7 원문,02,고정 우측 ROI,14,1
+FUNSD,82253245_3247,21,Tesseract PSM7 원문,02,고정 우측 ROI,3,1
+FUNSD,82250337_0338,22,Tesseract PSM6 원문,02,고정 우측 ROI,14,1
+FUNSD,82253245_3247,22,Tesseract PSM6 원문,02,고정 우측 ROI,3,1
+FUNSD,85240939,22,Tesseract PSM6 원문,02,고정 우측 ROI,8,1
+FUNSD,86075409_5410,22,Tesseract PSM6 원문,02,고정 우측 ROI,15,2
+FUNSD,82092117,24,공식 TrOCR 원문,02,고정 우측 ROI,9,1
+FUNSD,82200067_0069,24,공식 TrOCR 원문,02,고정 우측 ROI,10,1
+FUNSD,82250337_0338,24,공식 TrOCR 원문,02,고정 우측 ROI,14,1
+FUNSD,82504862,24,공식 TrOCR 원문,02,고정 우측 ROI,6,1
+FUNSD,82837252,24,공식 TrOCR 원문,02,고정 우측 ROI,6,1
+FUNSD,85240939,24,공식 TrOCR 원문,02,고정 우측 ROI,8,1
+FUNSD,86075409_5410,24,공식 TrOCR 원문,02,고정 우측 ROI,15,1
+FUNSD,86230203_0206,24,공식 TrOCR 원문,02,고정 우측 ROI,5,1
+FUNSD,82250337_0338,25,판독기 사전 선택,02,고정 우측 ROI,14,1
+FUNSD,82253245_3247,25,판독기 사전 선택,02,고정 우측 ROI,3,1
+FUNSD,86075409_5410,25,판독기 사전 선택,02,고정 우측 ROI,15,1
+FUNSD,82250337_0338,26,새 판독 항상 승인,02,고정 우측 ROI,14,1
+FUNSD,82253245_3247,26,새 판독 항상 승인,02,고정 우측 ROI,3,1
+FUNSD,82250337_0338,28,위치·판독 근거 사후 승인,02,고정 우측 ROI,14,1
+FUNSD,82253245_3247,28,위치·판독 근거 사후 승인,02,고정 우측 ROI,3,1
+FUNSD,82250337_0338,29,위치와 판독기 결합 후 승인,02,고정 우측 ROI,14,1
+FUNSD,82253245_3247,29,위치와 판독기 결합 후 승인,02,고정 우측 ROI,3,1
+FUNSD,86075409_5410,29,위치와 판독기 결합 후 승인,02,고정 우측 ROI,15,1
+FUNSD,86236474_6476,29,위치와 판독기 결합 후 승인,02,고정 우측 ROI,8,1
+FUNSD,82200067_0069,18,PHT 상태 감독 LSTM,17,일반 LSTM,10,1
+FUNSD,82251504,17,일반 LSTM,16,순서 없는 MLP,10,1
+FUNSD,82253058_3059,17,일반 LSTM,16,순서 없는 MLP,13,1
+FUNSD,86236474_6476,17,일반 LSTM,16,순서 없는 MLP,8,1
+FUNSD,87137840,17,일반 LSTM,16,순서 없는 MLP,15,1
+FUNSD,92380595,17,일반 LSTM,16,순서 없는 MLP,20,1
+FUNSD,82092117,15,전역 재선택 후 ABC,14,전역 후보 재선택,9,1
+FUNSD,82252956_2958,13,국소 확장 후 잔차 보정,11,국소 네 변 직접 회귀,10,2
+FUNSD,82562350,13,국소 확장 후 잔차 보정,11,국소 네 변 직접 회귀,9,1
+FUNSD,82573104,13,국소 확장 후 잔차 보정,11,국소 네 변 직접 회귀,4,1
+FUNSD,86236474_6476,13,국소 확장 후 잔차 보정,11,국소 네 변 직접 회귀,8,1
+FUNSD,87125460,13,국소 확장 후 잔차 보정,11,국소 네 변 직접 회귀,10,1
+FUNSD,87137840,13,국소 확장 후 잔차 보정,11,국소 네 변 직접 회귀,15,1
+FUNSD,92380595,13,국소 확장 후 잔차 보정,11,국소 네 변 직접 회귀,20,1
+FUNSD,93106788,13,국소 확장 후 잔차 보정,11,국소 네 변 직접 회귀,10,1
+FUNSD,82252956_2958,10,연속 관측 오류 보정,08,목표 및 이웃 칸 교체,10,3
+FUNSD,82253058_3059,10,연속 관측 오류 보정,08,목표 및 이웃 칸 교체,13,1
+FUNSD,82562350,10,연속 관측 오류 보정,08,목표 및 이웃 칸 교체,9,1
+FUNSD,83594639,10,연속 관측 오류 보정,08,목표 및 이웃 칸 교체,6,3
+FUNSD,83641919_1921,10,연속 관측 오류 보정,08,목표 및 이웃 칸 교체,17,1
+FUNSD,86075409_5410,10,연속 관측 오류 보정,08,목표 및 이웃 칸 교체,15,1
+FUNSD,87528321,10,연속 관측 오류 보정,08,목표 및 이웃 칸 교체,16,1
+FUNSD,87594142_87594144,10,연속 관측 오류 보정,08,목표 및 이웃 칸 교체,21,1
+FUNSD,92380595,10,연속 관측 오류 보정,08,목표 및 이웃 칸 교체,20,2
+FUNSD,82253058_3059,10,연속 관측 오류 보정,06,자연 라벨 MLP,13,1
+FUNSD,82092117,24,공식 TrOCR 원문,21,Tesseract PSM7 원문,9,2
+FUNSD,82200067_0069,24,공식 TrOCR 원문,21,Tesseract PSM7 원문,10,1
+FUNSD,82251504,24,공식 TrOCR 원문,21,Tesseract PSM7 원문,10,1
+FUNSD,82253058_3059,24,공식 TrOCR 원문,21,Tesseract PSM7 원문,13,1
+FUNSD,82504862,24,공식 TrOCR 원문,21,Tesseract PSM7 원문,6,1
+FUNSD,82837252,24,공식 TrOCR 원문,21,Tesseract PSM7 원문,6,1
+FUNSD,83553333_3334,24,공식 TrOCR 원문,21,Tesseract PSM7 원문,7,1
+FUNSD,83624198,24,공식 TrOCR 원문,21,Tesseract PSM7 원문,12,1
+FUNSD,85240939,24,공식 TrOCR 원문,21,Tesseract PSM7 원문,8,1
+FUNSD,86075409_5410,24,공식 TrOCR 원문,21,Tesseract PSM7 원문,15,1
+FUNSD,86230203_0206,24,공식 TrOCR 원문,21,Tesseract PSM7 원문,5,1
+FUNSD,87093315_87093318,24,공식 TrOCR 원문,21,Tesseract PSM7 원문,40,1
+FUNSD,85240939,22,Tesseract PSM6 원문,21,Tesseract PSM7 원문,8,1
+FUNSD,86075409_5410,22,Tesseract PSM6 원문,21,Tesseract PSM7 원문,15,2
+FUNSD,87093315_87093318,22,Tesseract PSM6 원문,21,Tesseract PSM7 원문,40,2
+FUNSD,82491256,08,목표 및 이웃 칸 교체,07,목표 칸 교체,7,1
+FUNSD,82562350,08,목표 및 이웃 칸 교체,07,목표 칸 교체,9,1
+FUNSD,83624198,08,목표 및 이웃 칸 교체,07,목표 칸 교체,12,1
+FUNSD,87093315_87093318,08,목표 및 이웃 칸 교체,07,목표 칸 교체,40,1
+FUNSD,87428306,08,목표 및 이웃 칸 교체,07,목표 칸 교체,8,1
+FUNSD,82252956_2958,09,판독 가능 쌍,08,목표 및 이웃 칸 교체,10,1
+FUNSD,83594639,09,판독 가능 쌍,08,목표 및 이웃 칸 교체,6,2
+FUNSD,83823750,09,판독 가능 쌍,08,목표 및 이웃 칸 교체,10,1
+FUNSD,86075409_5410,09,판독 가능 쌍,08,목표 및 이웃 칸 교체,15,1
+FUNSD,87137840,09,판독 가능 쌍,08,목표 및 이웃 칸 교체,15,1
+FUNSD,87528321,09,판독 가능 쌍,08,목표 및 이웃 칸 교체,16,1
+FUNSD,87594142_87594144,09,판독 가능 쌍,08,목표 및 이웃 칸 교체,21,1
+FUNSD,92380595,09,판독 가능 쌍,08,목표 및 이웃 칸 교체,20,2
+VRDU,vrdu_0471e1dabb251383,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,3,1
+VRDU,vrdu_061c1e65283d697d,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,2,2
+VRDU,vrdu_06fcff46b5f307f2,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,3,1
+VRDU,vrdu_1577f54710859fea,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,2,2
+VRDU,vrdu_1aa594b71541ce59,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,3,1
+VRDU,vrdu_1d11a0aac701e64a,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,6,2
+VRDU,vrdu_1fd727ba8db05226,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,3,1
+VRDU,vrdu_2fb63ba6f97c5ff2,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,2,2
+VRDU,vrdu_323e73d1e1ff042c,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,3,2
+VRDU,vrdu_3d3be5f420d97b57,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,2,2
+VRDU,vrdu_5261b40c2b9628e3,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,3,2
+VRDU,vrdu_54b4682eaeaf61f0,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,2,2
+VRDU,vrdu_70b44178f5a1a104,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,6,3
+VRDU,vrdu_72946b2a289ece21,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,3,2
+VRDU,vrdu_757a00ef0d65bcc3,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,6,3
+VRDU,vrdu_7f61456a7174a9e0,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,3,1
+VRDU,vrdu_7fce1c0a89db12f3,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,8,1
+VRDU,vrdu_8d44f301b35b1b7d,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,3,1
+VRDU,vrdu_8ff94a0862bfb92d,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,5,1
+VRDU,vrdu_920837f654569fd6,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,3,2
+VRDU,vrdu_a3c673c206c9c5be,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,2,1
+VRDU,vrdu_abed419d61b995ee,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,2,1
+VRDU,vrdu_b07d62cfef01772c,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,8,1
+VRDU,vrdu_b763517501774fbb,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,9,1
+VRDU,vrdu_b979c2ef40320dab,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,3,1
+VRDU,vrdu_c5dfb02f2e88bcc3,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,4,1
+VRDU,vrdu_cd8e241e12583204,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,3,2
+VRDU,vrdu_d3eaef47ea0be2f8,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,8,1
+VRDU,vrdu_df31c0e4aba2741c,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,8,2
+VRDU,vrdu_e89a7906b6c6ba18,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,7,1
+VRDU,vrdu_ea899b7be9459eea,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,3,2
+VRDU,vrdu_f84915f759a0c59f,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,3,1
+VRDU,vrdu_fafe3f1822ca9c43,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,2,1
+VRDU,vrdu_fc1fec10295e127c,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,2,2
+VRDU,vrdu_fffb7f9ea0a78bf9,04,공식 GeoLayoutLM 관계 추출,02,고정 우측 ROI,3,3
+VRDU,vrdu_0471e1dabb251383,05,정답 좌표 진단,02,고정 우측 ROI,3,1
+VRDU,vrdu_061c1e65283d697d,05,정답 좌표 진단,02,고정 우측 ROI,2,1
+VRDU,vrdu_06fcff46b5f307f2,05,정답 좌표 진단,02,고정 우측 ROI,3,1
+VRDU,vrdu_0e90ce06c924bde5,05,정답 좌표 진단,02,고정 우측 ROI,7,4
+VRDU,vrdu_119c69a84ca936f5,05,정답 좌표 진단,02,고정 우측 ROI,9,6
+VRDU,vrdu_1577f54710859fea,05,정답 좌표 진단,02,고정 우측 ROI,2,2
+VRDU,vrdu_1aa594b71541ce59,05,정답 좌표 진단,02,고정 우측 ROI,3,1
+VRDU,vrdu_1d11a0aac701e64a,05,정답 좌표 진단,02,고정 우측 ROI,6,2
+VRDU,vrdu_1fd727ba8db05226,05,정답 좌표 진단,02,고정 우측 ROI,3,1
+VRDU,vrdu_2fb63ba6f97c5ff2,05,정답 좌표 진단,02,고정 우측 ROI,2,2
+VRDU,vrdu_323e73d1e1ff042c,05,정답 좌표 진단,02,고정 우측 ROI,3,2
+VRDU,vrdu_5261b40c2b9628e3,05,정답 좌표 진단,02,고정 우측 ROI,3,2
+VRDU,vrdu_54b4682eaeaf61f0,05,정답 좌표 진단,02,고정 우측 ROI,2,1
+VRDU,vrdu_5f1fbd4f9e9c293c,05,정답 좌표 진단,02,고정 우측 ROI,8,1
+VRDU,vrdu_70b44178f5a1a104,05,정답 좌표 진단,02,고정 우측 ROI,6,3
+VRDU,vrdu_72946b2a289ece21,05,정답 좌표 진단,02,고정 우측 ROI,3,1
+VRDU,vrdu_757a00ef0d65bcc3,05,정답 좌표 진단,02,고정 우측 ROI,6,2
+VRDU,vrdu_7b8c7ad32fd0bc92,05,정답 좌표 진단,02,고정 우측 ROI,6,1
+VRDU,vrdu_7fce1c0a89db12f3,05,정답 좌표 진단,02,고정 우측 ROI,8,3
+VRDU,vrdu_82648e568a0d3793,05,정답 좌표 진단,02,고정 우측 ROI,9,4
+VRDU,vrdu_8cfd5692b8e9f008,05,정답 좌표 진단,02,고정 우측 ROI,7,2
+VRDU,vrdu_8ff94a0862bfb92d,05,정답 좌표 진단,02,고정 우측 ROI,5,1
+VRDU,vrdu_920837f654569fd6,05,정답 좌표 진단,02,고정 우측 ROI,3,2
+VRDU,vrdu_9bf3e8ad708ba558,05,정답 좌표 진단,02,고정 우측 ROI,9,2
+VRDU,vrdu_a3c673c206c9c5be,05,정답 좌표 진단,02,고정 우측 ROI,2,1
+VRDU,vrdu_abed419d61b995ee,05,정답 좌표 진단,02,고정 우측 ROI,2,1
+VRDU,vrdu_b07d62cfef01772c,05,정답 좌표 진단,02,고정 우측 ROI,8,2
+VRDU,vrdu_b979c2ef40320dab,05,정답 좌표 진단,02,고정 우측 ROI,3,1
+VRDU,vrdu_bd1933c321aa7205,05,정답 좌표 진단,02,고정 우측 ROI,3,2
+VRDU,vrdu_be8a87056239b89f,05,정답 좌표 진단,02,고정 우측 ROI,9,2
+VRDU,vrdu_cd8e241e12583204,05,정답 좌표 진단,02,고정 우측 ROI,3,1
+VRDU,vrdu_d3e2013674494f84,05,정답 좌표 진단,02,고정 우측 ROI,4,2
+VRDU,vrdu_df31c0e4aba2741c,05,정답 좌표 진단,02,고정 우측 ROI,8,5
+VRDU,vrdu_ea899b7be9459eea,05,정답 좌표 진단,02,고정 우측 ROI,3,2
+VRDU,vrdu_f0b0875464d871da,05,정답 좌표 진단,02,고정 우측 ROI,7,2
+VRDU,vrdu_f346913c2e4e692f,05,정답 좌표 진단,02,고정 우측 ROI,7,1
+VRDU,vrdu_fafe3f1822ca9c43,05,정답 좌표 진단,02,고정 우측 ROI,2,1
+VRDU,vrdu_fc1fec10295e127c,05,정답 좌표 진단,02,고정 우측 ROI,2,2
+VRDU,vrdu_fffb7f9ea0a78bf9,05,정답 좌표 진단,02,고정 우측 ROI,3,1
+VRDU,vrdu_1577f54710859fea,06,자연 라벨 MLP,02,고정 우측 ROI,2,1
+VRDU,vrdu_2e70582a50c480ea,06,자연 라벨 MLP,02,고정 우측 ROI,8,1
+VRDU,vrdu_323e73d1e1ff042c,06,자연 라벨 MLP,02,고정 우측 ROI,3,1
+VRDU,vrdu_347d54c005720d72,06,자연 라벨 MLP,02,고정 우측 ROI,2,1
+VRDU,vrdu_3d3be5f420d97b57,06,자연 라벨 MLP,02,고정 우측 ROI,2,1
+VRDU,vrdu_70b44178f5a1a104,06,자연 라벨 MLP,02,고정 우측 ROI,6,1
+VRDU,vrdu_72946b2a289ece21,06,자연 라벨 MLP,02,고정 우측 ROI,3,1
+VRDU,vrdu_757a00ef0d65bcc3,06,자연 라벨 MLP,02,고정 우측 ROI,6,1
+VRDU,vrdu_8e78b501686bda36,06,자연 라벨 MLP,02,고정 우측 ROI,9,1
+VRDU,vrdu_8ff94a0862bfb92d,06,자연 라벨 MLP,02,고정 우측 ROI,5,1
+VRDU,vrdu_abed419d61b995ee,06,자연 라벨 MLP,02,고정 우측 ROI,2,1
+VRDU,vrdu_b07d62cfef01772c,06,자연 라벨 MLP,02,고정 우측 ROI,8,1
+VRDU,vrdu_cd8e241e12583204,06,자연 라벨 MLP,02,고정 우측 ROI,3,1
+VRDU,vrdu_d3eaef47ea0be2f8,06,자연 라벨 MLP,02,고정 우측 ROI,8,1
+VRDU,vrdu_ea899b7be9459eea,06,자연 라벨 MLP,02,고정 우측 ROI,3,1
+VRDU,vrdu_f0b0875464d871da,06,자연 라벨 MLP,02,고정 우측 ROI,7,1
+VRDU,vrdu_fffb7f9ea0a78bf9,06,자연 라벨 MLP,02,고정 우측 ROI,3,1
+VRDU,vrdu_1577f54710859fea,07,목표 칸 교체,02,고정 우측 ROI,2,1
+VRDU,vrdu_2e70582a50c480ea,07,목표 칸 교체,02,고정 우측 ROI,8,1
+VRDU,vrdu_323e73d1e1ff042c,07,목표 칸 교체,02,고정 우측 ROI,3,1
+VRDU,vrdu_347d54c005720d72,07,목표 칸 교체,02,고정 우측 ROI,2,1
+VRDU,vrdu_3d3be5f420d97b57,07,목표 칸 교체,02,고정 우측 ROI,2,1
+VRDU,vrdu_5f1fbd4f9e9c293c,07,목표 칸 교체,02,고정 우측 ROI,8,1
+VRDU,vrdu_70b44178f5a1a104,07,목표 칸 교체,02,고정 우측 ROI,6,1
+VRDU,vrdu_72946b2a289ece21,07,목표 칸 교체,02,고정 우측 ROI,3,1
+VRDU,vrdu_757a00ef0d65bcc3,07,목표 칸 교체,02,고정 우측 ROI,6,1
+VRDU,vrdu_8ff94a0862bfb92d,07,목표 칸 교체,02,고정 우측 ROI,5,1
+VRDU,vrdu_abed419d61b995ee,07,목표 칸 교체,02,고정 우측 ROI,2,1
+VRDU,vrdu_cd8e241e12583204,07,목표 칸 교체,02,고정 우측 ROI,3,1
+VRDU,vrdu_d3eaef47ea0be2f8,07,목표 칸 교체,02,고정 우측 ROI,8,1
+VRDU,vrdu_f0b0875464d871da,07,목표 칸 교체,02,고정 우측 ROI,7,1
+VRDU,vrdu_fffb7f9ea0a78bf9,07,목표 칸 교체,02,고정 우측 ROI,3,1
+VRDU,vrdu_061c1e65283d697d,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,2,1
+VRDU,vrdu_0e90ce06c924bde5,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,7,2
+VRDU,vrdu_1577f54710859fea,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,2,1
+VRDU,vrdu_1d11a0aac701e64a,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,6,1
+VRDU,vrdu_2e70582a50c480ea,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,8,1
+VRDU,vrdu_2fb63ba6f97c5ff2,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,2,1
+VRDU,vrdu_323e73d1e1ff042c,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,3,1
+VRDU,vrdu_347d54c005720d72,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,2,1
+VRDU,vrdu_3d3be5f420d97b57,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,2,2
+VRDU,vrdu_70b44178f5a1a104,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,6,2
+VRDU,vrdu_72946b2a289ece21,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,3,1
+VRDU,vrdu_757a00ef0d65bcc3,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,6,1
+VRDU,vrdu_8e78b501686bda36,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,9,1
+VRDU,vrdu_8ff94a0862bfb92d,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,5,1
+VRDU,vrdu_abed419d61b995ee,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,2,1
+VRDU,vrdu_cd8e241e12583204,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,3,1
+VRDU,vrdu_df31c0e4aba2741c,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,8,2
+VRDU,vrdu_e89a7906b6c6ba18,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,7,1
+VRDU,vrdu_ea899b7be9459eea,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,3,1
+VRDU,vrdu_fffb7f9ea0a78bf9,08,목표 및 이웃 칸 교체,02,고정 우측 ROI,3,1
+VRDU,vrdu_061c1e65283d697d,09,판독 가능 쌍,02,고정 우측 ROI,2,1
+VRDU,vrdu_0e90ce06c924bde5,09,판독 가능 쌍,02,고정 우측 ROI,7,1
+VRDU,vrdu_1577f54710859fea,09,판독 가능 쌍,02,고정 우측 ROI,2,1
+VRDU,vrdu_2e70582a50c480ea,09,판독 가능 쌍,02,고정 우측 ROI,8,1
+VRDU,vrdu_323e73d1e1ff042c,09,판독 가능 쌍,02,고정 우측 ROI,3,1
+VRDU,vrdu_347d54c005720d72,09,판독 가능 쌍,02,고정 우측 ROI,2,1
+VRDU,vrdu_3d3be5f420d97b57,09,판독 가능 쌍,02,고정 우측 ROI,2,2
+VRDU,vrdu_70b44178f5a1a104,09,판독 가능 쌍,02,고정 우측 ROI,6,1
+VRDU,vrdu_72946b2a289ece21,09,판독 가능 쌍,02,고정 우측 ROI,3,1
+VRDU,vrdu_757a00ef0d65bcc3,09,판독 가능 쌍,02,고정 우측 ROI,6,1
+VRDU,vrdu_8ff94a0862bfb92d,09,판독 가능 쌍,02,고정 우측 ROI,5,1
+VRDU,vrdu_abed419d61b995ee,09,판독 가능 쌍,02,고정 우측 ROI,2,1
+VRDU,vrdu_cd8e241e12583204,09,판독 가능 쌍,02,고정 우측 ROI,3,1
+VRDU,vrdu_ea899b7be9459eea,09,판독 가능 쌍,02,고정 우측 ROI,3,1
+VRDU,vrdu_f0b0875464d871da,09,판독 가능 쌍,02,고정 우측 ROI,7,1
+VRDU,vrdu_fffb7f9ea0a78bf9,09,판독 가능 쌍,02,고정 우측 ROI,3,1
+VRDU,vrdu_1577f54710859fea,10,연속 관측 오류 보정,02,고정 우측 ROI,2,1
+VRDU,vrdu_2e70582a50c480ea,10,연속 관측 오류 보정,02,고정 우측 ROI,8,1
+VRDU,vrdu_323e73d1e1ff042c,10,연속 관측 오류 보정,02,고정 우측 ROI,3,1
+VRDU,vrdu_347d54c005720d72,10,연속 관측 오류 보정,02,고정 우측 ROI,2,1
+VRDU,vrdu_3d3be5f420d97b57,10,연속 관측 오류 보정,02,고정 우측 ROI,2,1
+VRDU,vrdu_5f1fbd4f9e9c293c,10,연속 관측 오류 보정,02,고정 우측 ROI,8,1
+VRDU,vrdu_70b44178f5a1a104,10,연속 관측 오류 보정,02,고정 우측 ROI,6,1
+VRDU,vrdu_72946b2a289ece21,10,연속 관측 오류 보정,02,고정 우측 ROI,3,1
+VRDU,vrdu_757a00ef0d65bcc3,10,연속 관측 오류 보정,02,고정 우측 ROI,6,1
+VRDU,vrdu_8e78b501686bda36,10,연속 관측 오류 보정,02,고정 우측 ROI,9,1
+VRDU,vrdu_8ff94a0862bfb92d,10,연속 관측 오류 보정,02,고정 우측 ROI,5,1
+VRDU,vrdu_abed419d61b995ee,10,연속 관측 오류 보정,02,고정 우측 ROI,2,1
+VRDU,vrdu_b07d62cfef01772c,10,연속 관측 오류 보정,02,고정 우측 ROI,8,1
+VRDU,vrdu_cd8e241e12583204,10,연속 관측 오류 보정,02,고정 우측 ROI,3,1
+VRDU,vrdu_d3eaef47ea0be2f8,10,연속 관측 오류 보정,02,고정 우측 ROI,8,1
+VRDU,vrdu_ea899b7be9459eea,10,연속 관측 오류 보정,02,고정 우측 ROI,3,1
+VRDU,vrdu_f0b0875464d871da,10,연속 관측 오류 보정,02,고정 우측 ROI,7,1
+VRDU,vrdu_fffb7f9ea0a78bf9,10,연속 관측 오류 보정,02,고정 우측 ROI,3,1
+VRDU,vrdu_5f1fbd4f9e9c293c,11,국소 네 변 직접 회귀,02,고정 우측 ROI,8,1
+VRDU,vrdu_f72a31082bcdbb9b,11,국소 네 변 직접 회귀,02,고정 우측 ROI,8,1
+VRDU,vrdu_2e70582a50c480ea,12,확장만 적용,02,고정 우측 ROI,8,1
+VRDU,vrdu_5f1fbd4f9e9c293c,12,확장만 적용,02,고정 우측 ROI,8,1
+VRDU,vrdu_2e70582a50c480ea,13,국소 확장 후 잔차 보정,02,고정 우측 ROI,8,1
+VRDU,vrdu_1577f54710859fea,14,전역 후보 재선택,02,고정 우측 ROI,2,1
+VRDU,vrdu_323e73d1e1ff042c,14,전역 후보 재선택,02,고정 우측 ROI,3,1
+VRDU,vrdu_347d54c005720d72,14,전역 후보 재선택,02,고정 우측 ROI,2,1
+VRDU,vrdu_3d3be5f420d97b57,14,전역 후보 재선택,02,고정 우측 ROI,2,1
+VRDU,vrdu_5f1fbd4f9e9c293c,14,전역 후보 재선택,02,고정 우측 ROI,8,1
+VRDU,vrdu_70b44178f5a1a104,14,전역 후보 재선택,02,고정 우측 ROI,6,1
+VRDU,vrdu_72946b2a289ece21,14,전역 후보 재선택,02,고정 우측 ROI,3,1
+VRDU,vrdu_757a00ef0d65bcc3,14,전역 후보 재선택,02,고정 우측 ROI,6,1
+VRDU,vrdu_8e78b501686bda36,14,전역 후보 재선택,02,고정 우측 ROI,9,1
+VRDU,vrdu_8ff94a0862bfb92d,14,전역 후보 재선택,02,고정 우측 ROI,5,1
+VRDU,vrdu_abed419d61b995ee,14,전역 후보 재선택,02,고정 우측 ROI,2,1
+VRDU,vrdu_b07d62cfef01772c,14,전역 후보 재선택,02,고정 우측 ROI,8,1
+VRDU,vrdu_cd8e241e12583204,14,전역 후보 재선택,02,고정 우측 ROI,3,1
+VRDU,vrdu_d3eaef47ea0be2f8,14,전역 후보 재선택,02,고정 우측 ROI,8,1
+VRDU,vrdu_ea899b7be9459eea,14,전역 후보 재선택,02,고정 우측 ROI,3,1
+VRDU,vrdu_f0b0875464d871da,14,전역 후보 재선택,02,고정 우측 ROI,7,1
+VRDU,vrdu_fffb7f9ea0a78bf9,14,전역 후보 재선택,02,고정 우측 ROI,3,1
+VRDU,vrdu_1577f54710859fea,15,전역 재선택 후 ABC,02,고정 우측 ROI,2,1
+VRDU,vrdu_2e70582a50c480ea,15,전역 재선택 후 ABC,02,고정 우측 ROI,8,1
+VRDU,vrdu_323e73d1e1ff042c,15,전역 재선택 후 ABC,02,고정 우측 ROI,3,1
+VRDU,vrdu_347d54c005720d72,15,전역 재선택 후 ABC,02,고정 우측 ROI,2,1
+VRDU,vrdu_3d3be5f420d97b57,15,전역 재선택 후 ABC,02,고정 우측 ROI,2,1
+VRDU,vrdu_70b44178f5a1a104,15,전역 재선택 후 ABC,02,고정 우측 ROI,6,1
+VRDU,vrdu_72946b2a289ece21,15,전역 재선택 후 ABC,02,고정 우측 ROI,3,1
+VRDU,vrdu_757a00ef0d65bcc3,15,전역 재선택 후 ABC,02,고정 우측 ROI,6,1
+VRDU,vrdu_8e78b501686bda36,15,전역 재선택 후 ABC,02,고정 우측 ROI,9,1
+VRDU,vrdu_8ff94a0862bfb92d,15,전역 재선택 후 ABC,02,고정 우측 ROI,5,1
+VRDU,vrdu_abed419d61b995ee,15,전역 재선택 후 ABC,02,고정 우측 ROI,2,1
+VRDU,vrdu_b07d62cfef01772c,15,전역 재선택 후 ABC,02,고정 우측 ROI,8,1
+VRDU,vrdu_ea899b7be9459eea,15,전역 재선택 후 ABC,02,고정 우측 ROI,3,1
+VRDU,vrdu_f0b0875464d871da,15,전역 재선택 후 ABC,02,고정 우측 ROI,7,1
+VRDU,vrdu_fffb7f9ea0a78bf9,15,전역 재선택 후 ABC,02,고정 우측 ROI,3,1
+VRDU,vrdu_1577f54710859fea,16,순서 없는 MLP,02,고정 우측 ROI,2,1
+VRDU,vrdu_2e70582a50c480ea,16,순서 없는 MLP,02,고정 우측 ROI,8,1
+VRDU,vrdu_323e73d1e1ff042c,16,순서 없는 MLP,02,고정 우측 ROI,3,1
+VRDU,vrdu_347d54c005720d72,16,순서 없는 MLP,02,고정 우측 ROI,2,1
+VRDU,vrdu_3d3be5f420d97b57,16,순서 없는 MLP,02,고정 우측 ROI,2,1
+VRDU,vrdu_70b44178f5a1a104,16,순서 없는 MLP,02,고정 우측 ROI,6,1
+VRDU,vrdu_72946b2a289ece21,16,순서 없는 MLP,02,고정 우측 ROI,3,1
+VRDU,vrdu_757a00ef0d65bcc3,16,순서 없는 MLP,02,고정 우측 ROI,6,1
+VRDU,vrdu_8e78b501686bda36,16,순서 없는 MLP,02,고정 우측 ROI,9,1
+VRDU,vrdu_8ff94a0862bfb92d,16,순서 없는 MLP,02,고정 우측 ROI,5,1
+VRDU,vrdu_abed419d61b995ee,16,순서 없는 MLP,02,고정 우측 ROI,2,1
+VRDU,vrdu_b07d62cfef01772c,16,순서 없는 MLP,02,고정 우측 ROI,8,1
+VRDU,vrdu_cd8e241e12583204,16,순서 없는 MLP,02,고정 우측 ROI,3,1
+VRDU,vrdu_d3eaef47ea0be2f8,16,순서 없는 MLP,02,고정 우측 ROI,8,1
+VRDU,vrdu_ea899b7be9459eea,16,순서 없는 MLP,02,고정 우측 ROI,3,1
+VRDU,vrdu_f0b0875464d871da,16,순서 없는 MLP,02,고정 우측 ROI,7,1
+VRDU,vrdu_fffb7f9ea0a78bf9,16,순서 없는 MLP,02,고정 우측 ROI,3,1
+VRDU,vrdu_2e70582a50c480ea,17,일반 LSTM,02,고정 우측 ROI,8,1
+VRDU,vrdu_323e73d1e1ff042c,17,일반 LSTM,02,고정 우측 ROI,3,1
+VRDU,vrdu_347d54c005720d72,17,일반 LSTM,02,고정 우측 ROI,2,1
+VRDU,vrdu_3d3be5f420d97b57,17,일반 LSTM,02,고정 우측 ROI,2,1
+VRDU,vrdu_5f1fbd4f9e9c293c,17,일반 LSTM,02,고정 우측 ROI,8,1
+VRDU,vrdu_70b44178f5a1a104,17,일반 LSTM,02,고정 우측 ROI,6,1
+VRDU,vrdu_72946b2a289ece21,17,일반 LSTM,02,고정 우측 ROI,3,1
+VRDU,vrdu_757a00ef0d65bcc3,17,일반 LSTM,02,고정 우측 ROI,6,1
+VRDU,vrdu_8e78b501686bda36,17,일반 LSTM,02,고정 우측 ROI,9,1
+VRDU,vrdu_8ff94a0862bfb92d,17,일반 LSTM,02,고정 우측 ROI,5,1
+VRDU,vrdu_abed419d61b995ee,17,일반 LSTM,02,고정 우측 ROI,2,1
+VRDU,vrdu_cd8e241e12583204,17,일반 LSTM,02,고정 우측 ROI,3,1
+VRDU,vrdu_d3eaef47ea0be2f8,17,일반 LSTM,02,고정 우측 ROI,8,1
+VRDU,vrdu_ea899b7be9459eea,17,일반 LSTM,02,고정 우측 ROI,3,1
+VRDU,vrdu_f0b0875464d871da,17,일반 LSTM,02,고정 우측 ROI,7,1
+VRDU,vrdu_fffb7f9ea0a78bf9,17,일반 LSTM,02,고정 우측 ROI,3,1
+VRDU,vrdu_2e70582a50c480ea,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,8,1
+VRDU,vrdu_2fb63ba6f97c5ff2,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,2,1
+VRDU,vrdu_323e73d1e1ff042c,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,3,1
+VRDU,vrdu_347d54c005720d72,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,2,1
+VRDU,vrdu_3d3be5f420d97b57,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,2,2
+VRDU,vrdu_70b44178f5a1a104,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,6,1
+VRDU,vrdu_72946b2a289ece21,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,3,1
+VRDU,vrdu_757a00ef0d65bcc3,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,6,1
+VRDU,vrdu_82648e568a0d3793,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,9,1
+VRDU,vrdu_8e78b501686bda36,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,9,1
+VRDU,vrdu_8ff94a0862bfb92d,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,5,1
+VRDU,vrdu_abed419d61b995ee,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,2,1
+VRDU,vrdu_cd8e241e12583204,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,3,1
+VRDU,vrdu_d3eaef47ea0be2f8,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,8,1
+VRDU,vrdu_ea899b7be9459eea,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,3,1
+VRDU,vrdu_f0b0875464d871da,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,7,1
+VRDU,vrdu_fffb7f9ea0a78bf9,18,PHT 상태 감독 LSTM,02,고정 우측 ROI,3,1
+VRDU,vrdu_2e70582a50c480ea,19,PHT 관측 순서 치환,02,고정 우측 ROI,8,1
+VRDU,vrdu_2fb63ba6f97c5ff2,19,PHT 관측 순서 치환,02,고정 우측 ROI,2,1
+VRDU,vrdu_323e73d1e1ff042c,19,PHT 관측 순서 치환,02,고정 우측 ROI,3,1
+VRDU,vrdu_347d54c005720d72,19,PHT 관측 순서 치환,02,고정 우측 ROI,2,1
+VRDU,vrdu_3d3be5f420d97b57,19,PHT 관측 순서 치환,02,고정 우측 ROI,2,2
+VRDU,vrdu_70b44178f5a1a104,19,PHT 관측 순서 치환,02,고정 우측 ROI,6,1
+VRDU,vrdu_72946b2a289ece21,19,PHT 관측 순서 치환,02,고정 우측 ROI,3,1
+VRDU,vrdu_757a00ef0d65bcc3,19,PHT 관측 순서 치환,02,고정 우측 ROI,6,1
+VRDU,vrdu_82648e568a0d3793,19,PHT 관측 순서 치환,02,고정 우측 ROI,9,1
+VRDU,vrdu_8e78b501686bda36,19,PHT 관측 순서 치환,02,고정 우측 ROI,9,1
+VRDU,vrdu_8ff94a0862bfb92d,19,PHT 관측 순서 치환,02,고정 우측 ROI,5,1
+VRDU,vrdu_abed419d61b995ee,19,PHT 관측 순서 치환,02,고정 우측 ROI,2,1
+VRDU,vrdu_cd8e241e12583204,19,PHT 관측 순서 치환,02,고정 우측 ROI,3,1
+VRDU,vrdu_d3eaef47ea0be2f8,19,PHT 관측 순서 치환,02,고정 우측 ROI,8,1
+VRDU,vrdu_ea899b7be9459eea,19,PHT 관측 순서 치환,02,고정 우측 ROI,3,1
+VRDU,vrdu_f0b0875464d871da,19,PHT 관측 순서 치환,02,고정 우측 ROI,7,1
+VRDU,vrdu_fffb7f9ea0a78bf9,19,PHT 관측 순서 치환,02,고정 우측 ROI,3,1
+VRDU,vrdu_2e70582a50c480ea,20,PHT 관측 두 번 중복,02,고정 우측 ROI,8,1
+VRDU,vrdu_2fb63ba6f97c5ff2,20,PHT 관측 두 번 중복,02,고정 우측 ROI,2,1
+VRDU,vrdu_323e73d1e1ff042c,20,PHT 관측 두 번 중복,02,고정 우측 ROI,3,1
+VRDU,vrdu_347d54c005720d72,20,PHT 관측 두 번 중복,02,고정 우측 ROI,2,1
+VRDU,vrdu_3d3be5f420d97b57,20,PHT 관측 두 번 중복,02,고정 우측 ROI,2,2
+VRDU,vrdu_70b44178f5a1a104,20,PHT 관측 두 번 중복,02,고정 우측 ROI,6,1
+VRDU,vrdu_72946b2a289ece21,20,PHT 관측 두 번 중복,02,고정 우측 ROI,3,1
+VRDU,vrdu_757a00ef0d65bcc3,20,PHT 관측 두 번 중복,02,고정 우측 ROI,6,1
+VRDU,vrdu_82648e568a0d3793,20,PHT 관측 두 번 중복,02,고정 우측 ROI,9,1
+VRDU,vrdu_8e78b501686bda36,20,PHT 관측 두 번 중복,02,고정 우측 ROI,9,1
+VRDU,vrdu_8ff94a0862bfb92d,20,PHT 관측 두 번 중복,02,고정 우측 ROI,5,1
+VRDU,vrdu_abed419d61b995ee,20,PHT 관측 두 번 중복,02,고정 우측 ROI,2,1
+VRDU,vrdu_cd8e241e12583204,20,PHT 관측 두 번 중복,02,고정 우측 ROI,3,1
+VRDU,vrdu_d3eaef47ea0be2f8,20,PHT 관측 두 번 중복,02,고정 우측 ROI,8,1
+VRDU,vrdu_ea899b7be9459eea,20,PHT 관측 두 번 중복,02,고정 우측 ROI,3,1
+VRDU,vrdu_f0b0875464d871da,20,PHT 관측 두 번 중복,02,고정 우측 ROI,7,1
+VRDU,vrdu_fffb7f9ea0a78bf9,20,PHT 관측 두 번 중복,02,고정 우측 ROI,3,1
+VRDU,vrdu_2e70582a50c480ea,24,공식 TrOCR 원문,02,고정 우측 ROI,8,1
+VRDU,vrdu_5f1fbd4f9e9c293c,24,공식 TrOCR 원문,02,고정 우측 ROI,8,1
+VRDU,vrdu_f346913c2e4e692f,24,공식 TrOCR 원문,02,고정 우측 ROI,7,2
+VRDU,vrdu_f72a31082bcdbb9b,24,공식 TrOCR 원문,02,고정 우측 ROI,8,1
+VRDU,vrdu_2fb63ba6f97c5ff2,18,PHT 상태 감독 LSTM,17,일반 LSTM,2,1
+VRDU,vrdu_3d3be5f420d97b57,18,PHT 상태 감독 LSTM,17,일반 LSTM,2,1
+VRDU,vrdu_82648e568a0d3793,18,PHT 상태 감독 LSTM,17,일반 LSTM,9,1
+VRDU,vrdu_5f1fbd4f9e9c293c,17,일반 LSTM,16,순서 없는 MLP,8,2
+VRDU,vrdu_2e70582a50c480ea,15,전역 재선택 후 ABC,14,전역 후보 재선택,8,1
+VRDU,vrdu_2e70582a50c480ea,13,국소 확장 후 잔차 보정,11,국소 네 변 직접 회귀,8,2
+VRDU,vrdu_ee4c040383881b6c,13,국소 확장 후 잔차 보정,11,국소 네 변 직접 회귀,6,1
+VRDU,vrdu_5f1fbd4f9e9c293c,10,연속 관측 오류 보정,08,목표 및 이웃 칸 교체,8,1
+VRDU,vrdu_b07d62cfef01772c,10,연속 관측 오류 보정,08,목표 및 이웃 칸 교체,8,1
+VRDU,vrdu_be8a87056239b89f,10,연속 관측 오류 보정,08,목표 및 이웃 칸 교체,9,2
+VRDU,vrdu_d3eaef47ea0be2f8,10,연속 관측 오류 보정,08,목표 및 이웃 칸 교체,8,2
+VRDU,vrdu_f0b0875464d871da,10,연속 관측 오류 보정,08,목표 및 이웃 칸 교체,7,1
+VRDU,vrdu_5f1fbd4f9e9c293c,10,연속 관측 오류 보정,06,자연 라벨 MLP,8,2
+VRDU,vrdu_2e70582a50c480ea,24,공식 TrOCR 원문,21,Tesseract PSM7 원문,8,1
+VRDU,vrdu_5f1fbd4f9e9c293c,24,공식 TrOCR 원문,21,Tesseract PSM7 원문,8,1
+VRDU,vrdu_d3eaef47ea0be2f8,24,공식 TrOCR 원문,21,Tesseract PSM7 원문,8,1
+VRDU,vrdu_f346913c2e4e692f,24,공식 TrOCR 원문,21,Tesseract PSM7 원문,7,2
+VRDU,vrdu_f72a31082bcdbb9b,24,공식 TrOCR 원문,21,Tesseract PSM7 원문,8,1
+VRDU,vrdu_061c1e65283d697d,08,목표 및 이웃 칸 교체,07,목표 칸 교체,2,1
+VRDU,vrdu_0e90ce06c924bde5,08,목표 및 이웃 칸 교체,07,목표 칸 교체,7,2
+VRDU,vrdu_1d11a0aac701e64a,08,목표 및 이웃 칸 교체,07,목표 칸 교체,6,1
+VRDU,vrdu_2fb63ba6f97c5ff2,08,목표 및 이웃 칸 교체,07,목표 칸 교체,2,1
+VRDU,vrdu_3d3be5f420d97b57,08,목표 및 이웃 칸 교체,07,목표 칸 교체,2,1
+VRDU,vrdu_70b44178f5a1a104,08,목표 및 이웃 칸 교체,07,목표 칸 교체,6,1
+VRDU,vrdu_8e78b501686bda36,08,목표 및 이웃 칸 교체,07,목표 칸 교체,9,1
+VRDU,vrdu_bd1933c321aa7205,08,목표 및 이웃 칸 교체,07,목표 칸 교체,3,1
+VRDU,vrdu_d3e2013674494f84,08,목표 및 이웃 칸 교체,07,목표 칸 교체,4,1
+VRDU,vrdu_df31c0e4aba2741c,08,목표 및 이웃 칸 교체,07,목표 칸 교체,8,3
+VRDU,vrdu_e89a7906b6c6ba18,08,목표 및 이웃 칸 교체,07,목표 칸 교체,7,1
+VRDU,vrdu_ea899b7be9459eea,08,목표 및 이웃 칸 교체,07,목표 칸 교체,3,1
+VRDU,vrdu_d3eaef47ea0be2f8,09,판독 가능 쌍,08,목표 및 이웃 칸 교체,8,1
+VRDU,vrdu_f0b0875464d871da,09,판독 가능 쌍,08,목표 및 이웃 칸 교체,7,1

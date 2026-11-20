@@ -1,0 +1,44 @@
+{
+  "changed_since_menu_freeze": {
+    "score_arms.py": [
+      "13802c701073b8dedf2de91429d5ee8585ab5820353b81ad88c9535cdb2ae5d9",
+      "5925d56a967344986c82db67ed694c6400024f55c5c09fbf326c5adc2be5d5fd"
+    ],
+    "ctc.py": [
+      "3d51bd3dcdce0f0d2562d8bbf4ac44965cfbeb02eecb8f690178db837ca65111",
+      "e40178ea446b36129724524e3a7eb92416f03f264ec29b17f3cd884e780ce7ea"
+    ],
+    "neural_reads.py": [
+      "48c6ecee8678596168d6d3c824edd0d4c652180a1ab2e10de03ed96876a17bd2",
+      "e3cb66f846adc3b9cee074080bd23cdd573bf00590558c27e52abed73a871143"
+    ],
+    "assemble.py": [
+      "f2399cce58b5ac8667eddfe6c9e3b35300f58ed259f0a21e06767e9a8a3e1824",
+      "bba4ea4f27810c4da8c945af97e78d8c1188588a240bab217ca8f41cce82b1eb"
+    ],
+    "analyze.py": [
+      "5e1d0d3792c373657f7b703280298fb4cf57c65dc24a320f17ed69cf4a20e855",
+      "e173c455684737bde7fae8af0c0f04c35d748662b9c1315ef3b0b7f7103e129d"
+    ]
+  },
+  "ctc_change": "Select the same training sample indices and preserve RNG order before decoding image crops to limit peak memory. CNN, loss, seed, sample order and epochs were held fixed.",
+  "scoring_change": "Python and NumPy booleans use the same documented conditional action.",
+  "verified_primary_checkpoint": {
+    "file": "pre_geo_decisions_digest.json",
+    "frozen_nongeo_records": 25956,
+    "verified_after_geo_integration": true
+  },
+  "audit_artifacts": [
+    "transfer_lock.json",
+    "geo_chunk_check.json",
+    "geo_execution.json",
+    "verified_original.json"
+  ],
+  "finalization_changes": {
+    "score_arms.py": "Added recorded incremental costs, pre/post-route decisions and final confirmation against the development-only transfer lock and official page inference.",
+    "assemble.py": "Serialized region cache writes and completed the official relation selections.",
+    "analyze.py": "Added measured wall-time replays and subgroup/paired analyses.",
+    "neural_reads.py": "The separate trocr15 secondary route reuses primary observations and writes only missing crops to a separate database."
+  },
+  "secondary_protocol": "joint_full_grid_protocol.json"
+}

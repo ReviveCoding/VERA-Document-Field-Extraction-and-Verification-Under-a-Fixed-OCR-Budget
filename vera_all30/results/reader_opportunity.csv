@@ -1,0 +1,7 @@
+split,n,psm7_raw,psm7_or_trocr,any_of_four_fixed_raw,actual_preselector25,any_of_seven_joint_with_fallback,actual_joint29
+additional,429,63,77,80,61,89,68
+FUNSD522,522,77,96,99,74,109,81
+original,93,14,19,19,13,20,13
+gate,60,10,16,16,13,19,15
+select,58,15,19,19,19,19,19
+external,287,29,35,35,25,58,25

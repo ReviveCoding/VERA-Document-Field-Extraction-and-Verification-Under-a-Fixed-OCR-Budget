@@ -1,0 +1,16 @@
+{
+  "fixed_at": "2026-11-20T13:55:55.462077+00:00",
+  "positions": [
+    "02",
+    "15"
+  ],
+  "readers": [
+    "PSM7",
+    "PSM6",
+    "CTC",
+    "TrOCR"
+  ],
+  "gate_fields": 60,
+  "selection_fields": 58,
+  "original_30_transfer_untouched": true
+}

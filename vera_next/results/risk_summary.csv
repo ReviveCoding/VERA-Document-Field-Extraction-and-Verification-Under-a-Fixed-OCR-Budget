@@ -1,0 +1,17 @@
+split,method,cohort,total,accepted,errors,coverage,upper,threshold,passes
+dev,heuristic,all,190,0,0,0.0,1.0,1.01,0
+dev,heuristic,source_reps,59,0,0,0.0,1.0,1.01,0
+dev,logistic,all,190,0,0,0.0,1.0,1.01,0
+dev,logistic,source_reps,59,0,0,0.0,1.0,1.01,0
+cal,heuristic,all,232,0,0,0.0,1.0,1.01,0
+cal,heuristic,source_reps,59,0,0,0.0,1.0,1.01,0
+cal,logistic,all,232,0,0,0.0,1.0,1.01,0
+cal,logistic,source_reps,59,0,0,0.0,1.0,1.01,0
+test,heuristic,all,200,0,0,0.0,1.0,1.01,0
+test,heuristic,source_reps,62,0,0,0.0,1.0,1.01,0
+test,logistic,all,200,0,0,0.0,1.0,1.01,0
+test,logistic,source_reps,62,0,0,0.0,1.0,1.01,0
+external,heuristic,all,93,0,0,0.0,1.0,1.01,0
+external,heuristic,source_reps,47,0,0,0.0,1.0,1.01,0
+external,logistic,all,93,0,0,0.0,1.0,1.01,0
+external,logistic,source_reps,47,0,0,0.0,1.0,1.01,0

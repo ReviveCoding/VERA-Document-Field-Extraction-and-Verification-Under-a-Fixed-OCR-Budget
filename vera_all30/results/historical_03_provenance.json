@@ -1,0 +1,26 @@
+{
+  "original_arm": "03",
+  "historical_measurement": {
+    "split": "additional",
+    "correct": 73,
+    "n": 429,
+    "individual_records_available": false
+  },
+  "earlier_document": "VERA_Executed_Field_Experiments_2026-11-20.zip/report_ko.md",
+  "earlier_document_sha256": "9ac286f595ce336cc5931fbbbf381f5832d66cf43fe6a2d4e3d16aaf304f4e71",
+  "source_recovery": {
+    "searched_designated_packages": [
+      "VERA_Followup_Reproducible_Experiments.zip",
+      "VERA_Executed_Field_Experiments_2026-11-20.zip",
+      "VERA_Research_Design_and_Executed_Pilots.zip"
+    ],
+    "recovery": "Aggregate located. Exact old learned parameters and field ledger not found."
+  },
+  "replacement_id": "03R",
+  "reconstruction": "Fit-only paired target and distractor pixel substitution with one of unchanged, symmetric or right crops. Actual fresh data and predictions, not used to impute historical answers.",
+  "variant_histogram": {
+    "base": 927,
+    "symmetric": 0,
+    "right": 0
+  }
+}

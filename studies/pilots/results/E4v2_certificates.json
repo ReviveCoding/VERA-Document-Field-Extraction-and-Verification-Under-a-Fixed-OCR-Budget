@@ -1,0 +1,3154 @@
+[
+  {
+    "seed": 11,
+    "method": "proxy_only",
+    "certificate": {
+      "threshold": 0.1,
+      "accepted": 1106,
+      "errors": 72,
+      "upper_bound": 0.08878972972546605,
+      "valid": true
+    },
+    "grid": [
+      {
+        "threshold": 0.0,
+        "accepted": 0,
+        "errors": 0,
+        "upper_bound": 1.0,
+        "valid": false
+      },
+      {
+        "threshold": 0.05,
+        "accepted": 411,
+        "errors": 17,
+        "upper_bound": 0.07713480979012964,
+        "valid": true
+      },
+      {
+        "threshold": 0.1,
+        "accepted": 1106,
+        "errors": 72,
+        "upper_bound": 0.08878972972546605,
+        "valid": true
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "accepted": 1538,
+        "errors": 123,
+        "upper_bound": 0.10140075208778074,
+        "valid": false
+      },
+      {
+        "threshold": 0.2,
+        "accepted": 1883,
+        "errors": 184,
+        "upper_bound": 0.11852111967139496,
+        "valid": false
+      },
+      {
+        "threshold": 0.25,
+        "accepted": 2119,
+        "errors": 233,
+        "upper_bound": 0.13042662536103072,
+        "valid": false
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "accepted": 2248,
+        "errors": 258,
+        "upper_bound": 0.13494330538499907,
+        "valid": false
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "accepted": 2387,
+        "errors": 305,
+        "upper_bound": 0.1481575519651286,
+        "valid": false
+      },
+      {
+        "threshold": 0.4,
+        "accepted": 2451,
+        "errors": 335,
+        "upper_bound": 0.15730774258023722,
+        "valid": false
+      },
+      {
+        "threshold": 0.45,
+        "accepted": 2495,
+        "errors": 350,
+        "upper_bound": 0.16092169528665112,
+        "valid": false
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 2498,
+        "errors": 352,
+        "upper_bound": 0.16157621924546064,
+        "valid": false
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 2500,
+        "errors": 353,
+        "upper_bound": 0.16187083626494975,
+        "valid": false
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "accepted": 2500,
+        "errors": 353,
+        "upper_bound": 0.16187083626494975,
+        "valid": false
+      },
+      {
+        "threshold": 0.65,
+        "accepted": 2500,
+        "errors": 353,
+        "upper_bound": 0.16187083626494975,
+        "valid": false
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "accepted": 2500,
+        "errors": 353,
+        "upper_bound": 0.16187083626494975,
+        "valid": false
+      },
+      {
+        "threshold": 0.75,
+        "accepted": 2500,
+        "errors": 353,
+        "upper_bound": 0.16187083626494975,
+        "valid": false
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 2500,
+        "errors": 353,
+        "upper_bound": 0.16187083626494975,
+        "valid": false
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "accepted": 2500,
+        "errors": 353,
+        "upper_bound": 0.16187083626494975,
+        "valid": false
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 2500,
+        "errors": 353,
+        "upper_bound": 0.16187083626494975,
+        "valid": false
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "accepted": 2500,
+        "errors": 353,
+        "upper_bound": 0.16187083626494975,
+        "valid": false
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 2500,
+        "errors": 353,
+        "upper_bound": 0.16187083626494975,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "seed": 11,
+    "method": "gold_direct",
+    "certificate": {
+      "threshold": 0.1,
+      "accepted": 722,
+      "errors": 43,
+      "upper_bound": 0.08871736305317318,
+      "valid": true
+    },
+    "grid": [
+      {
+        "threshold": 0.0,
+        "accepted": 0,
+        "errors": 0,
+        "upper_bound": 1.0,
+        "valid": false
+      },
+      {
+        "threshold": 0.05,
+        "accepted": 222,
+        "errors": 12,
+        "upper_bound": 0.11140660006638722,
+        "valid": false
+      },
+      {
+        "threshold": 0.1,
+        "accepted": 722,
+        "errors": 43,
+        "upper_bound": 0.08871736305317318,
+        "valid": true
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "accepted": 1049,
+        "errors": 84,
+        "upper_bound": 0.10652898227158943,
+        "valid": false
+      },
+      {
+        "threshold": 0.2,
+        "accepted": 1314,
+        "errors": 146,
+        "upper_bound": 0.13765470865994708,
+        "valid": false
+      },
+      {
+        "threshold": 0.25,
+        "accepted": 1522,
+        "errors": 204,
+        "upper_bound": 0.16037572469684522,
+        "valid": false
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "accepted": 1688,
+        "errors": 237,
+        "upper_bound": 0.16577237265561445,
+        "valid": false
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "accepted": 1839,
+        "errors": 279,
+        "upper_bound": 0.17666652652865011,
+        "valid": false
+      },
+      {
+        "threshold": 0.4,
+        "accepted": 1968,
+        "errors": 318,
+        "upper_bound": 0.18622701908157324,
+        "valid": false
+      },
+      {
+        "threshold": 0.45,
+        "accepted": 2100,
+        "errors": 373,
+        "upper_bound": 0.2022595932130039,
+        "valid": false
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 2233,
+        "errors": 435,
+        "upper_bound": 0.21945025980057925,
+        "valid": false
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 2314,
+        "errors": 477,
+        "upper_bound": 0.23079777814864033,
+        "valid": false
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "accepted": 2387,
+        "errors": 521,
+        "upper_bound": 0.24299607339905685,
+        "valid": false
+      },
+      {
+        "threshold": 0.65,
+        "accepted": 2444,
+        "errors": 556,
+        "upper_bound": 0.2522549780052157,
+        "valid": false
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "accepted": 2472,
+        "errors": 573,
+        "upper_bound": 0.2565566310237423,
+        "valid": false
+      },
+      {
+        "threshold": 0.75,
+        "accepted": 2493,
+        "errors": 586,
+        "upper_bound": 0.259819335694612,
+        "valid": false
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 2496,
+        "errors": 587,
+        "upper_bound": 0.25992599270538497,
+        "valid": false
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "accepted": 2497,
+        "errors": 588,
+        "upper_bound": 0.2602372494426591,
+        "valid": false
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 2500,
+        "errors": 589,
+        "upper_bound": 0.26034320296236596,
+        "valid": false
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "accepted": 2500,
+        "errors": 589,
+        "upper_bound": 0.26034320296236596,
+        "valid": false
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 2500,
+        "errors": 589,
+        "upper_bound": 0.26034320296236596,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "seed": 11,
+    "method": "two_bound_sum",
+    "certificate": null,
+    "grid": [
+      {
+        "threshold": 0.0,
+        "accepted": 0,
+        "errors": 0,
+        "upper_bound": 1.0,
+        "valid": false
+      },
+      {
+        "threshold": 0.05,
+        "accepted": 222,
+        "errors": 7,
+        "upper_bound": 0.16293078520239856,
+        "valid": false
+      },
+      {
+        "threshold": 0.1,
+        "accepted": 722,
+        "errors": 40,
+        "upper_bound": 0.12471139150590406,
+        "valid": false
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "accepted": 1049,
+        "errors": 65,
+        "upper_bound": 0.14044652416571768,
+        "valid": false
+      },
+      {
+        "threshold": 0.2,
+        "accepted": 1314,
+        "errors": 100,
+        "upper_bound": 0.17119209703593116,
+        "valid": false
+      },
+      {
+        "threshold": 0.25,
+        "accepted": 1522,
+        "errors": 132,
+        "upper_bound": 0.19128617946177195,
+        "valid": false
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "accepted": 1688,
+        "errors": 156,
+        "upper_bound": 0.19580287363240945,
+        "valid": false
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "accepted": 1839,
+        "errors": 182,
+        "upper_bound": 0.2058136024734365,
+        "valid": false
+      },
+      {
+        "threshold": 0.4,
+        "accepted": 1968,
+        "errors": 210,
+        "upper_bound": 0.21533545143335603,
+        "valid": false
+      },
+      {
+        "threshold": 0.45,
+        "accepted": 2100,
+        "errors": 238,
+        "upper_bound": 0.23061896219628308,
+        "valid": false
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 2233,
+        "errors": 266,
+        "upper_bound": 0.24722652034225429,
+        "valid": false
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 2314,
+        "errors": 291,
+        "upper_bound": 0.2582404235869237,
+        "valid": false
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "accepted": 2387,
+        "errors": 314,
+        "upper_bound": 0.2702540494489109,
+        "valid": false
+      },
+      {
+        "threshold": 0.65,
+        "accepted": 2444,
+        "errors": 333,
+        "upper_bound": 0.27936702983250783,
+        "valid": false
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "accepted": 2472,
+        "errors": 345,
+        "upper_bound": 0.2835745061157515,
+        "valid": false
+      },
+      {
+        "threshold": 0.75,
+        "accepted": 2493,
+        "errors": 351,
+        "upper_bound": 0.2872220910001822,
+        "valid": false
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 2496,
+        "errors": 351,
+        "upper_bound": 0.28731209132341684,
+        "valid": false
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "accepted": 2497,
+        "errors": 352,
+        "upper_bound": 0.28762293529721406,
+        "valid": false
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 2500,
+        "errors": 353,
+        "upper_bound": 0.28770595194671894,
+        "valid": false
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "accepted": 2500,
+        "errors": 353,
+        "upper_bound": 0.28770595194671894,
+        "valid": false
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 2500,
+        "errors": 353,
+        "upper_bound": 0.28770595194671894,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "seed": 11,
+    "method": "joint_error_envelope",
+    "certificate": null,
+    "grid": [
+      {
+        "threshold": 0.0,
+        "accepted": 0,
+        "errors": 0,
+        "upper_bound": 1.0,
+        "valid": false
+      },
+      {
+        "threshold": 0.05,
+        "accepted": 222,
+        "errors": 13,
+        "upper_bound": 0.11734943765454733,
+        "valid": false
+      },
+      {
+        "threshold": 0.1,
+        "accepted": 722,
+        "errors": 53,
+        "upper_bound": 0.10495399354346577,
+        "valid": false
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "accepted": 1049,
+        "errors": 99,
+        "upper_bound": 0.12255851696484786,
+        "valid": false
+      },
+      {
+        "threshold": 0.2,
+        "accepted": 1314,
+        "errors": 165,
+        "upper_bound": 0.15337451416668496,
+        "valid": false
+      },
+      {
+        "threshold": 0.25,
+        "accepted": 1522,
+        "errors": 223,
+        "upper_bound": 0.17374384915533234,
+        "valid": false
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "accepted": 1688,
+        "errors": 258,
+        "upper_bound": 0.17902154780723556,
+        "valid": false
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "accepted": 1839,
+        "errors": 301,
+        "upper_bound": 0.18932940546091712,
+        "valid": false
+      },
+      {
+        "threshold": 0.4,
+        "accepted": 1968,
+        "errors": 342,
+        "upper_bound": 0.199074836747623,
+        "valid": false
+      },
+      {
+        "threshold": 0.45,
+        "accepted": 2100,
+        "errors": 397,
+        "upper_bound": 0.21423157460930772,
+        "valid": false
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 2233,
+        "errors": 459,
+        "upper_bound": 0.23065048490663456,
+        "valid": false
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 2314,
+        "errors": 501,
+        "upper_bound": 0.24157315786610992,
+        "valid": false
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "accepted": 2387,
+        "errors": 545,
+        "upper_bound": 0.2534115838745321,
+        "valid": false
+      },
+      {
+        "threshold": 0.65,
+        "accepted": 2444,
+        "errors": 580,
+        "upper_bound": 0.26240647081229035,
+        "valid": false
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "accepted": 2472,
+        "errors": 597,
+        "upper_bound": 0.2665837484646479,
+        "valid": false
+      },
+      {
+        "threshold": 0.75,
+        "accepted": 2493,
+        "errors": 611,
+        "upper_bound": 0.2701687336841283,
+        "valid": false
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 2496,
+        "errors": 612,
+        "upper_bound": 0.2702625704507767,
+        "valid": false
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "accepted": 2497,
+        "errors": 613,
+        "upper_bound": 0.27056907841832056,
+        "valid": false
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 2500,
+        "errors": 614,
+        "upper_bound": 0.2706622558839519,
+        "valid": false
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "accepted": 2500,
+        "errors": 614,
+        "upper_bound": 0.2706622558839519,
+        "valid": false
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 2500,
+        "errors": 614,
+        "upper_bound": 0.2706622558839519,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "seed": 23,
+    "method": "proxy_only",
+    "certificate": {
+      "threshold": 0.05,
+      "accepted": 558,
+      "errors": 31,
+      "upper_bound": 0.08857381618822799,
+      "valid": true
+    },
+    "grid": [
+      {
+        "threshold": 0.0,
+        "accepted": 0,
+        "errors": 0,
+        "upper_bound": 1.0,
+        "valid": false
+      },
+      {
+        "threshold": 0.05,
+        "accepted": 558,
+        "errors": 31,
+        "upper_bound": 0.08857381618822799,
+        "valid": true
+      },
+      {
+        "threshold": 0.1,
+        "accepted": 1149,
+        "errors": 88,
+        "upper_bound": 0.10130824377774778,
+        "valid": false
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "accepted": 1500,
+        "errors": 128,
+        "upper_bound": 0.10762221632825471,
+        "valid": false
+      },
+      {
+        "threshold": 0.2,
+        "accepted": 1814,
+        "errors": 186,
+        "upper_bound": 0.12416970175904708,
+        "valid": false
+      },
+      {
+        "threshold": 0.25,
+        "accepted": 2072,
+        "errors": 240,
+        "upper_bound": 0.1369723857203346,
+        "valid": false
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "accepted": 2229,
+        "errors": 280,
+        "upper_bound": 0.14660973550278444,
+        "valid": false
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "accepted": 2340,
+        "errors": 316,
+        "upper_bound": 0.15608308100677382,
+        "valid": false
+      },
+      {
+        "threshold": 0.4,
+        "accepted": 2412,
+        "errors": 338,
+        "upper_bound": 0.16113514913881835,
+        "valid": false
+      },
+      {
+        "threshold": 0.45,
+        "accepted": 2443,
+        "errors": 350,
+        "upper_bound": 0.1643046369173723,
+        "valid": false
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 2477,
+        "errors": 363,
+        "upper_bound": 0.1676141351929446,
+        "valid": false
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 2488,
+        "errors": 372,
+        "upper_bound": 0.17069399540604444,
+        "valid": false
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "accepted": 2492,
+        "errors": 373,
+        "upper_bound": 0.17084604775223008,
+        "valid": false
+      },
+      {
+        "threshold": 0.65,
+        "accepted": 2497,
+        "errors": 376,
+        "upper_bound": 0.17177326628021009,
+        "valid": false
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "accepted": 2500,
+        "errors": 376,
+        "upper_bound": 0.17156972578144758,
+        "valid": false
+      },
+      {
+        "threshold": 0.75,
+        "accepted": 2500,
+        "errors": 376,
+        "upper_bound": 0.17156972578144758,
+        "valid": false
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 2500,
+        "errors": 376,
+        "upper_bound": 0.17156972578144758,
+        "valid": false
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "accepted": 2500,
+        "errors": 376,
+        "upper_bound": 0.17156972578144758,
+        "valid": false
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 2500,
+        "errors": 376,
+        "upper_bound": 0.17156972578144758,
+        "valid": false
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "accepted": 2500,
+        "errors": 376,
+        "upper_bound": 0.17156972578144758,
+        "valid": false
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 2500,
+        "errors": 376,
+        "upper_bound": 0.17156972578144758,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "seed": 23,
+    "method": "gold_direct",
+    "certificate": null,
+    "grid": [
+      {
+        "threshold": 0.0,
+        "accepted": 0,
+        "errors": 0,
+        "upper_bound": 1.0,
+        "valid": false
+      },
+      {
+        "threshold": 0.05,
+        "accepted": 297,
+        "errors": 17,
+        "upper_bound": 0.10596934574447144,
+        "valid": false
+      },
+      {
+        "threshold": 0.1,
+        "accepted": 625,
+        "errors": 45,
+        "upper_bound": 0.10600406287714907,
+        "valid": false
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "accepted": 1033,
+        "errors": 96,
+        "upper_bound": 0.12118771001298458,
+        "valid": false
+      },
+      {
+        "threshold": 0.2,
+        "accepted": 1290,
+        "errors": 137,
+        "upper_bound": 0.13255010792485955,
+        "valid": false
+      },
+      {
+        "threshold": 0.25,
+        "accepted": 1496,
+        "errors": 190,
+        "upper_bound": 0.15305663636925224,
+        "valid": false
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "accepted": 1649,
+        "errors": 242,
+        "upper_bound": 0.17286614075781723,
+        "valid": false
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "accepted": 1810,
+        "errors": 285,
+        "upper_bound": 0.1829667987333136,
+        "valid": false
+      },
+      {
+        "threshold": 0.4,
+        "accepted": 1966,
+        "errors": 349,
+        "upper_bound": 0.20301689394568193,
+        "valid": false
+      },
+      {
+        "threshold": 0.45,
+        "accepted": 2085,
+        "errors": 395,
+        "upper_bound": 0.214745130569903,
+        "valid": false
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 2191,
+        "errors": 453,
+        "upper_bound": 0.23215022196536572,
+        "valid": false
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 2293,
+        "errors": 499,
+        "upper_bound": 0.24284441752029243,
+        "valid": false
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "accepted": 2362,
+        "errors": 541,
+        "upper_bound": 0.25429684914201045,
+        "valid": false
+      },
+      {
+        "threshold": 0.65,
+        "accepted": 2418,
+        "errors": 569,
+        "upper_bound": 0.26048151975016065,
+        "valid": false
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "accepted": 2460,
+        "errors": 593,
+        "upper_bound": 0.26618442880838455,
+        "valid": false
+      },
+      {
+        "threshold": 0.75,
+        "accepted": 2485,
+        "errors": 608,
+        "upper_bound": 0.26977899352120077,
+        "valid": false
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 2494,
+        "errors": 613,
+        "upper_bound": 0.2708890733490754,
+        "valid": false
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "accepted": 2497,
+        "errors": 616,
+        "upper_bound": 0.2718076934373877,
+        "valid": false
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 2500,
+        "errors": 619,
+        "upper_bound": 0.2727239254328993,
+        "valid": false
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "accepted": 2500,
+        "errors": 619,
+        "upper_bound": 0.2727239254328993,
+        "valid": false
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 2500,
+        "errors": 619,
+        "upper_bound": 0.2727239254328993,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "seed": 23,
+    "method": "two_bound_sum",
+    "certificate": null,
+    "grid": [
+      {
+        "threshold": 0.0,
+        "accepted": 0,
+        "errors": 0,
+        "upper_bound": 1.0,
+        "valid": false
+      },
+      {
+        "threshold": 0.05,
+        "accepted": 297,
+        "errors": 14,
+        "upper_bound": 0.15042593131219645,
+        "valid": false
+      },
+      {
+        "threshold": 0.1,
+        "accepted": 625,
+        "errors": 41,
+        "upper_bound": 0.1411936572017293,
+        "valid": false
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "accepted": 1033,
+        "errors": 79,
+        "upper_bound": 0.15338438428367523,
+        "valid": false
+      },
+      {
+        "threshold": 0.2,
+        "accepted": 1290,
+        "errors": 102,
+        "upper_bound": 0.16236609013641137,
+        "valid": false
+      },
+      {
+        "threshold": 0.25,
+        "accepted": 1496,
+        "errors": 136,
+        "upper_bound": 0.18294247573377562,
+        "valid": false
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "accepted": 1649,
+        "errors": 165,
+        "upper_bound": 0.20292907049810682,
+        "valid": false
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "accepted": 1810,
+        "errors": 181,
+        "upper_bound": 0.2115602709085631,
+        "valid": false
+      },
+      {
+        "threshold": 0.4,
+        "accepted": 1966,
+        "errors": 220,
+        "upper_bound": 0.23121642385058577,
+        "valid": false
+      },
+      {
+        "threshold": 0.45,
+        "accepted": 2085,
+        "errors": 247,
+        "upper_bound": 0.2427083230354235,
+        "valid": false
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 2191,
+        "errors": 284,
+        "upper_bound": 0.2597036886007382,
+        "valid": false
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 2293,
+        "errors": 307,
+        "upper_bound": 0.2703867642078782,
+        "valid": false
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "accepted": 2362,
+        "errors": 327,
+        "upper_bound": 0.2816782944499323,
+        "valid": false
+      },
+      {
+        "threshold": 0.65,
+        "accepted": 2418,
+        "errors": 344,
+        "upper_bound": 0.28760742459852573,
+        "valid": false
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "accepted": 2460,
+        "errors": 357,
+        "upper_bound": 0.29317357923338727,
+        "valid": false
+      },
+      {
+        "threshold": 0.75,
+        "accepted": 2485,
+        "errors": 367,
+        "upper_bound": 0.29668363359932937,
+        "valid": false
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 2494,
+        "errors": 371,
+        "upper_bound": 0.29775344067230236,
+        "valid": false
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "accepted": 2497,
+        "errors": 373,
+        "upper_bound": 0.2986773128529135,
+        "valid": false
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 2500,
+        "errors": 376,
+        "upper_bound": 0.2995915781712333,
+        "valid": false
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "accepted": 2500,
+        "errors": 376,
+        "upper_bound": 0.2995915781712333,
+        "valid": false
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 2500,
+        "errors": 376,
+        "upper_bound": 0.2995915781712333,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "seed": 23,
+    "method": "joint_error_envelope",
+    "certificate": null,
+    "grid": [
+      {
+        "threshold": 0.0,
+        "accepted": 0,
+        "errors": 0,
+        "upper_bound": 1.0,
+        "valid": false
+      },
+      {
+        "threshold": 0.05,
+        "accepted": 297,
+        "errors": 19,
+        "upper_bound": 0.11452590362006951,
+        "valid": false
+      },
+      {
+        "threshold": 0.1,
+        "accepted": 625,
+        "errors": 52,
+        "upper_bound": 0.11906673767258456,
+        "valid": false
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "accepted": 1033,
+        "errors": 109,
+        "upper_bound": 0.13517249639020715,
+        "valid": false
+      },
+      {
+        "threshold": 0.2,
+        "accepted": 1290,
+        "errors": 152,
+        "upper_bound": 0.1452439301544219,
+        "valid": false
+      },
+      {
+        "threshold": 0.25,
+        "accepted": 1496,
+        "errors": 208,
+        "upper_bound": 0.16598719088462,
+        "valid": false
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "accepted": 1649,
+        "errors": 262,
+        "upper_bound": 0.18576292565436978,
+        "valid": false
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "accepted": 1810,
+        "errors": 305,
+        "upper_bound": 0.19464824096956126,
+        "valid": false
+      },
+      {
+        "threshold": 0.4,
+        "accepted": 1966,
+        "errors": 370,
+        "upper_bound": 0.21422364274710387,
+        "valid": false
+      },
+      {
+        "threshold": 0.45,
+        "accepted": 2085,
+        "errors": 417,
+        "upper_bound": 0.22576923716997266,
+        "valid": false
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 2191,
+        "errors": 475,
+        "upper_bound": 0.24259120274211773,
+        "valid": false
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 2293,
+        "errors": 522,
+        "upper_bound": 0.2532432491914235,
+        "valid": false
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "accepted": 2362,
+        "errors": 564,
+        "upper_bound": 0.26436552072897745,
+        "valid": false
+      },
+      {
+        "threshold": 0.65,
+        "accepted": 2418,
+        "errors": 592,
+        "upper_bound": 0.2703026136535597,
+        "valid": false
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "accepted": 2460,
+        "errors": 616,
+        "upper_bound": 0.27582592667380745,
+        "valid": false
+      },
+      {
+        "threshold": 0.75,
+        "accepted": 2485,
+        "errors": 631,
+        "upper_bound": 0.27931635929651155,
+        "valid": false
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 2494,
+        "errors": 636,
+        "upper_bound": 0.2803897856824331,
+        "valid": false
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "accepted": 2497,
+        "errors": 639,
+        "upper_bound": 0.28129540358048366,
+        "valid": false
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 2500,
+        "errors": 642,
+        "upper_bound": 0.2821986750697539,
+        "valid": false
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "accepted": 2500,
+        "errors": 642,
+        "upper_bound": 0.2821986750697539,
+        "valid": false
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 2500,
+        "errors": 642,
+        "upper_bound": 0.2821986750697539,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "seed": 37,
+    "method": "proxy_only",
+    "certificate": {
+      "threshold": 0.1,
+      "accepted": 1154,
+      "errors": 66,
+      "upper_bound": 0.07917439361118678,
+      "valid": true
+    },
+    "grid": [
+      {
+        "threshold": 0.0,
+        "accepted": 0,
+        "errors": 0,
+        "upper_bound": 1.0,
+        "valid": false
+      },
+      {
+        "threshold": 0.05,
+        "accepted": 702,
+        "errors": 27,
+        "upper_bound": 0.06363947716559992,
+        "valid": true
+      },
+      {
+        "threshold": 0.1,
+        "accepted": 1154,
+        "errors": 66,
+        "upper_bound": 0.07917439361118678,
+        "valid": true
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "accepted": 1551,
+        "errors": 123,
+        "upper_bound": 0.10056072456432139,
+        "valid": false
+      },
+      {
+        "threshold": 0.2,
+        "accepted": 1863,
+        "errors": 183,
+        "upper_bound": 0.11919636115217026,
+        "valid": false
+      },
+      {
+        "threshold": 0.25,
+        "accepted": 2068,
+        "errors": 224,
+        "upper_bound": 0.12893065139756948,
+        "valid": false
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "accepted": 2247,
+        "errors": 271,
+        "upper_bound": 0.14118072004310062,
+        "valid": false
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "accepted": 2419,
+        "errors": 328,
+        "upper_bound": 0.1563016351928363,
+        "valid": false
+      },
+      {
+        "threshold": 0.4,
+        "accepted": 2484,
+        "errors": 350,
+        "upper_bound": 0.1616256558171926,
+        "valid": false
+      },
+      {
+        "threshold": 0.45,
+        "accepted": 2499,
+        "errors": 356,
+        "upper_bound": 0.16320194404654811,
+        "valid": false
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 2500,
+        "errors": 357,
+        "upper_bound": 0.163559560055134,
+        "valid": false
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 2500,
+        "errors": 357,
+        "upper_bound": 0.163559560055134,
+        "valid": false
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "accepted": 2500,
+        "errors": 357,
+        "upper_bound": 0.163559560055134,
+        "valid": false
+      },
+      {
+        "threshold": 0.65,
+        "accepted": 2500,
+        "errors": 357,
+        "upper_bound": 0.163559560055134,
+        "valid": false
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "accepted": 2500,
+        "errors": 357,
+        "upper_bound": 0.163559560055134,
+        "valid": false
+      },
+      {
+        "threshold": 0.75,
+        "accepted": 2500,
+        "errors": 357,
+        "upper_bound": 0.163559560055134,
+        "valid": false
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 2500,
+        "errors": 357,
+        "upper_bound": 0.163559560055134,
+        "valid": false
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "accepted": 2500,
+        "errors": 357,
+        "upper_bound": 0.163559560055134,
+        "valid": false
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 2500,
+        "errors": 357,
+        "upper_bound": 0.163559560055134,
+        "valid": false
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "accepted": 2500,
+        "errors": 357,
+        "upper_bound": 0.163559560055134,
+        "valid": false
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 2500,
+        "errors": 357,
+        "upper_bound": 0.163559560055134,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "seed": 37,
+    "method": "gold_direct",
+    "certificate": {
+      "threshold": 0.1,
+      "accepted": 829,
+      "errors": 48,
+      "upper_bound": 0.08455033916238038,
+      "valid": true
+    },
+    "grid": [
+      {
+        "threshold": 0.0,
+        "accepted": 0,
+        "errors": 0,
+        "upper_bound": 1.0,
+        "valid": false
+      },
+      {
+        "threshold": 0.05,
+        "accepted": 332,
+        "errors": 16,
+        "upper_bound": 0.09117209250343412,
+        "valid": true
+      },
+      {
+        "threshold": 0.1,
+        "accepted": 829,
+        "errors": 48,
+        "upper_bound": 0.08455033916238038,
+        "valid": true
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "accepted": 1099,
+        "errors": 85,
+        "upper_bound": 0.10277647879762125,
+        "valid": false
+      },
+      {
+        "threshold": 0.2,
+        "accepted": 1305,
+        "errors": 132,
+        "upper_bound": 0.12684604356175427,
+        "valid": false
+      },
+      {
+        "threshold": 0.25,
+        "accepted": 1464,
+        "errors": 167,
+        "upper_bound": 0.13936872930267674,
+        "valid": false
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "accepted": 1650,
+        "errors": 218,
+        "upper_bound": 0.15721975183594084,
+        "valid": false
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "accepted": 1797,
+        "errors": 261,
+        "upper_bound": 0.17009759192624113,
+        "valid": false
+      },
+      {
+        "threshold": 0.4,
+        "accepted": 1957,
+        "errors": 314,
+        "upper_bound": 0.18510061197765718,
+        "valid": false
+      },
+      {
+        "threshold": 0.45,
+        "accepted": 2075,
+        "errors": 367,
+        "upper_bound": 0.20162542660228286,
+        "valid": false
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 2209,
+        "errors": 435,
+        "upper_bound": 0.2217972649915087,
+        "valid": false
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 2298,
+        "errors": 472,
+        "upper_bound": 0.23011628509267273,
+        "valid": false
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "accepted": 2383,
+        "errors": 516,
+        "upper_bound": 0.24122141753832124,
+        "valid": false
+      },
+      {
+        "threshold": 0.65,
+        "accepted": 2443,
+        "errors": 548,
+        "upper_bound": 0.24896728463217138,
+        "valid": false
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "accepted": 2480,
+        "errors": 574,
+        "upper_bound": 0.25615928265705334,
+        "valid": false
+      },
+      {
+        "threshold": 0.75,
+        "accepted": 2496,
+        "errors": 585,
+        "upper_bound": 0.25909827707544014,
+        "valid": false
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 2500,
+        "errors": 589,
+        "upper_bound": 0.26034320296236596,
+        "valid": false
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "accepted": 2500,
+        "errors": 589,
+        "upper_bound": 0.26034320296236596,
+        "valid": false
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 2500,
+        "errors": 589,
+        "upper_bound": 0.26034320296236596,
+        "valid": false
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "accepted": 2500,
+        "errors": 589,
+        "upper_bound": 0.26034320296236596,
+        "valid": false
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 2500,
+        "errors": 589,
+        "upper_bound": 0.26034320296236596,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "seed": 37,
+    "method": "two_bound_sum",
+    "certificate": null,
+    "grid": [
+      {
+        "threshold": 0.0,
+        "accepted": 0,
+        "errors": 0,
+        "upper_bound": 1.0,
+        "valid": false
+      },
+      {
+        "threshold": 0.05,
+        "accepted": 332,
+        "errors": 12,
+        "upper_bound": 0.12673224037790376,
+        "valid": false
+      },
+      {
+        "threshold": 0.1,
+        "accepted": 829,
+        "errors": 38,
+        "upper_bound": 0.11245335680406307,
+        "valid": false
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "accepted": 1099,
+        "errors": 60,
+        "upper_bound": 0.12994773104369847,
+        "valid": false
+      },
+      {
+        "threshold": 0.2,
+        "accepted": 1305,
+        "errors": 86,
+        "upper_bound": 0.1529989045830511,
+        "valid": false
+      },
+      {
+        "threshold": 0.25,
+        "accepted": 1464,
+        "errors": 106,
+        "upper_bound": 0.16403707288960417,
+        "valid": false
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "accepted": 1650,
+        "errors": 140,
+        "upper_bound": 0.18130073337772368,
+        "valid": false
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "accepted": 1797,
+        "errors": 165,
+        "upper_bound": 0.19333726748452457,
+        "valid": false
+      },
+      {
+        "threshold": 0.4,
+        "accepted": 1957,
+        "errors": 200,
+        "upper_bound": 0.20813731609297853,
+        "valid": false
+      },
+      {
+        "threshold": 0.45,
+        "accepted": 2075,
+        "errors": 229,
+        "upper_bound": 0.2249634433454557,
+        "valid": false
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 2209,
+        "errors": 265,
+        "upper_bound": 0.2449437673766119,
+        "valid": false
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 2298,
+        "errors": 289,
+        "upper_bound": 0.25292918026219535,
+        "valid": false
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "accepted": 2383,
+        "errors": 314,
+        "upper_bound": 0.26433679116975406,
+        "valid": false
+      },
+      {
+        "threshold": 0.65,
+        "accepted": 2443,
+        "errors": 334,
+        "upper_bound": 0.27195403002389124,
+        "valid": false
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "accepted": 2480,
+        "errors": 348,
+        "upper_bound": 0.27916911975599507,
+        "valid": false
+      },
+      {
+        "threshold": 0.75,
+        "accepted": 2496,
+        "errors": 355,
+        "upper_bound": 0.2821040016885601,
+        "valid": false
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 2500,
+        "errors": 357,
+        "upper_bound": 0.2833687939452116,
+        "valid": false
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "accepted": 2500,
+        "errors": 357,
+        "upper_bound": 0.2833687939452116,
+        "valid": false
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 2500,
+        "errors": 357,
+        "upper_bound": 0.2833687939452116,
+        "valid": false
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "accepted": 2500,
+        "errors": 357,
+        "upper_bound": 0.2833687939452116,
+        "valid": false
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 2500,
+        "errors": 357,
+        "upper_bound": 0.2833687939452116,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "seed": 37,
+    "method": "joint_error_envelope",
+    "certificate": {
+      "threshold": 0.1,
+      "accepted": 829,
+      "errors": 55,
+      "upper_bound": 0.09441712736426094,
+      "valid": true
+    },
+    "grid": [
+      {
+        "threshold": 0.0,
+        "accepted": 0,
+        "errors": 0,
+        "upper_bound": 1.0,
+        "valid": false
+      },
+      {
+        "threshold": 0.05,
+        "accepted": 332,
+        "errors": 17,
+        "upper_bound": 0.09506048311192823,
+        "valid": true
+      },
+      {
+        "threshold": 0.1,
+        "accepted": 829,
+        "errors": 55,
+        "upper_bound": 0.09441712736426094,
+        "valid": true
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "accepted": 1099,
+        "errors": 95,
+        "upper_bound": 0.11299948191197233,
+        "valid": false
+      },
+      {
+        "threshold": 0.2,
+        "accepted": 1305,
+        "errors": 143,
+        "upper_bound": 0.13607945716126066,
+        "valid": false
+      },
+      {
+        "threshold": 0.25,
+        "accepted": 1464,
+        "errors": 178,
+        "upper_bound": 0.14750660986927333,
+        "valid": false
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "accepted": 1650,
+        "errors": 230,
+        "upper_bound": 0.1650023543578102,
+        "valid": false
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "accepted": 1797,
+        "errors": 273,
+        "upper_bound": 0.17719180529319783,
+        "valid": false
+      },
+      {
+        "threshold": 0.4,
+        "accepted": 1957,
+        "errors": 327,
+        "upper_bound": 0.1921078582205755,
+        "valid": false
+      },
+      {
+        "threshold": 0.45,
+        "accepted": 2075,
+        "errors": 381,
+        "upper_bound": 0.20870059427371712,
+        "valid": false
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 2209,
+        "errors": 449,
+        "upper_bound": 0.22840316613580555,
+        "valid": false
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 2298,
+        "errors": 486,
+        "upper_bound": 0.23645024546712207,
+        "valid": false
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "accepted": 2383,
+        "errors": 531,
+        "upper_bound": 0.24774677366378128,
+        "valid": false
+      },
+      {
+        "threshold": 0.65,
+        "accepted": 2443,
+        "errors": 563,
+        "upper_bound": 0.2553204818817982,
+        "valid": false
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "accepted": 2480,
+        "errors": 589,
+        "upper_bound": 0.26240813915823974,
+        "valid": false
+      },
+      {
+        "threshold": 0.75,
+        "accepted": 2496,
+        "errors": 600,
+        "upper_bound": 0.2653032740472027,
+        "valid": false
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 2500,
+        "errors": 604,
+        "upper_bound": 0.26653679372979294,
+        "valid": false
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "accepted": 2500,
+        "errors": 604,
+        "upper_bound": 0.26653679372979294,
+        "valid": false
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 2500,
+        "errors": 604,
+        "upper_bound": 0.26653679372979294,
+        "valid": false
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "accepted": 2500,
+        "errors": 604,
+        "upper_bound": 0.26653679372979294,
+        "valid": false
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 2500,
+        "errors": 604,
+        "upper_bound": 0.26653679372979294,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "seed": 51,
+    "method": "proxy_only",
+    "certificate": {
+      "threshold": 0.15000000000000002,
+      "accepted": 1540,
+      "errors": 115,
+      "upper_bound": 0.09550742131959558,
+      "valid": true
+    },
+    "grid": [
+      {
+        "threshold": 0.0,
+        "accepted": 0,
+        "errors": 0,
+        "upper_bound": 1.0,
+        "valid": false
+      },
+      {
+        "threshold": 0.05,
+        "accepted": 534,
+        "errors": 24,
+        "upper_bound": 0.07633768267419026,
+        "valid": true
+      },
+      {
+        "threshold": 0.1,
+        "accepted": 1142,
+        "errors": 70,
+        "upper_bound": 0.08402033007643712,
+        "valid": true
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "accepted": 1540,
+        "errors": 115,
+        "upper_bound": 0.09550742131959558,
+        "valid": true
+      },
+      {
+        "threshold": 0.2,
+        "accepted": 1755,
+        "errors": 149,
+        "upper_bound": 0.10532828694766894,
+        "valid": false
+      },
+      {
+        "threshold": 0.25,
+        "accepted": 1982,
+        "errors": 200,
+        "upper_bound": 0.12141027266255305,
+        "valid": false
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "accepted": 2242,
+        "errors": 280,
+        "upper_bound": 0.14576985181191682,
+        "valid": false
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "accepted": 2392,
+        "errors": 321,
+        "upper_bound": 0.1549457854138754,
+        "valid": false
+      },
+      {
+        "threshold": 0.4,
+        "accepted": 2458,
+        "errors": 344,
+        "upper_bound": 0.16073614580121426,
+        "valid": false
+      },
+      {
+        "threshold": 0.45,
+        "accepted": 2492,
+        "errors": 356,
+        "upper_bound": 0.16365477501476017,
+        "valid": false
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 2500,
+        "errors": 358,
+        "upper_bound": 0.16398160935579795,
+        "valid": false
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 2500,
+        "errors": 358,
+        "upper_bound": 0.16398160935579795,
+        "valid": false
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "accepted": 2500,
+        "errors": 358,
+        "upper_bound": 0.16398160935579795,
+        "valid": false
+      },
+      {
+        "threshold": 0.65,
+        "accepted": 2500,
+        "errors": 358,
+        "upper_bound": 0.16398160935579795,
+        "valid": false
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "accepted": 2500,
+        "errors": 358,
+        "upper_bound": 0.16398160935579795,
+        "valid": false
+      },
+      {
+        "threshold": 0.75,
+        "accepted": 2500,
+        "errors": 358,
+        "upper_bound": 0.16398160935579795,
+        "valid": false
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 2500,
+        "errors": 358,
+        "upper_bound": 0.16398160935579795,
+        "valid": false
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "accepted": 2500,
+        "errors": 358,
+        "upper_bound": 0.16398160935579795,
+        "valid": false
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 2500,
+        "errors": 358,
+        "upper_bound": 0.16398160935579795,
+        "valid": false
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "accepted": 2500,
+        "errors": 358,
+        "upper_bound": 0.16398160935579795,
+        "valid": false
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 2500,
+        "errors": 358,
+        "upper_bound": 0.16398160935579795,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "seed": 51,
+    "method": "gold_direct",
+    "certificate": {
+      "threshold": 0.1,
+      "accepted": 726,
+      "errors": 44,
+      "upper_bound": 0.08986583343048493,
+      "valid": true
+    },
+    "grid": [
+      {
+        "threshold": 0.0,
+        "accepted": 0,
+        "errors": 0,
+        "upper_bound": 1.0,
+        "valid": false
+      },
+      {
+        "threshold": 0.05,
+        "accepted": 360,
+        "errors": 12,
+        "upper_bound": 0.06951686149689651,
+        "valid": true
+      },
+      {
+        "threshold": 0.1,
+        "accepted": 726,
+        "errors": 44,
+        "upper_bound": 0.08986583343048493,
+        "valid": true
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "accepted": 1046,
+        "errors": 87,
+        "upper_bound": 0.11006097587503427,
+        "valid": false
+      },
+      {
+        "threshold": 0.2,
+        "accepted": 1253,
+        "errors": 119,
+        "upper_bound": 0.12060877447374048,
+        "valid": false
+      },
+      {
+        "threshold": 0.25,
+        "accepted": 1437,
+        "errors": 156,
+        "upper_bound": 0.1336289002993317,
+        "valid": false
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "accepted": 1621,
+        "errors": 203,
+        "upper_bound": 0.15005857708567424,
+        "valid": false
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "accepted": 1759,
+        "errors": 242,
+        "upper_bound": 0.16221204638443662,
+        "valid": false
+      },
+      {
+        "threshold": 0.4,
+        "accepted": 1925,
+        "errors": 306,
+        "upper_bound": 0.1837420352453338,
+        "valid": false
+      },
+      {
+        "threshold": 0.45,
+        "accepted": 2042,
+        "errors": 351,
+        "upper_bound": 0.1966044349012664,
+        "valid": false
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 2168,
+        "errors": 416,
+        "upper_bound": 0.2167789403185987,
+        "valid": false
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 2267,
+        "errors": 474,
+        "upper_bound": 0.23413028929790222,
+        "valid": false
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "accepted": 2343,
+        "errors": 519,
+        "upper_bound": 0.2466003083789395,
+        "valid": false
+      },
+      {
+        "threshold": 0.65,
+        "accepted": 2414,
+        "errors": 559,
+        "upper_bound": 0.2566237759301649,
+        "valid": false
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "accepted": 2463,
+        "errors": 589,
+        "upper_bound": 0.26418922744289575,
+        "valid": false
+      },
+      {
+        "threshold": 0.75,
+        "accepted": 2489,
+        "errors": 604,
+        "upper_bound": 0.26769508915148793,
+        "valid": false
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 2499,
+        "errors": 611,
+        "upper_bound": 0.2695309249941502,
+        "valid": false
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "accepted": 2500,
+        "errors": 612,
+        "upper_bound": 0.2698373907851635,
+        "valid": false
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 2500,
+        "errors": 612,
+        "upper_bound": 0.2698373907851635,
+        "valid": false
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "accepted": 2500,
+        "errors": 612,
+        "upper_bound": 0.2698373907851635,
+        "valid": false
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 2500,
+        "errors": 612,
+        "upper_bound": 0.2698373907851635,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "seed": 51,
+    "method": "two_bound_sum",
+    "certificate": null,
+    "grid": [
+      {
+        "threshold": 0.0,
+        "accepted": 0,
+        "errors": 0,
+        "upper_bound": 1.0,
+        "valid": false
+      },
+      {
+        "threshold": 0.05,
+        "accepted": 360,
+        "errors": 11,
+        "upper_bound": 0.11753914483959862,
+        "valid": false
+      },
+      {
+        "threshold": 0.1,
+        "accepted": 726,
+        "errors": 35,
+        "upper_bound": 0.12679117857207645,
+        "valid": false
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "accepted": 1046,
+        "errors": 57,
+        "upper_bound": 0.1400995700873791,
+        "valid": false
+      },
+      {
+        "threshold": 0.2,
+        "accepted": 1253,
+        "errors": 78,
+        "upper_bound": 0.14913476022704192,
+        "valid": false
+      },
+      {
+        "threshold": 0.25,
+        "accepted": 1437,
+        "errors": 97,
+        "upper_bound": 0.1600139924172294,
+        "valid": false
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "accepted": 1621,
+        "errors": 123,
+        "upper_bound": 0.1756657263689823,
+        "valid": false
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "accepted": 1759,
+        "errors": 153,
+        "upper_bound": 0.1893249533536364,
+        "valid": false
+      },
+      {
+        "threshold": 0.4,
+        "accepted": 1925,
+        "errors": 195,
+        "upper_bound": 0.21047291964436676,
+        "valid": false
+      },
+      {
+        "threshold": 0.45,
+        "accepted": 2042,
+        "errors": 218,
+        "upper_bound": 0.22273511943183613,
+        "valid": false
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 2168,
+        "errors": 255,
+        "upper_bound": 0.2425514293262145,
+        "valid": false
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 2267,
+        "errors": 285,
+        "upper_bound": 0.26070154288396613,
+        "valid": false
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "accepted": 2343,
+        "errors": 306,
+        "upper_bound": 0.27301428027104685,
+        "valid": false
+      },
+      {
+        "threshold": 0.65,
+        "accepted": 2414,
+        "errors": 328,
+        "upper_bound": 0.28327358720980755,
+        "valid": false
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "accepted": 2463,
+        "errors": 345,
+        "upper_bound": 0.2907132415362729,
+        "valid": false
+      },
+      {
+        "threshold": 0.75,
+        "accepted": 2489,
+        "errors": 353,
+        "upper_bound": 0.29414157331234836,
+        "valid": false
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 2499,
+        "errors": 357,
+        "upper_bound": 0.2959629656313818,
+        "valid": false
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "accepted": 2500,
+        "errors": 358,
+        "upper_bound": 0.29626970891467697,
+        "valid": false
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 2500,
+        "errors": 358,
+        "upper_bound": 0.29626970891467697,
+        "valid": false
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "accepted": 2500,
+        "errors": 358,
+        "upper_bound": 0.29626970891467697,
+        "valid": false
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 2500,
+        "errors": 358,
+        "upper_bound": 0.29626970891467697,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "seed": 51,
+    "method": "joint_error_envelope",
+    "certificate": {
+      "threshold": 0.05,
+      "accepted": 360,
+      "errors": 17,
+      "upper_bound": 0.0878268144428672,
+      "valid": true
+    },
+    "grid": [
+      {
+        "threshold": 0.0,
+        "accepted": 0,
+        "errors": 0,
+        "upper_bound": 1.0,
+        "valid": false
+      },
+      {
+        "threshold": 0.05,
+        "accepted": 360,
+        "errors": 17,
+        "upper_bound": 0.0878268144428672,
+        "valid": true
+      },
+      {
+        "threshold": 0.1,
+        "accepted": 726,
+        "errors": 54,
+        "upper_bound": 0.10598419163956505,
+        "valid": false
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "accepted": 1046,
+        "errors": 98,
+        "upper_bound": 0.12183876534522725,
+        "valid": false
+      },
+      {
+        "threshold": 0.2,
+        "accepted": 1253,
+        "errors": 132,
+        "upper_bound": 0.1320310962056398,
+        "valid": false
+      },
+      {
+        "threshold": 0.25,
+        "accepted": 1437,
+        "errors": 169,
+        "upper_bound": 0.14345803257640882,
+        "valid": false
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "accepted": 1621,
+        "errors": 217,
+        "upper_bound": 0.15932972778408755,
+        "valid": false
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "accepted": 1759,
+        "errors": 260,
+        "upper_bound": 0.17311272942523595,
+        "valid": false
+      },
+      {
+        "threshold": 0.4,
+        "accepted": 1925,
+        "errors": 325,
+        "upper_bound": 0.19415750900300424,
+        "valid": false
+      },
+      {
+        "threshold": 0.45,
+        "accepted": 2042,
+        "errors": 370,
+        "upper_bound": 0.20637459382441853,
+        "valid": false
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 2168,
+        "errors": 435,
+        "upper_bound": 0.22592489884683203,
+        "valid": false
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 2267,
+        "errors": 495,
+        "upper_bound": 0.2437528799782695,
+        "valid": false
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "accepted": 2343,
+        "errors": 540,
+        "upper_bound": 0.2558829714005515,
+        "valid": false
+      },
+      {
+        "threshold": 0.65,
+        "accepted": 2414,
+        "errors": 581,
+        "upper_bound": 0.2660403301742155,
+        "valid": false
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "accepted": 2463,
+        "errors": 611,
+        "upper_bound": 0.2734035276857769,
+        "valid": false
+      },
+      {
+        "threshold": 0.75,
+        "accepted": 2489,
+        "errors": 626,
+        "upper_bound": 0.2768063411938822,
+        "valid": false
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 2499,
+        "errors": 633,
+        "upper_bound": 0.278602428601338,
+        "valid": false
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "accepted": 2500,
+        "errors": 634,
+        "upper_bound": 0.27890475646726853,
+        "valid": false
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 2500,
+        "errors": 634,
+        "upper_bound": 0.27890475646726853,
+        "valid": false
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "accepted": 2500,
+        "errors": 634,
+        "upper_bound": 0.27890475646726853,
+        "valid": false
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 2500,
+        "errors": 634,
+        "upper_bound": 0.27890475646726853,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "seed": 71,
+    "method": "proxy_only",
+    "certificate": {
+      "threshold": 0.1,
+      "accepted": 1111,
+      "errors": 65,
+      "upper_bound": 0.08116476895965828,
+      "valid": true
+    },
+    "grid": [
+      {
+        "threshold": 0.0,
+        "accepted": 0,
+        "errors": 0,
+        "upper_bound": 1.0,
+        "valid": false
+      },
+      {
+        "threshold": 0.05,
+        "accepted": 620,
+        "errors": 22,
+        "upper_bound": 0.06183269637708041,
+        "valid": true
+      },
+      {
+        "threshold": 0.1,
+        "accepted": 1111,
+        "errors": 65,
+        "upper_bound": 0.08116476895965828,
+        "valid": true
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "accepted": 1519,
+        "errors": 120,
+        "upper_bound": 0.10046648825165663,
+        "valid": false
+      },
+      {
+        "threshold": 0.2,
+        "accepted": 1798,
+        "errors": 166,
+        "upper_bound": 0.11317549269876892,
+        "valid": false
+      },
+      {
+        "threshold": 0.25,
+        "accepted": 2079,
+        "errors": 230,
+        "upper_bound": 0.13135744046016606,
+        "valid": false
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "accepted": 2283,
+        "errors": 295,
+        "upper_bound": 0.15017295062398942,
+        "valid": false
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "accepted": 2414,
+        "errors": 336,
+        "upper_bound": 0.16012740042966483,
+        "valid": false
+      },
+      {
+        "threshold": 0.4,
+        "accepted": 2460,
+        "errors": 352,
+        "upper_bound": 0.16404139635269377,
+        "valid": false
+      },
+      {
+        "threshold": 0.45,
+        "accepted": 2479,
+        "errors": 356,
+        "upper_bound": 0.1645024444079053,
+        "valid": false
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 2497,
+        "errors": 368,
+        "upper_bound": 0.16839882790007277,
+        "valid": false
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 2500,
+        "errors": 369,
+        "upper_bound": 0.16862073966483204,
+        "valid": false
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "accepted": 2500,
+        "errors": 369,
+        "upper_bound": 0.16862073966483204,
+        "valid": false
+      },
+      {
+        "threshold": 0.65,
+        "accepted": 2500,
+        "errors": 369,
+        "upper_bound": 0.16862073966483204,
+        "valid": false
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "accepted": 2500,
+        "errors": 369,
+        "upper_bound": 0.16862073966483204,
+        "valid": false
+      },
+      {
+        "threshold": 0.75,
+        "accepted": 2500,
+        "errors": 369,
+        "upper_bound": 0.16862073966483204,
+        "valid": false
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 2500,
+        "errors": 369,
+        "upper_bound": 0.16862073966483204,
+        "valid": false
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "accepted": 2500,
+        "errors": 369,
+        "upper_bound": 0.16862073966483204,
+        "valid": false
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 2500,
+        "errors": 369,
+        "upper_bound": 0.16862073966483204,
+        "valid": false
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "accepted": 2500,
+        "errors": 369,
+        "upper_bound": 0.16862073966483204,
+        "valid": false
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 2500,
+        "errors": 369,
+        "upper_bound": 0.16862073966483204,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "seed": 71,
+    "method": "gold_direct",
+    "certificate": {
+      "threshold": 0.1,
+      "accepted": 776,
+      "errors": 45,
+      "upper_bound": 0.08568442540370307,
+      "valid": true
+    },
+    "grid": [
+      {
+        "threshold": 0.0,
+        "accepted": 0,
+        "errors": 0,
+        "upper_bound": 1.0,
+        "valid": false
+      },
+      {
+        "threshold": 0.05,
+        "accepted": 297,
+        "errors": 11,
+        "upper_bound": 0.07937285850338159,
+        "valid": true
+      },
+      {
+        "threshold": 0.1,
+        "accepted": 776,
+        "errors": 45,
+        "upper_bound": 0.08568442540370307,
+        "valid": true
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "accepted": 1061,
+        "errors": 95,
+        "upper_bound": 0.11698508745883565,
+        "valid": false
+      },
+      {
+        "threshold": 0.2,
+        "accepted": 1280,
+        "errors": 130,
+        "upper_bound": 0.12757092081873106,
+        "valid": false
+      },
+      {
+        "threshold": 0.25,
+        "accepted": 1447,
+        "errors": 165,
+        "upper_bound": 0.13948222514735223,
+        "valid": false
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "accepted": 1603,
+        "errors": 211,
+        "upper_bound": 0.15707931958969745,
+        "valid": false
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "accepted": 1785,
+        "errors": 275,
+        "upper_bound": 0.17955351722691623,
+        "valid": false
+      },
+      {
+        "threshold": 0.4,
+        "accepted": 1962,
+        "errors": 345,
+        "upper_bound": 0.20128183023228893,
+        "valid": false
+      },
+      {
+        "threshold": 0.45,
+        "accepted": 2097,
+        "errors": 411,
+        "upper_bound": 0.22151104988668513,
+        "valid": false
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 2238,
+        "errors": 488,
+        "upper_bound": 0.24361300306867859,
+        "valid": false
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 2322,
+        "errors": 532,
+        "upper_bound": 0.25459275491832384,
+        "valid": false
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "accepted": 2408,
+        "errors": 584,
+        "upper_bound": 0.26797799903195396,
+        "valid": false
+      },
+      {
+        "threshold": 0.65,
+        "accepted": 2453,
+        "errors": 613,
+        "upper_bound": 0.27533932175958276,
+        "valid": false
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "accepted": 2476,
+        "errors": 630,
+        "upper_bound": 0.2798983009263912,
+        "valid": false
+      },
+      {
+        "threshold": 0.75,
+        "accepted": 2496,
+        "errors": 643,
+        "upper_bound": 0.2830553543694706,
+        "valid": false
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 2499,
+        "errors": 645,
+        "upper_bound": 0.2835449018960538,
+        "valid": false
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "accepted": 2500,
+        "errors": 646,
+        "upper_bound": 0.28384498493142396,
+        "valid": false
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 2500,
+        "errors": 646,
+        "upper_bound": 0.28384498493142396,
+        "valid": false
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "accepted": 2500,
+        "errors": 646,
+        "upper_bound": 0.28384498493142396,
+        "valid": false
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 2500,
+        "errors": 646,
+        "upper_bound": 0.28384498493142396,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "seed": 71,
+    "method": "two_bound_sum",
+    "certificate": null,
+    "grid": [
+      {
+        "threshold": 0.0,
+        "accepted": 0,
+        "errors": 0,
+        "upper_bound": 1.0,
+        "valid": false
+      },
+      {
+        "threshold": 0.05,
+        "accepted": 297,
+        "errors": 8,
+        "upper_bound": 0.11133239409625977,
+        "valid": false
+      },
+      {
+        "threshold": 0.1,
+        "accepted": 776,
+        "errors": 31,
+        "upper_bound": 0.11406136079391066,
+        "valid": false
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "accepted": 1061,
+        "errors": 62,
+        "upper_bound": 0.14480592910450193,
+        "valid": false
+      },
+      {
+        "threshold": 0.2,
+        "accepted": 1280,
+        "errors": 83,
+        "upper_bound": 0.15327510183806325,
+        "valid": false
+      },
+      {
+        "threshold": 0.25,
+        "accepted": 1447,
+        "errors": 106,
+        "upper_bound": 0.16514020786647177,
+        "valid": false
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "accepted": 1603,
+        "errors": 129,
+        "upper_bound": 0.18320274199092113,
+        "valid": false
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "accepted": 1785,
+        "errors": 168,
+        "upper_bound": 0.20464608635791556,
+        "valid": false
+      },
+      {
+        "threshold": 0.4,
+        "accepted": 1962,
+        "errors": 211,
+        "upper_bound": 0.2261559558746783,
+        "valid": false
+      },
+      {
+        "threshold": 0.45,
+        "accepted": 2097,
+        "errors": 246,
+        "upper_bound": 0.24657320433096114,
+        "valid": false
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 2238,
+        "errors": 286,
+        "upper_bound": 0.2683941038173593,
+        "valid": false
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 2322,
+        "errors": 306,
+        "upper_bound": 0.2791720433517364,
+        "valid": false
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "accepted": 2408,
+        "errors": 334,
+        "upper_bound": 0.29242269247672925,
+        "valid": false
+      },
+      {
+        "threshold": 0.65,
+        "accepted": 2453,
+        "errors": 348,
+        "upper_bound": 0.2997403650307692,
+        "valid": false
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "accepted": 2476,
+        "errors": 358,
+        "upper_bound": 0.3042974975002617,
+        "valid": false
+      },
+      {
+        "threshold": 0.75,
+        "accepted": 2496,
+        "errors": 367,
+        "upper_bound": 0.30742088631802117,
+        "valid": false
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 2499,
+        "errors": 369,
+        "upper_bound": 0.3079029979121074,
+        "valid": false
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "accepted": 2500,
+        "errors": 369,
+        "upper_bound": 0.3082092106237857,
+        "valid": false
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 2500,
+        "errors": 369,
+        "upper_bound": 0.3082092106237857,
+        "valid": false
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "accepted": 2500,
+        "errors": 369,
+        "upper_bound": 0.3082092106237857,
+        "valid": false
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 2500,
+        "errors": 369,
+        "upper_bound": 0.3082092106237857,
+        "valid": false
+      }
+    ]
+  },
+  {
+    "seed": 71,
+    "method": "joint_error_envelope",
+    "certificate": {
+      "threshold": 0.1,
+      "accepted": 776,
+      "errors": 51,
+      "upper_bound": 0.09476331291385721,
+      "valid": true
+    },
+    "grid": [
+      {
+        "threshold": 0.0,
+        "accepted": 0,
+        "errors": 0,
+        "upper_bound": 1.0,
+        "valid": false
+      },
+      {
+        "threshold": 0.05,
+        "accepted": 297,
+        "errors": 11,
+        "upper_bound": 0.07937285850338159,
+        "valid": true
+      },
+      {
+        "threshold": 0.1,
+        "accepted": 776,
+        "errors": 51,
+        "upper_bound": 0.09476331291385721,
+        "valid": true
+      },
+      {
+        "threshold": 0.15000000000000002,
+        "accepted": 1061,
+        "errors": 104,
+        "upper_bound": 0.12643765704289395,
+        "valid": false
+      },
+      {
+        "threshold": 0.2,
+        "accepted": 1280,
+        "errors": 140,
+        "upper_bound": 0.1361351051613662,
+        "valid": false
+      },
+      {
+        "threshold": 0.25,
+        "accepted": 1447,
+        "errors": 177,
+        "upper_bound": 0.14846645520018859,
+        "valid": false
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "accepted": 1603,
+        "errors": 225,
+        "upper_bound": 0.16643274666916769,
+        "valid": false
+      },
+      {
+        "threshold": 0.35000000000000003,
+        "accepted": 1785,
+        "errors": 289,
+        "upper_bound": 0.18786110228968306,
+        "valid": false
+      },
+      {
+        "threshold": 0.4,
+        "accepted": 1962,
+        "errors": 360,
+        "upper_bound": 0.20931007180478253,
+        "valid": false
+      },
+      {
+        "threshold": 0.45,
+        "accepted": 2097,
+        "errors": 427,
+        "upper_bound": 0.2294723153512801,
+        "valid": false
+      },
+      {
+        "threshold": 0.5,
+        "accepted": 2238,
+        "errors": 504,
+        "upper_bound": 0.2510291942333801,
+        "valid": false
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 2322,
+        "errors": 548,
+        "upper_bound": 0.2617213507701985,
+        "valid": false
+      },
+      {
+        "threshold": 0.6000000000000001,
+        "accepted": 2408,
+        "errors": 600,
+        "upper_bound": 0.2748318679690899,
+        "valid": false
+      },
+      {
+        "threshold": 0.65,
+        "accepted": 2453,
+        "errors": 629,
+        "upper_bound": 0.2820573521430208,
+        "valid": false
+      },
+      {
+        "threshold": 0.7000000000000001,
+        "accepted": 2476,
+        "errors": 646,
+        "upper_bound": 0.28654812553184356,
+        "valid": false
+      },
+      {
+        "threshold": 0.75,
+        "accepted": 2496,
+        "errors": 659,
+        "upper_bound": 0.28964783746336353,
+        "valid": false
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 2499,
+        "errors": 661,
+        "upper_bound": 0.2901288526531844,
+        "valid": false
+      },
+      {
+        "threshold": 0.8500000000000001,
+        "accepted": 2500,
+        "errors": 662,
+        "upper_bound": 0.2904259552891971,
+        "valid": false
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 2500,
+        "errors": 662,
+        "upper_bound": 0.2904259552891971,
+        "valid": false
+      },
+      {
+        "threshold": 0.9500000000000001,
+        "accepted": 2500,
+        "errors": 662,
+        "upper_bound": 0.2904259552891971,
+        "valid": false
+      },
+      {
+        "threshold": 1.0,
+        "accepted": 2500,
+        "errors": 662,
+        "upper_bound": 0.2904259552891971,
+        "valid": false
+      }
+    ]
+  }
+]

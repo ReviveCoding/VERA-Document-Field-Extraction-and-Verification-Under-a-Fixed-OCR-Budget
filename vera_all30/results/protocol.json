@@ -1,0 +1,41 @@
+{
+  "primary_reference": "02 frozen HGB locator, same page OCR, right extension, PSM7 x3 and threshold 75",
+  "splits": {
+    "fit": 397,
+    "gate": 60,
+    "select": 58,
+    "original": 93,
+    "additional": 429,
+    "external": 287
+  },
+  "unit": "document bootstrap, 4000 draws, seed 40631",
+  "pre_reader": [
+    "02:PSM7",
+    "02:PSM6",
+    "02:CTC",
+    "02:TrOCR"
+  ],
+  "joint_extra": [
+    "15:PSM7",
+    "15:PSM6",
+    "15:CTC"
+  ],
+  "test_right_reused": true,
+  "primary_budget": "one shared page OCR and one logical region read per question",
+  "secondary_cost": "actual page and region timings, retrospectively capped incremental wall time per field 0.10/0.25/0.50/1/2 seconds",
+  "model_grid": "gate train and select freeze, score_arms.py",
+  "transfer_selection": "on select only; 05 and perturbation diagnostics excluded",
+  "seed": 31,
+  "geo_weights": "325a61be739a11c3937b28d425120ede16073b2e8985bc88aa5ab2a04e35be21",
+  "trocr_revision": "04e994ab854b0089d4929f48c2b4dbe2ce78a340",
+  "reconstructed03": "03R real paired-intervention three-crop controller, historical 03 reported separately; exact earlier parameters and per-ID outcomes unavailable",
+  "frozen_sources": {
+    "score_arms.py": "13802c701073b8dedf2de91429d5ee8585ab5820353b81ad88c9535cdb2ae5d9",
+    "learn.py": "31e2e17c645439c36311a23b0b1a0a1558528f5f0188f766bc5d8212b65073a1",
+    "ctc.py": "3d51bd3dcdce0f0d2562d8bbf4ac44965cfbeb02eecb8f690178db837ca65111",
+    "neural_reads.py": "48c6ecee8678596168d6d3c824edd0d4c652180a1ab2e10de03ed96876a17bd2",
+    "assemble.py": "f2399cce58b5ac8667eddfe6c9e3b35300f58ed259f0a21e06767e9a8a3e1824",
+    "analyze.py": "5e1d0d3792c373657f7b703280298fb4cf57c65dc24a320f17ed69cf4a20e855",
+    "external.py": "b8e3bb633492257dbacc9b6556445c8838539c1d132b4c827415145b4af7a3fb"
+  }
+}

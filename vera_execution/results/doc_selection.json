@@ -1,0 +1,14 @@
+{
+  "B50_simple": "random",
+  "strong_baselines": {
+    "0": "random",
+    "0.25": "query_type",
+    "0.5": "random",
+    "0.75": "random",
+    "1.0": "random"
+  },
+  "lookup_only_gold_fields": [
+    "answers"
+  ],
+  "bootstrap_n": 2000
+}

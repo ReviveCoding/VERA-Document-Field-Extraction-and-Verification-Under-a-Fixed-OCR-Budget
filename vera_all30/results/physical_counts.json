@@ -1,0 +1,18 @@
+{
+  "physical_tesseract_evaluation_calls": 10418,
+  "unique_tesseract_regions": 10187,
+  "repeated_eval_calls": 231,
+  "individual_attempts_with_times": 10329,
+  "prefix_duplicate_times_unavailable": 89,
+  "measured_roi_seconds_with_available_timings": 7352.860601350243,
+  "workers": {
+    "region_pre": 2709,
+    "menu_base": 6470,
+    "menu_pair": 231,
+    "historic": 548,
+    "menu_geo_funsd": 279,
+    "menu_geo": 181
+  },
+  "page_scans_underlying": 249,
+  "previously_recorded_page_times": 47
+}

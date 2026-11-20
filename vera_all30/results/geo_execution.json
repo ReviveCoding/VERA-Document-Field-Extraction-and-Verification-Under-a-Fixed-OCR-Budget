@@ -1,0 +1,11 @@
+{
+  "pages": 166,
+  "fields": 927,
+  "empty_selections_across_two_anchor_modes": 0,
+  "actual_page_seconds": 1088.6908911319915,
+  "checkpoint": {
+    "original": "325a61be739a11c3937b28d425120ede16073b2e8985bc88aa5ab2a04e35be21",
+    "bf16": "c05e57a031ab2d24045e91b6b6044681fd2146e91cd7385b27181dadb66edc54",
+    "keys": 663
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "primary_questions": 200,
+  "source_groups": 62,
+  "doc_generations": 3718,
+  "doc_arms": {
+    "O": 1154,
+    "V": 1154,
+    "VO": 1154,
+    "blank": 64,
+    "copy": 64,
+    "crop": 64,
+    "irrelevant": 64
+  },
+  "doc_unique_encoded_views": 469,
+  "old_comparison_means": 648,
+  "integrity_tests": 14,
+  "digit_policy_cells": 2625,
+  "finance_simulation_cells": 45,
+  "code_policy_cells": 140,
+  "receipt_simulation_cells": 480,
+  "public_input_hashes": {
+    "model": 12,
+    "doc": 2
+  },
+  "code_sequential_rows": 512,
+  "code_fresh_function_calls": 15872,
+  "exploratory_detail_generations": 400,
+  "detail_ocr_generations": 400,
+  "detail_input_pages": 73,
+  "detailed_tiles": 292,
+  "total_reported_document_generations": 4518
+}

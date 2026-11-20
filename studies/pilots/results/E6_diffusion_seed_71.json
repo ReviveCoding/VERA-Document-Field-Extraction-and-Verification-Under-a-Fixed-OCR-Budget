@@ -1,0 +1,191 @@
+{
+  "denoising": [
+    {
+      "seed": 71,
+      "model": "fp32",
+      "timestep": 10,
+      "noise_mse": 0.754001259803772,
+      "x0_mse": 0.021302957087755203
+    },
+    {
+      "seed": 71,
+      "model": "fp32",
+      "timestep": 30,
+      "noise_mse": 0.30370527505874634,
+      "x0_mse": 0.0802832767367363
+    },
+    {
+      "seed": 71,
+      "model": "fp32",
+      "timestep": 60,
+      "noise_mse": 0.09638667851686478,
+      "x0_mse": 0.16936761140823364
+    },
+    {
+      "seed": 71,
+      "model": "fp32",
+      "timestep": 90,
+      "noise_mse": 0.08109308779239655,
+      "x0_mse": 0.844685435295105
+    },
+    {
+      "seed": 71,
+      "model": "int8_PTQ_actual",
+      "timestep": 10,
+      "noise_mse": 0.7543805241584778,
+      "x0_mse": 0.021256836131215096
+    },
+    {
+      "seed": 71,
+      "model": "int8_PTQ_actual",
+      "timestep": 30,
+      "noise_mse": 0.30448636412620544,
+      "x0_mse": 0.0800703763961792
+    },
+    {
+      "seed": 71,
+      "model": "int8_PTQ_actual",
+      "timestep": 60,
+      "noise_mse": 0.09717290848493576,
+      "x0_mse": 0.1697433739900589
+    },
+    {
+      "seed": 71,
+      "model": "int8_PTQ_actual",
+      "timestep": 90,
+      "noise_mse": 0.08173416554927826,
+      "x0_mse": 0.8335810303688049
+    },
+    {
+      "seed": 71,
+      "model": "W4_PTQ_simulated",
+      "timestep": 10,
+      "noise_mse": 0.7990509867668152,
+      "x0_mse": 0.022423436865210533
+    },
+    {
+      "seed": 71,
+      "model": "W4_PTQ_simulated",
+      "timestep": 30,
+      "noise_mse": 0.37179479002952576,
+      "x0_mse": 0.09378215670585632
+    },
+    {
+      "seed": 71,
+      "model": "W4_PTQ_simulated",
+      "timestep": 60,
+      "noise_mse": 0.1564846932888031,
+      "x0_mse": 0.23773683607578278
+    },
+    {
+      "seed": 71,
+      "model": "W4_PTQ_simulated",
+      "timestep": 90,
+      "noise_mse": 0.12316160649061203,
+      "x0_mse": 1.0172650814056396
+    },
+    {
+      "seed": 71,
+      "model": "W4_QAT_simulated",
+      "timestep": 10,
+      "noise_mse": 0.7690752744674683,
+      "x0_mse": 0.021706704050302505
+    },
+    {
+      "seed": 71,
+      "model": "W4_QAT_simulated",
+      "timestep": 30,
+      "noise_mse": 0.32624900341033936,
+      "x0_mse": 0.08499036729335785
+    },
+    {
+      "seed": 71,
+      "model": "W4_QAT_simulated",
+      "timestep": 60,
+      "noise_mse": 0.11520194262266159,
+      "x0_mse": 0.19253496825695038
+    },
+    {
+      "seed": 71,
+      "model": "W4_QAT_simulated",
+      "timestep": 90,
+      "noise_mse": 0.09657257050275803,
+      "x0_mse": 0.8691909313201904
+    },
+    {
+      "seed": 71,
+      "model": "fp32_matched_extra_steps",
+      "timestep": 10,
+      "noise_mse": 0.7504435777664185,
+      "x0_mse": 0.021329177543520927
+    },
+    {
+      "seed": 71,
+      "model": "fp32_matched_extra_steps",
+      "timestep": 30,
+      "noise_mse": 0.3001681864261627,
+      "x0_mse": 0.0800839513540268
+    },
+    {
+      "seed": 71,
+      "model": "fp32_matched_extra_steps",
+      "timestep": 60,
+      "noise_mse": 0.0948423221707344,
+      "x0_mse": 0.1689838469028473
+    },
+    {
+      "seed": 71,
+      "model": "fp32_matched_extra_steps",
+      "timestep": 90,
+      "noise_mse": 0.07850827276706696,
+      "x0_mse": 0.8300390839576721
+    }
+  ],
+  "sampling": [
+    {
+      "seed": 71,
+      "model": "fp32",
+      "generated_class_agreement_proxy": 0.115,
+      "sample_seconds_200": 0.017824252999957935,
+      "state_dict_bytes": 152589,
+      "native_quantized": false,
+      "quantization_scope": "fp32"
+    },
+    {
+      "seed": 71,
+      "model": "int8_PTQ_actual",
+      "generated_class_agreement_proxy": 0.11,
+      "sample_seconds_200": 0.019829442999935054,
+      "state_dict_bytes": 44089,
+      "native_quantized": true,
+      "quantization_scope": "int8_PTQ_actual"
+    },
+    {
+      "seed": 71,
+      "model": "W4_PTQ_simulated",
+      "generated_class_agreement_proxy": 0.06,
+      "sample_seconds_200": 0.023333295999918846,
+      "state_dict_bytes": 152589,
+      "native_quantized": false,
+      "quantization_scope": "FP32 fake W4 weights, no packed int4 kernels"
+    },
+    {
+      "seed": 71,
+      "model": "W4_QAT_simulated",
+      "generated_class_agreement_proxy": 0.095,
+      "sample_seconds_200": 0.024530828000024485,
+      "state_dict_bytes": 152589,
+      "native_quantized": false,
+      "quantization_scope": "FP32 fake W4 weights, no packed int4 kernels"
+    },
+    {
+      "seed": 71,
+      "model": "fp32_matched_extra_steps",
+      "generated_class_agreement_proxy": 0.115,
+      "sample_seconds_200": 0.013232388999995237,
+      "state_dict_bytes": 152589,
+      "native_quantized": false,
+      "quantization_scope": "fp32_matched_extra_steps"
+    }
+  ]
+}

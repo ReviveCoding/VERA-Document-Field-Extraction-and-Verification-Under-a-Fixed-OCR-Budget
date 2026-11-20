@@ -1,0 +1,1673 @@
+split,id,group,method,answer,em,anls,iou
+external,82092117-q4,82092117,simple_field,__(336) 335-7392 _ PHONE NUMBER: (336) 335-7363,0,0.0,
+external,82092117-q4,82092117,geometry,NUMBER:,0,0.0,0.0
+external,82092117-q4,82092117,learned,__(336) 335-7392 _,0,0.0,0.0
+external,82092117-q4,82092117,oracle_menu,466-5087,0,0.5714285714285714,
+external,82092117-q19,82092117,simple_field,3,1,1.0,
+external,82092117-q19,82092117,geometry,3,1,1.0,0.3057689621455453
+external,82092117-q19,82092117,learned,3,1,1.0,0.3057689621455453
+external,82092117-q19,82092117,oracle_menu,3,1,1.0,
+external,82200067_0069-q13,82200067_0069,simple_field,DIVISION: Portland —-# REPS: & DIVISION: Seatde South # REPS: 7,0,0.0,
+external,82200067_0069-q13,82200067_0069,geometry,Helena,0,0.0,0.0
+external,82200067_0069-q13,82200067_0069,learned,Seale Nonh,0,0.0,0.30997032250839296
+external,82200067_0069-q13,82200067_0069,oracle_menu,Seatde South # REPS: 7,0,0.782608695652174,
+external,82200067_0069-q12,82200067_0069,simple_field,DIVISION: Portland —-# REPS: & DIVISION: Seatde South # REPS: 7,0,0.0,
+external,82200067_0069-q12,82200067_0069,geometry,Helena,0,0.0,0.0
+external,82200067_0069-q12,82200067_0069,learned,Seale Nonh,0,0.0,0.0
+external,82200067_0069-q12,82200067_0069,oracle_menu,Seatde South # REPS: 7,0,0.9130434782608696,
+external,82250337_0338-q1,82250337_0338,simple_field,To: SamZolot MANUFACTURER: __BaW,0,0.0,
+external,82250337_0338-q1,82250337_0338,geometry,Lando,0,0.0,0.443752541388324
+external,82250337_0338-q1,82250337_0338,learned,_D.d. Lando,0,0.6666666666666667,0.30297003914059656
+external,82250337_0338-q1,82250337_0338,oracle_menu,_D.d. Lando,0,0.6666666666666667,
+external,82250337_0338-q3,82250337_0338,simple_field,To: SamZolot MANUFACTURER: __BaW,0,0.0,
+external,82250337_0338-q3,82250337_0338,geometry,__BaW,0,0.0,0.6170730656556936
+external,82250337_0338-q3,82250337_0338,learned,__BaW,0,0.0,0.6170730656556936
+external,82250337_0338-q3,82250337_0338,oracle_menu,__BaW,0,0.0,
+external,82251504-q4,82251504,simple_field,§ Region: 17,0,0.0,
+external,82251504-q4,82251504,geometry,17,0,0.0,0.0
+external,82251504-q4,82251504,learned,§ Region: 17,0,0.0,0.0859836002758832
+external,82251504-q4,82251504,oracle_menu,17,0,0.0,
+external,82251504-q1,82251504,simple_field,Retail Excel Progress Report,0,0.0,
+external,82251504-q1,82251504,geometry,11:03,0,0.0,0.0
+external,82251504-q1,82251504,learned,11:03,0,0.0,0.0
+external,82251504-q1,82251504,oracle_menu,11:03,0,0.0,
+external,82252956_2958-q30,82252956_2958,simple_field,DIVISION NAME: Milw. North _ DIVISION NAME: #REP z,0,0.0,
+external,82252956_2958-q30,82252956_2958,geometry,z,0,0.0,0.0
+external,82252956_2958-q30,82252956_2958,learned,z,0,0.0,0.3061773982613991
+external,82252956_2958-q30,82252956_2958,oracle_menu,z,0,0.0,
+external,82252956_2958-q31,82252956_2958,simple_field,DIVISION NAME: Milw. North _ DIVISION NAME: #REP z,0,0.0,
+external,82252956_2958-q31,82252956_2958,geometry,z,0,0.0,0.2677225412778134
+external,82252956_2958-q31,82252956_2958,learned,z,0,0.0,0.0
+external,82252956_2958-q31,82252956_2958,oracle_menu,z,0,0.0,
+external,82253058_3059-q4,82253058_3059,simple_field,¥2H0/6 ‘TYPE OF PACKINGS: Full Flavor Box and Light Box,0,0.0,
+external,82253058_3059-q4,82253058_3059,geometry,¥2H0/6,0,0.0,0.6569588438579959
+external,82253058_3059-q4,82253058_3059,learned,¥2H0/6,0,0.0,0.6569588438579959
+external,82253058_3059-q4,82253058_3059,oracle_menu,¥2H0/6,0,0.0,
+external,82253058_3059-q39,82253058_3059,simple_field,‘Acceptance is better t high volume locations than at lower volume retail cals.,0,0.9625,
+external,82253058_3059-q39,82253058_3059,geometry,‘Acceptance is better t high volume locations than at lower volume retail cals.,0,0.9625,0.547154577418937
+external,82253058_3059-q39,82253058_3059,learned,.,0,0.0,0.0
+external,82253058_3059-q39,82253058_3059,oracle_menu,‘Acceptance is better t high volume locations than at lower volume retail cals.,0,0.9625,
+external,82253245_3247-q0,82253245_3247,simple_field,To: KA Sparrow,0,0.6428571428571428,
+external,82253245_3247-q0,82253245_3247,geometry,be,0,0.0,0.0
+external,82253245_3247-q0,82253245_3247,learned,KA Sparrow,0,0.7692307692307692,0.5565198593599984
+external,82253245_3247-q0,82253245_3247,oracle_menu,KA Sparrow,0,0.7692307692307692,
+external,82253245_3247-q25,82253245_3247,simple_field,],0,0.0,
+external,82253245_3247-q25,82253245_3247,geometry,only),0,0.0,0.0
+external,82253245_3247-q25,82253245_3247,learned,sep22,0,0.0,0.0
+external,82253245_3247-q25,82253245_3247,oracle_menu,only),0,0.0,
+external,82253362_3364-q2,82253362_3364,simple_field,MAVERICK SPECIALS MENTHOL - PROGRESS REPORT,1,1.0,
+external,82253362_3364-q2,82253362_3364,geometry,MAVERICK SPECIALS MENTHOL - PROGRESS REPORT,1,1.0,0.4536499531319371
+external,82253362_3364-q2,82253362_3364,learned,MAVERICK SPECIALS MENTHOL - PROGRESS REPORT,1,1.0,0.4536499531319371
+external,82253362_3364-q2,82253362_3364,oracle_menu,MAVERICK SPECIALS MENTHOL - PROGRESS REPORT,1,1.0,
+external,82253362_3364-q6,82253362_3364,simple_field,To. KA Spar ‘SUBMISSION DATE,0,0.0,
+external,82253362_3364-q6,82253362_3364,geometry,To.,0,0.0,0.0
+external,82253362_3364-q6,82253362_3364,learned,KA Spar,0,0.0,0.0
+external,82253362_3364-q6,82253362_3364,oracle_menu,To.,0,0.0,
+external,82254765-q35,82254765,simple_field,‘SAMPLES / ITEMS REQUIRED: SAMPLE 10'S (400 PACKS PER CASE),0,0.0,
+external,82254765-q35,82254765,geometry,(400,0,0.0,0.0
+external,82254765-q35,82254765,learned,_,0,0.0,0.0
+external,82254765-q35,82254765,oracle_menu,(400,0,0.0,
+external,82254765-q0,82254765,simple_field,NEWPORTLTS. Ks. TRUEKS. rT,0,0.0,
+external,82254765-q0,82254765,geometry,PROMOTION,0,0.0,0.0
+external,82254765-q0,82254765,learned,NUMBER,0,0.0,0.0
+external,82254765-q0,82254765,oracle_menu,PROMOTION,0,0.0,
+external,82491256-q7,82491256,simple_field,"August 3, 1998,",0,0.9333333333333333,
+external,82491256-q7,82491256,geometry,"August 3, 1998,",0,0.9333333333333333,0.7140523200052911
+external,82491256-q7,82491256,learned,"August 3, 1998,",0,0.9333333333333333,0.7140523200052911
+external,82491256-q7,82491256,oracle_menu,"August 3, 1998,",0,0.9333333333333333,
+external,82491256-q9,82491256,simple_field,"‘Wartnick, Chaber, Harowitz, Smith& Tigerman",0,0.0,
+external,82491256-q9,82491256,geometry,"‘Wartnick, Chaber, Harowitz, Smith& Tigerman",0,0.0,0.15241827963415294
+external,82491256-q9,82491256,learned,"‘Wartnick, Chaber, Harowitz, Smith& Tigerman",0,0.0,0.15241827963415294
+external,82491256-q9,82491256,oracle_menu,"‘Wartnick, Chaber, Harowitz, Smith& Tigerman",0,0.0,
+external,82504862-q9,82504862,simple_field,"‘Wartnick, Chaber, Harowitz, Smith& Tigerman",0,0.0,
+external,82504862-q9,82504862,geometry,"‘Wartnick, Chaber, Harowitz, Smith& Tigerman",0,0.0,0.1615120620766701
+external,82504862-q9,82504862,learned,"‘Wartnick, Chaber, Harowitz, Smith& Tigerman",0,0.0,0.1615120620766701
+external,82504862-q9,82504862,oracle_menu,"‘Wartnick, Chaber, Harowitz, Smith& Tigerman",0,0.0,
+external,82504862-q0,82504862,simple_field,‘San Francisco Superior Court - No. 996382,0,0.9523809523809523,
+external,82504862-q0,82504862,geometry,-,0,0.0,0.00244411395104859
+external,82504862-q0,82504862,learned,‘San Francisco Superior Court - No. 996382,0,0.9523809523809523,0.7265866565212876
+external,82504862-q0,82504862,oracle_menu,‘San Francisco Superior Court - No. 996382,0,0.9523809523809523,
+external,82562350-q7,82562350,simple_field,Legal—lowa Pages: 4,0,0.0,
+external,82562350-q7,82562350,geometry,Legal—lowa,0,0.8181818181818181,0.5404848484848485
+external,82562350-q7,82562350,learned,Legal—lowa,0,0.8181818181818181,0.5404848484848485
+external,82562350-q7,82562350,oracle_menu,Legal—lowa,0,0.8181818181818181,
+external,82562350-q17,82562350,simple_field,(052) 094.2238,0,0.7857142857142857,
+external,82562350-q17,82562350,geometry,094.2238,0,0.0,0.5691915091056728
+external,82562350-q17,82562350,learned,a,0,0.0,0.0
+external,82562350-q17,82562350,oracle_menu,094.2238,0,0.0,
+external,82573104-q4,82573104,simple_field,"U, Pages (including cover)",0,0.0,
+external,82573104-q4,82573104,geometry,DISCLOSURE.,0,0.0,0.0
+external,82573104-q4,82573104,learned,David H. Remes,0,0.0,0.34642439795614355
+external,82573104-q4,82573104,oracle_menu,David H. Remes (202) 778-5212 — direct fax,0,0.9523809523809523,
+external,82573104-q2,82573104,simple_field,"December 9, 1999",1,1.0,
+external,82573104-q2,82573104,geometry,"December 9, 1999",1,1.0,0.6994528314325263
+external,82573104-q2,82573104,learned,"December 9, 1999",1,1.0,0.6994528314325263
+external,82573104-q2,82573104,oracle_menu,"December 9, 1999",1,1.0,
+external,82837252-q10,82837252,simple_field,SEE ATTACKED INFORMATION SHEET,0,0.0,
+external,82837252-q10,82837252,geometry,SHEET,0,0.0,0.0
+external,82837252-q10,82837252,learned,g,0,0.0,0.0
+external,82837252-q10,82837252,oracle_menu,"HALL RODECAP, NOBLESVILLE, IN",1,1.0,
+external,82837252-q20,82837252,simple_field,SEE ATTACKED INFORMATION SHEET,0,0.9666666666666667,
+external,82837252-q20,82837252,geometry,SHEET,0,0.0,0.07573997269657066
+external,82837252-q20,82837252,learned,SEE ATTACKED INFORMATION SHEET,0,0.9666666666666667,0.582480371603568
+external,82837252-q20,82837252,oracle_menu,SEE ATTACKED INFORMATION SHEET,0,0.9666666666666667,
+external,83443897-q25,83443897,simple_field,"DATE: January 11, 1999",0,0.0,
+external,83443897-q25,83443897,geometry,202-867-0689,0,0.0,0.0
+external,83443897-q25,83443897,learned,202-867-0689,0,0.0,0.0
+external,83443897-q25,83443897,oracle_menu,336/373-6917,0,0.8571428571428572,
+external,83443897-q4,83443897,simple_field,336/373-6750,0,0.0,
+external,83443897-q4,83443897,geometry,202/828-2259 and 202/828-2241,0,0.875,0.7067015131008928
+external,83443897-q4,83443897,learned,336/373-6750,0,0.0,0.0
+external,83443897-q4,83443897,oracle_menu,202/828-2259 and 202/828-2241,0,0.875,
+external,83553333_3334-q22,83553333_3334,simple_field,Reference,0,0.0,
+external,83553333_3334-q22,83553333_3334,geometry,212-450-3788,0,0.7857142857142857,0.582316858417469
+external,83553333_3334-q22,83553333_3334,learned,212-450-3788,0,0.7857142857142857,0.582316858417469
+external,83553333_3334-q22,83553333_3334,oracle_menu,212-450-3788,0,0.7857142857142857,
+external,83553333_3334-q14,83553333_3334,simple_field,Sender,0,0.0,
+external,83553333_3334-q14,83553333_3334,geometry,40,0,0.0,0.09063621917485731
+external,83553333_3334-q14,83553333_3334,learned,40,0,0.0,0.09063621917485731
+external,83553333_3334-q14,83553333_3334,oracle_menu,40,0,0.0,
+external,83573282-q17,83573282,simple_field,“The nation cooed In is fei conti and may als be ataceyrivieged. he infrtin send only,0,0.0,
+external,83573282-q17,83573282,geometry,27,0,0.0,0.1650030292830702
+external,83573282-q17,83573282,learned,27,0,0.0,0.1650030292830702
+external,83573282-q17,83573282,oracle_menu,27,0,0.0,
+external,83573282-q20,83573282,simple_field,"From: Steve W. Berman, File No.: \ a a",0,0.0,
+external,83573282-q20,83573282,geometry,\ a a,0,0.0,0.3902807052288601
+external,83573282-q20,83573282,learned,\ a a,0,0.0,0.3902807052288601
+external,83573282-q20,83573282,oracle_menu,\ a a,0,0.0,
+external,83594639-q1,83594639,simple_field,9/22/87 Boor,0,0.0,
+external,83594639-q1,83594639,geometry,Ron Milstein,1,1.0,0.5915807081126288
+external,83594639-q1,83594639,learned,Ron Milstein,1,1.0,0.5915807081126288
+external,83594639-q1,83594639,oracle_menu,Ron Milstein,1,1.0,
+external,83594639-q15,83594639,simple_field,3,1,1.0,
+external,83594639-q15,83594639,geometry,3,1,1.0,0.46164390783992726
+external,83594639-q15,83594639,learned,3,1,1.0,0.46164390783992726
+external,83594639-q15,83594639,oracle_menu,3,1,1.0,
+external,83624198-q6,83624198,simple_field,910/338-7718,0,0.0,
+external,83624198-q6,83624198,geometry,910/338-7718,0,0.0,0.0
+external,83624198-q6,83624198,learned,202/828-2259,0,0.8571428571428572,0.8032409390797705
+external,83624198-q6,83624198,oracle_menu,202/828-2259,0,0.8571428571428572,
+external,83624198-q27,83624198,simple_field,8557.02,0,0.6666666666666667,
+external,83624198-q27,83624198,geometry,8557.02,0,0.6666666666666667,0.5517215298867842
+external,83624198-q27,83624198,learned,8557.02,0,0.6666666666666667,0.5517215298867842
+external,83624198-q27,83624198,oracle_menu,8557.02,0,0.6666666666666667,
+external,83635935-q0,83635935,simple_field,"—_June 4, 197",0,0.7692307692307692,
+external,83635935-q0,83635935,geometry,"4,",0,0.0,0.09802073515551325
+external,83635935-q0,83635935,learned,"—_June 4, 197",0,0.7692307692307692,0.7328331269674067
+external,83635935-q0,83635935,oracle_menu,"—_June 4, 197",0,0.7692307692307692,
+external,83635935-q1,83635935,simple_field,‘Sarit Vie Present,0,0.0,
+external,83635935-q1,83635935,geometry,DISTAIBUTLOR,0,0.0,0.0
+external,83635935-q1,83635935,learned,Dr. Spearw/AJ. Steveny/R. Milstein,0,0.8421052631578947,0.656514919891202
+external,83635935-q1,83635935,oracle_menu,Dr. Spearw/AJ. Steveny/R. Milstein,0,0.8421052631578947,
+external,83641919_1921-q64,83641919_1921,simple_field,Grand Rapids,0,0.0,
+external,83641919_1921-q64,83641919_1921,geometry,Grand,0,0.0,0.0
+external,83641919_1921-q64,83641919_1921,learned,Grand Rapids,0,0.0,0.0
+external,83641919_1921-q64,83641919_1921,oracle_menu,Grand,0,0.0,
+external,83641919_1921-q35,83641919_1921,simple_field,OLD GOLD - LIGHT BOX 100'S PROGRESS REPORT,0,0.9761904761904762,
+external,83641919_1921-q35,83641919_1921,geometry,OLD GOLD - LIGHT BOX 100'S PROGRESS REPORT,0,0.9761904761904762,0.5123410328889787
+external,83641919_1921-q35,83641919_1921,learned,OLD GOLD - LIGHT BOX 100'S PROGRESS REPORT,0,0.9761904761904762,0.5123410328889787
+external,83641919_1921-q35,83641919_1921,oracle_menu,OLD GOLD - LIGHT BOX 100'S PROGRESS REPORT,0,0.9761904761904762,
+external,83772145-q5,83772145,simple_field,"Best Regards,",0,0.0,
+external,83772145-q5,83772145,geometry,secing,0,0.0,0.0
+external,83772145-q5,83772145,learned,i,0,0.0,0.0
+external,83772145-q5,83772145,oracle_menu,secing,0,0.0,
+external,83772145-q6,83772145,simple_field,"Best Regards,",0,0.0,
+external,83772145-q6,83772145,geometry,"DATE: JANUARY 31, 1997",0,0.0,0.0
+external,83772145-q6,83772145,learned,JIM DALEY,1,1.0,0.5837156976351439
+external,83772145-q6,83772145,oracle_menu,JIM DALEY,1,1.0,
+external,83823750-q6,83823750,simple_field,Fax Number,0,0.0,
+external,83823750-q6,83823750,geometry,Voice,0,0.0,0.0
+external,83823750-q6,83823750,learned,212-450-4785,0,0.0,0.0
+external,83823750-q6,83823750,oracle_menu,Charles Duggan,1,1.0,
+external,83823750-q2,83823750,simple_field,(or ue 1:30 FAK 212 @ 5578 DPW 30-50 e oor,0,0.0,
+external,83823750-q2,83823750,geometry,DPW 30-50,0,0.0,0.0
+external,83823750-q2,83823750,learned,DPW 30-50,0,0.0,0.0
+external,83823750-q2,83823750,oracle_menu,"November 11, 1997",1,1.0,
+external,83996357-q28,83996357,simple_field,CIRCULATION DATES,0,0.0,
+external,83996357-q28,83996357,geometry,DATES,0,0.0,0.0
+external,83996357-q28,83996357,learned,"201,500",0,0.875,0.6190305206463197
+external,83996357-q28,83996357,oracle_menu,"201,500",0,0.875,
+external,83996357-q26,83996357,simple_field,‘COUPON VALUE,0,0.0,
+external,83996357-q26,83996357,geometry,‘COUPON VALUE,0,0.0,0.0
+external,83996357-q26,83996357,learned,DISCOUNT SMOKERS -OG GROUPS | AND IL,0,0.8611111111111112,0.6057354189402205
+external,83996357-q26,83996357,oracle_menu,DISCOUNT SMOKERS -OG GROUPS | AND IL,0,0.8611111111111112,
+external,85240939-q0,85240939,simple_field,___Grorce Rs TELFORD,0,0.7,
+external,85240939-q0,85240939,geometry,employment,0,0.0,0.0
+external,85240939-q0,85240939,learned,Rs TELFORD,0,0.5294117647058824,0.31490642329649093
+external,85240939-q0,85240939,oracle_menu,Rs TELFORD,0,0.5294117647058824,
+external,85240939-q2,85240939,simple_field,Lorillera,0,0.7777777777777778,
+external,85240939-q2,85240939,geometry,Lorillera,0,0.7777777777777778,0.7269925458715617
+external,85240939-q2,85240939,learned,Lorillera,0,0.7777777777777778,0.7269925458715617
+external,85240939-q2,85240939,oracle_menu,Lorillera,0,0.7777777777777778,
+external,86075409_5410-q4,86075409_5410,simple_field,© Geographical Aral) Tars &IV NV. DU.WAD.C.WY,0,0.0,
+external,86075409_5410-q4,86075409_5410,geometry,© Geographical Aral) Tars &IV NV.,0,0.0,0.01255669461578052
+external,86075409_5410-q4,86075409_5410,learned,APPROX. 60.000,0,0.0,0.22597613694046317
+external,86075409_5410-q4,86075409_5410,oracle_menu,"APPROX. 60.000 ‘ARAZAK.CA,COFLIDIACT MEMASSMNMT.NE,",0,0.6470588235294117,
+external,86075409_5410-q39,86075409_5410,simple_field,© Date initiated 2Jank,0,0.0,
+external,86075409_5410-q39,86075409_5410,geometry,© Date initiated,0,0.0,0.0
+external,86075409_5410-q39,86075409_5410,learned,initiated,0,0.0,0.0
+external,86075409_5410-q39,86075409_5410,oracle_menu,© Date initiated,0,0.0,
+external,86079776_9777-q9,86079776_9777,simple_field,10/30/98 1:46 PM _ CHient Name:,0,0.5161290322580645,
+external,86079776_9777-q9,86079776_9777,geometry,10/30/98 1:46 PM,1,1.0,0.841958108916816
+external,86079776_9777-q9,86079776_9777,learned,10/30/98 1:46,0,0.8125,0.6356385397965286
+external,86079776_9777-q9,86079776_9777,oracle_menu,10/30/98 1:46 PM,1,1.0,
+external,86220490-q5,86220490,simple_field,__ 8/81/91,0,0.0,
+external,86220490-q5,86220490,geometry,Market Planning and Information Department,0,0.0,0.0
+external,86220490-q5,86220490,learned,—,0,0.0,0.0
+external,86220490-q5,86220490,oracle_menu,8/81/91,0,0.5555555555555556,
+external,86220490-q1,86220490,simple_field,LORILLARD TOBAGCO COMPANY,0,0.0,
+external,86220490-q1,86220490,geometry,Market Planning and Information Department,0,0.0,0.0
+external,86220490-q1,86220490,learned,—,0,0.0,0.0
+external,86220490-q1,86220490,oracle_menu,Market Planning and Information Department,0,0.0,
+external,86230203_0206-q2,86230203_0206,simple_field,Wo. OF]. “NO: OF,0,0.0,
+external,86230203_0206-q2,86230203_0206,geometry,F.Stokions,0,0.0,0.7866449799338786
+external,86230203_0206-q2,86230203_0206,learned,F.Stokions,0,0.0,0.7866449799338786
+external,86230203_0206-q2,86230203_0206,oracle_menu,F.Stokions,0,0.0,
+external,86230203_0206-q48,86230203_0206,simple_field,12/12/98 08:33 B04 7348016 LORILLARD TOB Boo1/004,0,0.0,
+external,86230203_0206-q48,86230203_0206,geometry,08:33,0,0.0,0.0
+external,86230203_0206-q48,86230203_0206,learned,08:33,0,0.0,0.0
+external,86230203_0206-q48,86230203_0206,oracle_menu,08:33,0,0.0,
+external,86236474_6476-q0,86236474_6476,simple_field,TO: Mrs. K.A. Sparrow SUBMISSION DATE:,0,0.0,
+external,86236474_6476-q0,86236474_6476,geometry,be,0,0.0,0.0
+external,86236474_6476-q0,86236474_6476,learned,Mrs. K.A. Sparrow,0,0.9444444444444444,0.7187558906691797
+external,86236474_6476-q0,86236474_6476,oracle_menu,Mrs. K.A. Sparrow,0,0.9444444444444444,
+external,86236474_6476-q21,86236474_6476,simple_field,GENERAL MARKET: — The 40c off promotions continue to be well received at the retail,0,0.0,
+external,86236474_6476-q21,86236474_6476,geometry,~,0,0.0,0.0
+external,86236474_6476-q21,86236474_6476,learned,— The 40c off promotions continue to be well received at the retail bLY9S798,0,0.6666666666666667,0.28563571035694657
+external,86236474_6476-q21,86236474_6476,oracle_menu,— The 40c off promotions continue to be well received at the retail bLY9S798,0,0.6666666666666667,
+external,86244113-q8,86244113,simple_field,"REGIONAL SALES MANAGER, ALL DIVISIONS SERVICED BY THIS ACCOUNT.",1,1.0,
+external,86244113-q8,86244113,geometry,REGIONAL,0,0.0,0.08438131143126434
+external,86244113-q8,86244113,learned,"REGIONAL SALES MANAGER, ALL DIVISIONS SERVICED BY THIS ACCOUNT.",1,1.0,0.6622121987343478
+external,86244113-q8,86244113,oracle_menu,"REGIONAL SALES MANAGER, ALL DIVISIONS SERVICED BY THIS ACCOUNT.",1,1.0,
+external,86244113-q5,86244113,simple_field,REPORT STYLE INVENTORY ONLY.,0,0.0,
+external,86244113-q5,86244113,geometry,REPORT STYLE INVENTORY ONLY.,0,0.0,0.224141041046319
+external,86244113-q5,86244113,learned,REPORT STYLE INVENTORY ONLY.,0,0.0,0.224141041046319
+external,86244113-q5,86244113,oracle_menu,‘SUBMIT REPORT ONLY IF STYLE IS STILL ON HAND IN THIS ACCOUNT.,0,0.6777777777777778,
+external,86263525-q16,86263525,simple_field,"* 00 Moisusan, DATE 2/15/90",0,0.0,
+external,86263525-q16,86263525,geometry,INDEX,0,0.0,0.0
+external,86263525-q16,86263525,learned,INDEX,0,0.0,0.0
+external,86263525-q16,86263525,oracle_menu,N/A,0,0.75,
+external,86263525-q15,86263525,simple_field,141,1,1.0,
+external,86263525-q15,86263525,geometry,COST,0,0.0,0.0
+external,86263525-q15,86263525,learned,141,1,1.0,0.4928563440138683
+external,86263525-q15,86263525,oracle_menu,141,1,1.0,
+external,86328049_8050-q42,86328049_8050,simple_field,Fobetdnan 10:53 FrorHaTon WIL wate,0,0.0,
+external,86328049_8050-q42,86328049_8050,geometry,Fobetdnan 10:53,0,0.0,0.0
+external,86328049_8050-q42,86328049_8050,learned,FrorHaTon WIL,0,0.0,0.0
+external,86328049_8050-q42,86328049_8050,oracle_menu,312-861-2200,0,0.8571428571428572,
+external,86328049_8050-q38,86328049_8050,simple_field,Fobetdnan 10:53 FrorHaTon WIL wate,0,0.0,
+external,86328049_8050-q38,86328049_8050,geometry,Fobetdnan 10:53,0,0.0,0.0
+external,86328049_8050-q38,86328049_8050,learned,FrorHaTon WIL,0,0.0,0.0
+external,86328049_8050-q38,86328049_8050,oracle_menu,917-663-6593,0,0.7857142857142857,
+external,87086073-q2,87086073,simple_field,DECISION TREE ESTIMATION OF TOXIC RISK,0,0.0,
+external,87086073-q2,87086073,geometry,"/“< ""J. D. Ergle and R. F. Dufresne",0,0.0,0.0
+external,87086073-q2,87086073,learned,[,0,0.0,0.0
+external,87086073-q2,87086073,oracle_menu,"/“< ""J. D. Ergle and R. F. Dufresne",0,0.0,
+external,87086073-q3,87086073,simple_field,DECISION TREE ESTIMATION OF TOXIC RISK,0,0.0,
+external,87086073-q3,87086073,geometry,"/“< ""J. D. Ergle and R. F. Dufresne",0,0.0,0.0
+external,87086073-q3,87086073,learned,[,0,0.0,0.0
+external,87086073-q3,87086073,oracle_menu,‘This ethoxy substituted aromatic falls into class III.,0,0.9636363636363636,
+external,87093315_87093318-q92,87093315_87093318,simple_field,Batch Size 47.5 Ibs.,0,0.0,
+external,87093315_87093318-q92,87093315_87093318,geometry,Length,0,0.0,0.0
+external,87093315_87093318-q92,87093315_87093318,learned,27m,0,0.0,0.0
+external,87093315_87093318-q92,87093315_87093318,oracle_menu,Length,0,0.0,
+external,87093315_87093318-q15,87093315_87093318,simple_field,78.0g/100 Rod Length 108 mm,0,0.0,
+external,87093315_87093318-q15,87093315_87093318,geometry,Paper,0,0.0,0.0
+external,87093315_87093318-q15,87093315_87093318,learned,78.0g/100,0,0.5714285714285714,0.0
+external,87093315_87093318-q15,87093315_87093318,oracle_menu,78.0g/100,0,0.5714285714285714,
+external,87125460-q22,87125460,simple_field,see attached,1,1.0,
+external,87125460-q22,87125460,geometry,AMENDMENT,0,0.0,0.0
+external,87125460-q22,87125460,learned,',0,0.0,0.0
+external,87125460-q22,87125460,oracle_menu,see attached,1,1.0,
+external,87125460-q14,87125460,simple_field,"Qctober 27, 1986 DATE OF FINAL REPORT february 26, 1987",0,0.0,
+external,87125460-q14,87125460,geometry,PART OF FINAL REPORT TO BE AMENDED (EXACT LOCATION),0,0.0,0.0
+external,87125460-q14,87125460,learned,DATEQctober,0,0.0,0.21476146961504605
+external,87125460-q14,87125460,oracle_menu,PART OF FINAL REPORT TO BE AMENDED (EXACT LOCATION),0,0.0,
+external,87137840-q18,87137840,simple_field,TEST ARTICLE. RECEIPT,0,0.0,
+external,87137840-q18,87137840,geometry,SRE!,0,0.0,0.0
+external,87137840-q18,87137840,learned,___ “ne,0,0.0,0.0
+external,87137840-q18,87137840,oracle_menu,SRE!,0,0.0,
+external,87137840-q17,87137840,simple_field,(Oss WEIGHT: lot -rovaced NET WEIGHT (4 provided) : 100 $,0,0.0,
+external,87137840-q17,87137840,geometry,-rovaced,0,0.0,0.0
+external,87137840-q17,87137840,learned,NET WEIGHT (4 provided) : 100 $,0,0.0,0.0
+external,87137840-q17,87137840,oracle_menu,-rovaced,0,0.0,
+external,87147607-q0,87147607,simple_field,OD purcuasina PURCHASE REQUISITION erte-79 119,0,0.0,
+external,87147607-q0,87147607,geometry,OD purcuasina,0,0.0,0.0
+external,87147607-q0,87147607,learned,i,0,0.0,0.0
+external,87147607-q0,87147607,oracle_menu,"Piedmont Research Laboratory 2748 Patterson Ave., Greensboro, 4c",0,0.953125,
+external,87147607-q41,87147607,simple_field,OD purcuasina PURCHASE REQUISITION erte-79 119,0,0.0,
+external,87147607-q41,87147607,geometry,OD purcuasina,0,0.0,0.0
+external,87147607-q41,87147607,learned,i,0,0.0,0.0
+external,87147607-q41,87147607,oracle_menu,OD purcuasina,0,0.0,
+external,87332450-q20,87332450,simple_field,(615) 638-6458,0,0.8235294117647058,
+external,87332450-q20,87332450,geometry,(615) 638-6458,0,0.8235294117647058,0.8079637471213137
+external,87332450-q20,87332450,learned,(615) 638-6458,0,0.8235294117647058,0.8079637471213137
+external,87332450-q20,87332450,oracle_menu,(615) 638-6458,0,0.8235294117647058,
+external,87332450-q31,87332450,simple_field,(prior to September 1) $135.00,0,0.0,
+external,87332450-q31,87332450,geometry,(prior to September 1),0,0.0,0.0
+external,87332450-q31,87332450,learned,(prior to September 1),0,0.0,0.0
+external,87332450-q31,87332450,oracle_menu,$135.00,0,0.8571428571428572,
+external,87428306-q17,87428306,simple_field,COMPOUND PHYSICAL PARAMETERS,0,0.0,
+external,87428306-q17,87428306,geometry,crystalline solid at room temperature which melts at >56*C.,0,0.0,0.0
+external,87428306-q17,87428306,learned,a,0,0.0,0.0
+external,87428306-q17,87428306,oracle_menu,Not Determined.,1,1.0,
+external,87428306-q22,87428306,simple_field,COMPOUND PHYSICAL PARAMETERS,0,0.0,
+external,87428306-q22,87428306,geometry,crystalline solid at room temperature which melts at >56*C.,0,0.0,0.0
+external,87428306-q22,87428306,learned,a,0,0.0,0.0
+external,87428306-q22,87428306,oracle_menu,221 is insoluble for this procedure. Reference BC30-88.,0,0.9285714285714286,
+external,87528321-q65,87528321,simple_field,Position relephone No- Received By D. Marsh,0,0.0,
+external,87528321-q65,87528321,geometry,Nanos,0,0.0,0.0
+external,87528321-q65,87528321,learned,[Date,0,0.0,0.0
+external,87528321-q65,87528321,oracle_menu,Straka,0,0.6,
+external,87528321-q42,87528321,simple_field,padouer Agee TANCE FF) Re,0,0.0,
+external,87528321-q42,87528321,geometry,|,0,0.0,0.0
+external,87528321-q42,87528321,learned,padouer Agee TANCE FF) Re,0,0.0,0.0
+external,87528321-q42,87528321,oracle_menu,8-17-88.,0,0.875,
+external,87528380-q9,87528380,simple_field,"__Harley Davidson Metal Plaque SIZE. 17% x 235""",0,0.5957446808510638,
+external,87528380-q9,87528380,geometry,MATERIAL: STEEL (Cj,0,0.0,0.0
+external,87528380-q9,87528380,learned,Davidson Metal Plaque,0,0.75,0.4913131255686983
+external,87528380-q9,87528380,oracle_menu,Davidson Metal Plaque,0,0.75,
+external,87528380-q87,87528380,simple_field,"Form die, brass emboss die to achieve detail on eagle.",0,0.0,
+external,87528380-q87,87528380,geometry,@,0,0.0,0.04622581668252442
+external,87528380-q87,87528380,learned,"$3,015.00",0,0.75,0.4951959851495309
+external,87528380-q87,87528380,oracle_menu,"$3,015.00",0,0.75,
+external,87594142_87594144-q40,87594142_87594144,simple_field,MORE THAN ONE YEAR IS,0,0.0,
+external,87594142_87594144-q40,87594142_87594144,geometry,MORE,0,0.0,0.0
+external,87594142_87594144-q40,87594142_87594144,learned,"38D,",0,0.0,0.0
+external,87594142_87594144-q40,87594142_87594144,oracle_menu,—OL/01/9.,0,0.5555555555555556,
+external,87594142_87594144-q53,87594142_87594144,simple_field,APPLICATION FOR ($10) 684-3777 Fax 410) 684.3729,0,0.0,
+external,87594142_87594144-q53,87594142_87594144,geometry,"1099 WaTeRsoN Roa Surre 280 LivtuicuM, Mb. 21090",0,0.0,0.0
+external,87594142_87594144-q53,87594142_87594144,learned,"1099 WaTeRsoN Roa Surre 280 LivtuicuM, Mb. 21090",0,0.0,0.0
+external,87594142_87594144-q53,87594142_87594144,oracle_menu,"1099 WaTeRsoN Roa Surre 280 LivtuicuM, Mb. 21090",0,0.0,
+external,89856243-q1,89856243,simple_field,Manager’ 89856243,0,0.0,
+external,89856243-q1,89856243,geometry,Manager’,0,0.0,0.0
+external,89856243-q1,89856243,learned,=,0,0.0,0.0
+external,89856243-q1,89856243,oracle_menu,Triumph,1,1.0,
+external,89856243-q26,89856243,simple_field,* __5546/1979,0,0.0,
+external,89856243-q26,89856243,geometry,__Trdumph Disaster Check Study: * __5546/1979,0,0.6,0.4639146735863995
+external,89856243-q26,89856243,learned,__Trdumph Disaster Check Study: * __5546/1979,0,0.6,0.4639146735863995
+external,89856243-q26,89856243,oracle_menu,__Trdumph Disaster Check Study:,0,0.8709677419354839,
+external,91814768_91814769-q22,91814768_91814769,simple_field,"Director, ia ff (CHECK ONE)",0,0.0,
+external,91814768_91814769-q22,91814768_91814769,geometry,Office of Campaign & Political Finance,0,0.0,0.2596101417666299
+external,91814768_91814769-q22,91814768_91814769,learned,"Director,",0,0.0,0.0447878721084016
+external,91814768_91814769-q22,91814768_91814769,oracle_menu,Office of Campaign & Political Finance,0,0.0,
+external,91814768_91814769-q31,91814768_91814769,simple_field,One Park Avenue,0,0.0,
+external,91814768_91814769-q31,91814768_91814769,geometry,One Park Avenue,0,0.0,0.16025579293274894
+external,91814768_91814769-q31,91814768_91814769,learned,One Park Avenue,0,0.0,0.16025579293274894
+external,91814768_91814769-q31,91814768_91814769,oracle_menu,One Park Avenue,0,0.0,
+external,92380595-q78,92380595,simple_field,‘ONE PARK AVENUE 18TH FL pe 14 89,0,0.0,
+external,92380595-q78,92380595,geometry,of,0,0.0,0.0
+external,92380595-q78,92380595,learned,yx,0,0.0,0.0
+external,92380595-q78,92380595,oracle_menu,pe 14 89,0,0.6,
+external,92380595-q63,92380595,simple_field,"TITLE OF ACTION: —_isepsreR_cmecc__________-) ‘Case No, 475,592",0,0.0,
+external,92380595-q63,92380595,geometry,"475,592",1,1.0,0.3018429770961567
+external,92380595-q63,92380595,learned,"475,592",1,1.0,0.3018429770961567
+external,92380595-q63,92380595,oracle_menu,"475,592",1,1.0,
+external,93106788-q7,93106788,simple_field,_sPace: are:,0,0.0,
+external,93106788-q7,93106788,geometry,on,0,0.0,0.0
+external,93106788-q7,93106788,learned,‘CAPTION:,0,0.0,0.0
+external,93106788-q7,93106788,oracle_menu,on,0,0.0,
+external,93106788-q0,93106788,simple_field,"To: essence DATE: _MARCH 17, 1995",0,0.0,
+external,93106788-q0,93106788,geometry,BE,0,0.0,0.0
+external,93106788-q0,93106788,learned,ad,0,0.0,0.0
+external,93106788-q0,93106788,oracle_menu,BE,0,0.0,
+annotated,82092117-q4,82092117,simple_field,(336) 335- 7392 PHONE NUMBER: (336) 335- 7363,0,0.0,
+annotated,82092117-q4,82092117,geometry,614 -466 -5087,1,1.0,1.0
+annotated,82092117-q4,82092117,learned,614 -466 -5087,1,1.0,1.0
+annotated,82092117-q4,82092117,oracle_menu,614 -466 -5087,1,1.0,
+annotated,82092117-q19,82092117,simple_field,3,1,1.0,
+annotated,82092117-q19,82092117,geometry,3,1,1.0,1.0
+annotated,82092117-q19,82092117,learned,3,1,1.0,1.0
+annotated,82092117-q19,82092117,oracle_menu,3,1,1.0,
+annotated,82200067_0069-q13,82200067_0069,simple_field,DIVISION: Portland # REPS: 6 DIVISION: Seattle South # REPS: 7,0,0.0,
+annotated,82200067_0069-q13,82200067_0069,geometry,Helena,0,0.0,0.0
+annotated,82200067_0069-q13,82200067_0069,learned,Seattle North,0,0.5652173913043479,0.4304688670295106
+annotated,82200067_0069-q13,82200067_0069,oracle_menu,Seattle North,0,0.5652173913043479,
+annotated,82200067_0069-q12,82200067_0069,simple_field,DIVISION: Portland # REPS: 6 DIVISION: Seattle South # REPS: 7,0,0.0,
+annotated,82200067_0069-q12,82200067_0069,geometry,Helena,0,0.0,0.0
+annotated,82200067_0069-q12,82200067_0069,learned,Seattle North,0,0.0,0.0
+annotated,82200067_0069-q12,82200067_0069,oracle_menu,Seattle South,0,0.5652173913043479,
+annotated,82250337_0338-q1,82250337_0338,simple_field,TO: Sam Zolot MANUFACTURER: B&W,0,0.0,
+annotated,82250337_0338-q1,82250337_0338,geometry,2- Dec- 97,0,0.0,0.0
+annotated,82250337_0338-q1,82250337_0338,learned,D. J. Landro,1,1.0,1.0
+annotated,82250337_0338-q1,82250337_0338,oracle_menu,D. J. Landro,1,1.0,
+annotated,82250337_0338-q3,82250337_0338,simple_field,TO: Sam Zolot MANUFACTURER: B&W,0,0.0,
+annotated,82250337_0338-q3,82250337_0338,geometry,Kool Waterfall,0,0.0,0.0
+annotated,82250337_0338-q3,82250337_0338,learned,B&W,1,1.0,1.0
+annotated,82250337_0338-q3,82250337_0338,oracle_menu,B&W,1,1.0,
+annotated,82251504-q4,82251504,simple_field,5 Region: 17,0,0.0,
+annotated,82251504-q4,82251504,geometry,5,1,1.0,1.0
+annotated,82251504-q4,82251504,learned,5 Region: 17,0,0.0,0.1047697958958216
+annotated,82251504-q4,82251504,oracle_menu,5,1,1.0,
+annotated,82251504-q1,82251504,simple_field,D. O. S.,1,1.0,
+annotated,82251504-q1,82251504,geometry,D.,0,0.0,0.32408376963350577
+annotated,82251504-q1,82251504,learned,D. O. S.,1,1.0,1.0
+annotated,82251504-q1,82251504,oracle_menu,D. O. S.,1,1.0,
+annotated,82252956_2958-q30,82252956_2958,simple_field,DIVISION NAME: DIVISION NAME: # REP 7,0,0.0,
+annotated,82252956_2958-q30,82252956_2958,geometry,# REPS,0,0.0,0.0
+annotated,82252956_2958-q30,82252956_2958,learned,7,1,1.0,0.0
+annotated,82252956_2958-q30,82252956_2958,oracle_menu,7,1,1.0,
+annotated,82252956_2958-q31,82252956_2958,simple_field,DIVISION NAME: DIVISION NAME: # REP 7,0,0.0,
+annotated,82252956_2958-q31,82252956_2958,geometry,# REPS,0,0.0,0.0
+annotated,82252956_2958-q31,82252956_2958,learned,7,1,1.0,1.0
+annotated,82252956_2958-q31,82252956_2958,oracle_menu,7,1,1.0,
+annotated,82253058_3059-q4,82253058_3059,simple_field,12/ 10/ 96 TYPE OF PACKINGS: Full Flavor Box and Light Box,0,0.0,
+annotated,82253058_3059-q4,82253058_3059,geometry,12/ 10/ 96,1,1.0,1.0
+annotated,82253058_3059-q4,82253058_3059,learned,12/ 10/ 96,1,1.0,1.0
+annotated,82253058_3059-q4,82253058_3059,oracle_menu,12/ 10/ 96,1,1.0,
+annotated,82253058_3059-q39,82253058_3059,simple_field,Acceptance is better at high volume locations than at lower volume retail calls.,1,1.0,
+annotated,82253058_3059-q39,82253058_3059,geometry,Acceptance is better at high volume locations than at lower volume retail calls.,1,1.0,1.0
+annotated,82253058_3059-q39,82253058_3059,learned,Acceptance is better at high volume locations than at lower volume retail calls.,1,1.0,1.0
+annotated,82253058_3059-q39,82253058_3059,oracle_menu,Acceptance is better at high volume locations than at lower volume retail calls.,1,1.0,
+annotated,82253245_3247-q0,82253245_3247,simple_field,FROM: R. E. Lane JUNE 30 X SEP 22,0,0.0,
+annotated,82253245_3247-q0,82253245_3247,geometry,be,0,0.0,0.0
+annotated,82253245_3247-q0,82253245_3247,learned,K. A. Sparrow,1,1.0,1.0
+annotated,82253245_3247-q0,82253245_3247,oracle_menu,K. A. Sparrow,1,1.0,
+annotated,82253245_3247-q25,82253245_3247,simple_field,only),0,0.0,
+annotated,82253245_3247-q25,82253245_3247,geometry,only),0,0.0,0.0
+annotated,82253245_3247-q25,82253245_3247,learned,X,1,1.0,1.0
+annotated,82253245_3247-q25,82253245_3247,oracle_menu,X,1,1.0,
+annotated,82253362_3364-q2,82253362_3364,simple_field,MAVERICK SPECIALS MENTHOL - PROGRESS REPORT,1,1.0,
+annotated,82253362_3364-q2,82253362_3364,geometry,MAVERICK SPECIALS MENTHOL - PROGRESS REPORT,1,1.0,1.0
+annotated,82253362_3364-q2,82253362_3364,learned,MAVERICK SPECIALS MENTHOL - PROGRESS REPORT,1,1.0,1.0
+annotated,82253362_3364-q2,82253362_3364,oracle_menu,MAVERICK SPECIALS MENTHOL - PROGRESS REPORT,1,1.0,
+annotated,82253362_3364-q6,82253362_3364,simple_field,X PARTIAL,0,0.0,
+annotated,82253362_3364-q6,82253362_3364,geometry,DIVISION,0,0.0,0.0
+annotated,82253362_3364-q6,82253362_3364,learned,X,1,1.0,1.0
+annotated,82253362_3364-q6,82253362_3364,oracle_menu,X,1,1.0,
+annotated,82254765-q35,82254765,simple_field,1,1,1.0,
+annotated,82254765-q35,82254765,geometry,S.,0,0.0,0.0
+annotated,82254765-q35,82254765,learned,1,1,1.0,1.0
+annotated,82254765-q35,82254765,oracle_menu,1,1,1.0,
+annotated,82254765-q0,82254765,simple_field,FROM: S. Reindel,0,0.0,
+annotated,82254765-q0,82254765,geometry,PROMOTION,0,0.0,0.0
+annotated,82254765-q0,82254765,learned,1/24/97,0,0.0,0.0
+annotated,82254765-q0,82254765,oracle_menu,PROMOTION,0,0.0,
+annotated,82491256-q7,82491256,simple_field,"August 3, 1998",1,1.0,
+annotated,82491256-q7,82491256,geometry,"August 3, 1998",1,1.0,1.0
+annotated,82491256-q7,82491256,learned,"August 3, 1998",1,1.0,1.0
+annotated,82491256-q7,82491256,oracle_menu,"August 3, 1998",1,1.0,
+annotated,82491256-q9,82491256,simple_field,"Wartnick, Chaber, Harowitz, Smith & Tigerman",0,0.0,
+annotated,82491256-q9,82491256,geometry,Madelyn J. Chaber,0,0.0,0.07903214641799336
+annotated,82491256-q9,82491256,learned,"Wartnick, Chaber, Harowitz, Smith & Tigerman",0,0.0,0.25249184290393933
+annotated,82491256-q9,82491256,oracle_menu,Madelyn J. Chaber,0,0.0,
+annotated,82504862-q9,82504862,simple_field,"Wartnick Chaber, Harowitz, Smith& Tigerman",0,0.0,
+annotated,82504862-q9,82504862,geometry,COUNSEL:,0,0.0,0.0
+annotated,82504862-q9,82504862,learned,"Wartnick Chaber, Harowitz, Smith& Tigerman",0,0.0,0.22206215901428325
+annotated,82504862-q9,82504862,oracle_menu,101 California Street Suite 2200 San Francisco California 94111,0,0.504,
+annotated,82504862-q0,82504862,simple_field,LORILLARD ENTITIES Lorillard Tobacco Company,0,0.0,
+annotated,82504862-q0,82504862,geometry,No.,0,0.0,0.08560854978729321
+annotated,82504862-q0,82504862,learned,996382,0,0.0,0.16269498149621273
+annotated,82504862-q0,82504862,oracle_menu,San Francisco Superior Court- No. 996382,1,1.0,
+annotated,82562350-q7,82562350,simple_field,Legal- lowa Pages: 4,0,0.55,
+annotated,82562350-q7,82562350,geometry,Legal- lowa,1,1.0,1.0
+annotated,82562350-q7,82562350,learned,Legal- lowa,1,1.0,1.0
+annotated,82562350-q7,82562350,oracle_menu,Legal- lowa,1,1.0,
+annotated,82562350-q17,82562350,simple_field,(952) 694-2238,1,1.0,
+annotated,82562350-q17,82562350,geometry,indicated,0,0.0,0.0
+annotated,82562350-q17,82562350,learned,(952) 694-2238,1,1.0,1.0
+annotated,82562350-q17,82562350,oracle_menu,(952) 694-2238,1,1.0,
+annotated,82573104-q4,82573104,simple_field,// Pages (including cover),0,0.0,
+annotated,82573104-q4,82573104,geometry,BY,0,0.0,0.0
+annotated,82573104-q4,82573104,learned,David H. Remes,0,0.0,0.30350199158385754
+annotated,82573104-q4,82573104,oracle_menu,David H. Remes (202) 778 5212 - direct fax,1,1.0,
+annotated,82573104-q2,82573104,simple_field,"December 9, 1999",1,1.0,
+annotated,82573104-q2,82573104,geometry,"December 9, 1999",1,1.0,1.0
+annotated,82573104-q2,82573104,learned,"December 9, 1999",1,1.0,1.0
+annotated,82573104-q2,82573104,oracle_menu,"December 9, 1999",1,1.0,
+annotated,82837252-q10,82837252,simple_field,"HALL RODECAP, NOBLESVILLE, IN",1,1.0,
+annotated,82837252-q10,82837252,geometry,"HALL RODECAP, NOBLESVILLE, IN",1,1.0,1.0
+annotated,82837252-q10,82837252,learned,"HALL RODECAP, NOBLESVILLE, IN",1,1.0,1.0
+annotated,82837252-q10,82837252,oracle_menu,"HALL RODECAP, NOBLESVILLE, IN",1,1.0,
+annotated,82837252-q20,82837252,simple_field,SEE ATTACHED INFORMATION SHEET,1,1.0,
+annotated,82837252-q20,82837252,geometry,SEE,0,0.0,0.0820703874620575
+annotated,82837252-q20,82837252,learned,SEE ATTACHED INFORMATION SHEET,1,1.0,1.0
+annotated,82837252-q20,82837252,oracle_menu,SEE ATTACHED INFORMATION SHEET,1,1.0,
+annotated,83443897-q25,83443897,simple_field,336/ 373- 6917,1,1.0,
+annotated,83443897-q25,83443897,geometry,336/ 373- 6917,1,1.0,1.0
+annotated,83443897-q25,83443897,learned,336/ 373- 6917,1,1.0,1.0
+annotated,83443897-q25,83443897,oracle_menu,336/ 373- 6917,1,1.0,
+annotated,83443897-q4,83443897,simple_field,336/ 373- 6750,0,0.0,
+annotated,83443897-q4,83443897,geometry,202/ 828- 2259 and 202/ 828 2241,1,1.0,1.0
+annotated,83443897-q4,83443897,learned,336/ 373- 6750,0,0.0,0.0
+annotated,83443897-q4,83443897,oracle_menu,202/ 828- 2259 and 202/ 828 2241,1,1.0,
+annotated,83553333_3334-q22,83553333_3334,simple_field,Reference,0,0.0,
+annotated,83553333_3334-q22,83553333_3334,geometry,212- 450- 3785,1,1.0,1.0
+annotated,83553333_3334-q22,83553333_3334,learned,Reference,0,0.0,0.0
+annotated,83553333_3334-q22,83553333_3334,oracle_menu,212- 450- 3785,1,1.0,
+annotated,83553333_3334-q14,83553333_3334,simple_field,450 Lexington Avenue,0,0.0,
+annotated,83553333_3334-q14,83553333_3334,geometry,450 Lexington Avenue,0,0.0,0.34210526315789497
+annotated,83553333_3334-q14,83553333_3334,learned,Sender,0,0.0,0.0
+annotated,83553333_3334-q14,83553333_3334,oracle_menu,450 Lexington Avenue,0,0.0,
+annotated,83573282-q17,83573282,simple_field,1129. 01,0,0.0,
+annotated,83573282-q17,83573282,geometry,37,0,0.0,0.22322450353416343
+annotated,83573282-q17,83573282,learned,37,0,0.0,0.22322450353416343
+annotated,83573282-q17,83573282,oracle_menu,37,0,0.0,
+annotated,83573282-q20,83573282,simple_field,1129. 01,1,1.0,
+annotated,83573282-q20,83573282,geometry,1129. 01,1,1.0,1.0
+annotated,83573282-q20,83573282,learned,1129. 01,1,1.0,1.0
+annotated,83573282-q20,83573282,oracle_menu,1129. 01,1,1.0,
+annotated,83594639-q1,83594639,simple_field,Company: Lorillard,0,0.0,
+annotated,83594639-q1,83594639,geometry,Ron Milstein,1,1.0,1.0
+annotated,83594639-q1,83594639,learned,Ron Milstein,1,1.0,1.0
+annotated,83594639-q1,83594639,oracle_menu,Ron Milstein,1,1.0,
+annotated,83594639-q15,83594639,simple_field,Fax Number: (910) 335 7707 Pages (Including cover page): 3,0,0.0,
+annotated,83594639-q15,83594639,geometry,3,1,1.0,1.0
+annotated,83594639-q15,83594639,learned,3,1,1.0,1.0
+annotated,83594639-q15,83594639,oracle_menu,3,1,1.0,
+annotated,83624198-q6,83624198,simple_field,910 /335 -7718,0,0.0,
+annotated,83624198-q6,83624198,geometry,910 /335 -7718,0,0.0,0.0
+annotated,83624198-q6,83624198,learned,910 /335 -7718,0,0.0,0.0
+annotated,83624198-q6,83624198,oracle_menu,202 /828 -2259,1,1.0,
+annotated,83624198-q27,83624198,simple_field,L8557 002,1,1.0,
+annotated,83624198-q27,83624198,geometry,L8557 002,1,1.0,1.0
+annotated,83624198-q27,83624198,learned,L8557 002,1,1.0,1.0
+annotated,83624198-q27,83624198,oracle_menu,L8557 002,1,1.0,
+annotated,83635935-q0,83635935,simple_field,"June 4, 1997",1,1.0,
+annotated,83635935-q0,83635935,geometry,"June 4, 1997",1,1.0,1.0
+annotated,83635935-q0,83635935,learned,"June 4, 1997",1,1.0,1.0
+annotated,83635935-q0,83635935,oracle_menu,"June 4, 1997",1,1.0,
+annotated,83635935-q1,83635935,simple_field,FROM: Barry Hirsch,0,0.0,
+annotated,83635935-q1,83635935,geometry,FROM,0,0.0,0.0
+annotated,83635935-q1,83635935,learned,Dr. Spears/ A. J. Stevens/ R. Milstein,1,1.0,1.0
+annotated,83635935-q1,83635935,oracle_menu,Dr. Spears/ A. J. Stevens/ R. Milstein,1,1.0,
+annotated,83641919_1921-q64,83641919_1921,simple_field,# REPS: 13,0,0.0,
+annotated,83641919_1921-q64,83641919_1921,geometry,Flint,0,0.0,0.0
+annotated,83641919_1921-q64,83641919_1921,learned,Detroit South,0,0.6923076923076923,0.0
+annotated,83641919_1921-q64,83641919_1921,oracle_menu,Detroit West,1,1.0,
+annotated,83641919_1921-q35,83641919_1921,simple_field,OLD GOLD- LIGHT BOX 100'S PROGRESS REPORT,1,1.0,
+annotated,83641919_1921-q35,83641919_1921,geometry,LIGHT,0,0.0,0.09769952336387584
+annotated,83641919_1921-q35,83641919_1921,learned,OLD GOLD- LIGHT BOX 100'S PROGRESS REPORT,1,1.0,1.0
+annotated,83641919_1921-q35,83641919_1921,oracle_menu,OLD GOLD- LIGHT BOX 100'S PROGRESS REPORT,1,1.0,
+annotated,83772145-q5,83772145,simple_field,"Best Regards,",0,0.0,
+annotated,83772145-q5,83772145,geometry,us.,0,0.0,0.0
+annotated,83772145-q5,83772145,learned,intended recipen you,0,0.0,0.0
+annotated,83772145-q5,83772145,oracle_menu,us.,0,0.0,
+annotated,83772145-q6,83772145,simple_field,"Best Regards,",0,0.0,
+annotated,83772145-q6,83772145,geometry,JIM,0,0.0,0.3423499842915487
+annotated,83772145-q6,83772145,learned,JIM DALEY,1,1.0,1.0
+annotated,83772145-q6,83772145,oracle_menu,JIM DALEY,1,1.0,
+annotated,83823750-q6,83823750,simple_field,Fax Number Reference,0,0.0,
+annotated,83823750-q6,83823750,geometry,Voice,0,0.0,0.0
+annotated,83823750-q6,83823750,learned,212 -450 -5578,0,0.0,0.0
+annotated,83823750-q6,83823750,oracle_menu,Charles Duggan,1,1.0,
+annotated,83823750-q2,83823750,simple_field,450 Lexington Avenue,0,0.0,
+annotated,83823750-q2,83823750,geometry,"November 11, 1997",1,1.0,1.0
+annotated,83823750-q2,83823750,learned,"November 11, 1997",1,1.0,1.0
+annotated,83823750-q2,83823750,oracle_menu,"November 11, 1997",1,1.0,
+annotated,83996357-q28,83996357,simple_field,"201, 500",1,1.0,
+annotated,83996357-q28,83996357,geometry,DATES,0,0.0,0.0
+annotated,83996357-q28,83996357,learned,"201, 500",1,1.0,1.0
+annotated,83996357-q28,83996357,oracle_menu,"201, 500",1,1.0,
+annotated,83996357-q26,83996357,simple_field,DISCOUNT SMOKERS OG GROUPS IANDII,1,1.0,
+annotated,83996357-q26,83996357,geometry,COUPON VALUE,0,0.0,0.0
+annotated,83996357-q26,83996357,learned,DISCOUNT SMOKERS OG GROUPS IANDII,1,1.0,1.0
+annotated,83996357-q26,83996357,oracle_menu,DISCOUNT SMOKERS OG GROUPS IANDII,1,1.0,
+annotated,85240939-q0,85240939,simple_field,GEORGE R. TELFORD,1,1.0,
+annotated,85240939-q0,85240939,geometry,or,0,0.0,0.0
+annotated,85240939-q0,85240939,learned,GEORGE R. TELFORD,1,1.0,1.0
+annotated,85240939-q0,85240939,oracle_menu,GEORGE R. TELFORD,1,1.0,
+annotated,85240939-q2,85240939,simple_field,Lorillard,1,1.0,
+annotated,85240939-q2,85240939,geometry,Lorillard,1,1.0,1.0
+annotated,85240939-q2,85240939,learned,Lorillard,1,1.0,1.0
+annotated,85240939-q2,85240939,oracle_menu,Lorillard,1,1.0,
+annotated,86075409_5410-q4,86075409_5410,simple_field,APPROX 600. 000,0,0.0,
+annotated,86075409_5410-q4,86075409_5410,geometry,Geographical Area(s),0,0.0,0.0
+annotated,86075409_5410-q4,86075409_5410,learned,APPROX 600. 000,0,0.0,0.1700658087116499
+annotated,86075409_5410-q4,86075409_5410,oracle_menu,"APPROX 600. 000 AR. AZ.A K CA CO FL ID IA. CT, ME, MASS, MN, MT, NE,",1,1.0,
+annotated,86075409_5410-q39,86075409_5410,simple_field,Date Initiated,0,0.0,
+annotated,86075409_5410-q39,86075409_5410,geometry,Date Initiated,0,0.0,0.0
+annotated,86075409_5410-q39,86075409_5410,learned,Initiated,0,0.0,0.0
+annotated,86075409_5410-q39,86075409_5410,oracle_menu,21- Jan 00,1,1.0,
+annotated,86079776_9777-q9,86079776_9777,simple_field,Client Name:,0,0.0,
+annotated,86079776_9777-q9,86079776_9777,geometry,10/30/98 1:46 PM,1,1.0,1.0
+annotated,86079776_9777-q9,86079776_9777,learned,10/30/98 1:46,0,0.8125,0.7809694793536803
+annotated,86079776_9777-q9,86079776_9777,oracle_menu,10/30/98 1:46 PM,1,1.0,
+annotated,86220490-q5,86220490,simple_field,8/ 31/ 98,1,1.0,
+annotated,86220490-q5,86220490,geometry,#,0,0.0,0.0
+annotated,86220490-q5,86220490,learned,8/ 31/ 98,1,1.0,1.0
+annotated,86220490-q5,86220490,oracle_menu,8/ 31/ 98,1,1.0,
+annotated,86220490-q1,86220490,simple_field,MSA,1,1.0,
+annotated,86220490-q1,86220490,geometry,#:,0,0.0,0.0
+annotated,86220490-q1,86220490,learned,MSA,1,1.0,1.0
+annotated,86220490-q1,86220490,oracle_menu,MSA,1,1.0,
+annotated,86230203_0206-q2,86230203_0206,simple_field,FROM: F. Strickland,0,0.6842105263157895,
+annotated,86230203_0206-q2,86230203_0206,geometry,F. Strickland,1,1.0,1.0
+annotated,86230203_0206-q2,86230203_0206,learned,F. Strickland,1,1.0,1.0
+annotated,86230203_0206-q2,86230203_0206,oracle_menu,F. Strickland,1,1.0,
+annotated,86230203_0206-q48,86230203_0206,simple_field,X FEB 24,0,0.0,
+annotated,86230203_0206-q48,86230203_0206,geometry,X,1,1.0,1.0
+annotated,86230203_0206-q48,86230203_0206,learned,FEB 24,0,0.0,0.0
+annotated,86230203_0206-q48,86230203_0206,oracle_menu,X,1,1.0,
+annotated,86236474_6476-q0,86236474_6476,simple_field,TO: Mrs. K. A. Sparrow SUBMISSION DATE:,0,0.0,
+annotated,86236474_6476-q0,86236474_6476,geometry,be,0,0.0,0.0
+annotated,86236474_6476-q0,86236474_6476,learned,Mrs. K. A. Sparrow,1,1.0,1.0
+annotated,86236474_6476-q0,86236474_6476,oracle_menu,Mrs. K. A. Sparrow,1,1.0,
+annotated,86236474_6476-q21,86236474_6476,simple_field,GENERAL MARKET: The 40c off promotions continue to be well received at the retail,0,0.0,
+annotated,86236474_6476-q21,86236474_6476,geometry,The 40c off promotions continue to be well received at the retail 8623474,0,0.6666666666666667,0.2563773220376657
+annotated,86236474_6476-q21,86236474_6476,learned,The 40c off promotions continue to be well received at the retail 8623474,0,0.6666666666666667,0.2563773220376657
+annotated,86236474_6476-q21,86236474_6476,oracle_menu,The 40c off promotions continue to be well received at the retail 8623474,0,0.6666666666666667,
+annotated,86244113-q8,86244113,simple_field,"REGIONAL SALES MANAGER, ALL DIVISIONS SERVICED BY THIS ACCOUNT.",1,1.0,
+annotated,86244113-q8,86244113,geometry,REGIONAL,0,0.0,0.10803262869709619
+annotated,86244113-q8,86244113,learned,"REGIONAL SALES MANAGER, ALL DIVISIONS SERVICED BY THIS ACCOUNT.",1,1.0,1.0
+annotated,86244113-q8,86244113,oracle_menu,"REGIONAL SALES MANAGER, ALL DIVISIONS SERVICED BY THIS ACCOUNT.",1,1.0,
+annotated,86244113-q5,86244113,simple_field,REPORT STYLE INVENTORY ONLY.,0,0.0,
+annotated,86244113-q5,86244113,geometry,REPORT,0,0.0,0.03693944511997094
+annotated,86244113-q5,86244113,learned,REPORT STYLE INVENTORY ONLY.,0,0.0,0.16149310491683308
+annotated,86244113-q5,86244113,oracle_menu,SUBMIT REPORT ONLY IF STYLE IS STILL ON HAND IN THIS ACCOUNT.,0,0.6777777777777778,
+annotated,86263525-q16,86263525,simple_field,INDEX BINDER RE- LABELED BY:,0,0.0,
+annotated,86263525-q16,86263525,geometry,N /A,1,1.0,1.0
+annotated,86263525-q16,86263525,learned,&,0,0.0,0.0
+annotated,86263525-q16,86263525,oracle_menu,N /A,1,1.0,
+annotated,86263525-q15,86263525,simple_field,141,1,1.0,
+annotated,86263525-q15,86263525,geometry,141,1,1.0,1.0
+annotated,86263525-q15,86263525,learned,141,1,1.0,1.0
+annotated,86263525-q15,86263525,oracle_menu,141,1,1.0,
+annotated,86328049_8050-q42,86328049_8050,simple_field,212- 403- 2033,0,0.0,
+annotated,86328049_8050-q42,86328049_8050,geometry,312- 861- 2200,1,1.0,1.0
+annotated,86328049_8050-q42,86328049_8050,learned,816- 421- 2708,0,0.5714285714285714,0.0
+annotated,86328049_8050-q42,86328049_8050,oracle_menu,312- 861- 2200,1,1.0,
+annotated,86328049_8050-q38,86328049_8050,simple_field,212- 403- 2033,0,0.0,
+annotated,86328049_8050-q38,86328049_8050,geometry,312- 861- 2200,0,0.0,0.0
+annotated,86328049_8050-q38,86328049_8050,learned,816- 421- 2708,0,0.0,0.0
+annotated,86328049_8050-q38,86328049_8050,oracle_menu,917- 663- 5593,1,1.0,
+annotated,87086073-q2,87086073,simple_field,ESTIMATED TOXICITY CLASS III B134,0,0.0,
+annotated,87086073-q2,87086073,geometry,ESTIMATED TOXICITY CLASS,0,0.0,0.0
+annotated,87086073-q2,87086073,learned,B134,0,0.0,0.0
+annotated,87086073-q2,87086073,oracle_menu,CH3CH2O,0,0.7,
+annotated,87086073-q3,87086073,simple_field,This ethoxy substitued aromatic falls into class III.,1,1.0,
+annotated,87086073-q3,87086073,geometry,ethoxy,0,0.0,0.09005377698506263
+annotated,87086073-q3,87086073,learned,This ethoxy substitued aromatic falls into class III.,1,1.0,1.0
+annotated,87086073-q3,87086073,oracle_menu,This ethoxy substitued aromatic falls into class III.,1,1.0,
+annotated,87093315_87093318-q92,87093315_87093318,simple_field,MFG.,1,1.0,
+annotated,87093315_87093318-q92,87093315_87093318,geometry,MFG.,1,1.0,1.0
+annotated,87093315_87093318-q92,87093315_87093318,learned,MFG.,1,1.0,1.0
+annotated,87093315_87093318-q92,87093315_87093318,oracle_menu,MFG.,1,1.0,
+annotated,87093315_87093318-q15,87093315_87093318,simple_field,Paper 81- 01- 07 Pressure Drop 400 mm,0,0.0,
+annotated,87093315_87093318-q15,87093315_87093318,geometry,Plast.,0,0.0,0.0
+annotated,87093315_87093318-q15,87093315_87093318,learned,75.3 30g / 100,1,1.0,1.0
+annotated,87093315_87093318-q15,87093315_87093318,oracle_menu,75.3 30g / 100,1,1.0,
+annotated,87125460-q22,87125460,simple_field,see attached,1,1.0,
+annotated,87125460-q22,87125460,geometry,see attached,1,1.0,1.0
+annotated,87125460-q22,87125460,learned,necessary),0,0.0,0.0
+annotated,87125460-q22,87125460,oracle_menu,see attached,1,1.0,
+annotated,87125460-q14,87125460,simple_field,"October 27, 1986 DATE OF FINAL REPORT February 26, 1987",0,0.0,
+annotated,87125460-q14,87125460,geometry,October,0,0.0,0.3550459825750245
+annotated,87125460-q14,87125460,learned,October,0,0.0,0.3550459825750245
+annotated,87125460-q14,87125460,oracle_menu,October,0,0.0,
+annotated,87137840-q18,87137840,simple_field,LOT #: 012590 CONDITION OF SHIPMENT: GOOD BROKEN LEAKED,0,0.0,
+annotated,87137840-q18,87137840,geometry,GOOD,1,1.0,1.0
+annotated,87137840-q18,87137840,learned,BROKEN,0,0.0,0.0
+annotated,87137840-q18,87137840,oracle_menu,GOOD,1,1.0,
+annotated,87137840-q17,87137840,simple_field,012590 CONDITION OF SHIPMENT: GOOD BROKEN LEAKED,0,0.0,
+annotated,87137840-q17,87137840,geometry,#:,0,0.0,0.0
+annotated,87137840-q17,87137840,learned,012590,1,1.0,1.0
+annotated,87137840-q17,87137840,oracle_menu,012590,1,1.0,
+annotated,87147607-q0,87147607,simple_field,FOR PURCHASING DEPARTMENT,0,0.0,
+annotated,87147607-q0,87147607,geometry,Research,0,0.0,0.09548970852327676
+annotated,87147607-q0,87147607,learned,PLEASE INCLUDE ONLY ONE TYPE OF MATERIAL ON THIS REQUISITION,0,0.0,0.0
+annotated,87147607-q0,87147607,oracle_menu,"Piedmont Research Laboratory 2748 Patterson Ave., Greensboro, NC",0,0.953125,
+annotated,87147607-q41,87147607,simple_field,APPROVED BY,0,0.0,
+annotated,87147607-q41,87147607,geometry,8700,1,1.0,1.0
+annotated,87147607-q41,87147607,learned,8700,1,1.0,1.0
+annotated,87147607-q41,87147607,oracle_menu,8700,1,1.0,
+annotated,87332450-q20,87332450,simple_field,(615) ) 638- 6458,1,1.0,
+annotated,87332450-q20,87332450,geometry,#:,0,0.0,0.0
+annotated,87332450-q20,87332450,learned,(615) ) 638- 6458,1,1.0,1.0
+annotated,87332450-q20,87332450,oracle_menu,(615) ) 638- 6458,1,1.0,
+annotated,87332450-q31,87332450,simple_field,(prior to September 1) $135 00,0,0.0,
+annotated,87332450-q31,87332450,geometry,(prior to September 1),0,0.0,0.0
+annotated,87332450-q31,87332450,learned,(prior to September 1),0,0.0,0.0
+annotated,87332450-q31,87332450,oracle_menu,$135 00,1,1.0,
+annotated,87428306-q17,87428306,simple_field,Not Determined.,1,1.0,
+annotated,87428306-q17,87428306,geometry,Not Determined.,1,1.0,1.0
+annotated,87428306-q17,87428306,learned,Not Determined.,1,1.0,1.0
+annotated,87428306-q17,87428306,oracle_menu,Not Determined.,1,1.0,
+annotated,87428306-q22,87428306,simple_field,A221 is insoluble for this procedure. Reference BC30- 38,1,1.0,
+annotated,87428306-q22,87428306,geometry,A221 is insoluble for this procedure. Reference BC30- 38,1,1.0,1.0
+annotated,87428306-q22,87428306,learned,ACUTE CARDIOVASCULAR A221 is insoluble for this procedure. Reference BC30- 38,0,0.7272727272727273,0.4032282751794948
+annotated,87428306-q22,87428306,oracle_menu,A221 is insoluble for this procedure. Reference BC30- 38,1,1.0,
+annotated,87528321-q65,87528321,simple_field,Dan Straka Date Prepared Page Date,0,0.0,
+annotated,87528321-q65,87528321,geometry,Dan,0,0.0,0.336945051523207
+annotated,87528321-q65,87528321,learned,Dan Straka,1,1.0,1.0
+annotated,87528321-q65,87528321,oracle_menu,Dan Straka,1,1.0,
+annotated,87528321-q42,87528321,simple_field,KA,0,0.0,
+annotated,87528321-q42,87528321,geometry,B-17-88,0,0.8571428571428572,0.0
+annotated,87528321-q42,87528321,learned,B-17-88,0,0.8571428571428572,0.0
+annotated,87528321-q42,87528321,oracle_menu,8-17-88,1,1.0,
+annotated,87528380-q9,87528380,simple_field,"Harley Davidson Metal Plaque 171/4 x 231/2 """,0,0.6363636363636364,
+annotated,87528380-q9,87528380,geometry,Harley Davidson Metal Plaque,1,1.0,1.0
+annotated,87528380-q9,87528380,learned,Harley Davidson Metal Plaque,1,1.0,1.0
+annotated,87528380-q9,87528380,oracle_menu,Harley Davidson Metal Plaque,1,1.0,
+annotated,87528380-q87,87528380,simple_field,"Form die, brass emboss die to achieve detail on eagle.",0,0.0,
+annotated,87528380-q87,87528380,geometry,@,0,0.0,0.1260704091341575
+annotated,87528380-q87,87528380,learned,"3,015.00",0,0.6666666666666667,0.67348556929908
+annotated,87528380-q87,87528380,oracle_menu,"3,015.00",0,0.6666666666666667,
+annotated,87594142_87594144-q40,87594142_87594144,simple_field,"01/01/96 12/31/96 $ 220, 416",0,0.0,
+annotated,87594142_87594144-q40,87594142_87594144,geometry,01/01/96,1,1.0,1.0
+annotated,87594142_87594144-q40,87594142_87594144,learned,"THRU 12/31/96 $ 220, 416",0,0.0,0.0
+annotated,87594142_87594144-q40,87594142_87594144,oracle_menu,01/01/96,1,1.0,
+annotated,87594142_87594144-q53,87594142_87594144,simple_field,Assoc. Dean for Research,1,1.0,
+annotated,87594142_87594144-q53,87594142_87594144,geometry,Johns,0,0.0,0.0
+annotated,87594142_87594144-q53,87594142_87594144,learned,Assoc. Dean for Research,1,1.0,1.0
+annotated,87594142_87594144-q53,87594142_87594144,oracle_menu,Assoc. Dean for Research,1,1.0,
+annotated,89856243-q1,89856243,simple_field,Manager 89856243,0,0.0,
+annotated,89856243-q1,89856243,geometry,negatives,0,0.0,0.0
+annotated,89856243-q1,89856243,learned,associated,0,0.0,0.0
+annotated,89856243-q1,89856243,oracle_menu,Triumph,1,1.0,
+annotated,89856243-q26,89856243,simple_field,(See attached memo,0,0.0,
+annotated,89856243-q26,89856243,geometry,Triumph Disaster Check Study,1,1.0,1.0
+annotated,89856243-q26,89856243,learned,Triumph Disaster Check Study,1,1.0,1.0
+annotated,89856243-q26,89856243,oracle_menu,Triumph Disaster Check Study,1,1.0,
+annotated,91814768_91814769-q22,91814768_91814769,simple_field,"Director, Office of Campaign & Political Finance",0,0.5581395348837209,
+annotated,91814768_91814769-q22,91814768_91814769,geometry,Office of Campaign & Political Finance,0,0.0,0.30095318336852317
+annotated,91814768_91814769-q22,91814768_91814769,learned,"Director,",0,0.0,0.06793081045963947
+annotated,91814768_91814769-q22,91814768_91814769,oracle_menu,"Office of Campaign & Political Finance One Ashburton Place, Boston, MA 02108",0,0.8837209302325582,
+annotated,91814768_91814769-q31,91814768_91814769,simple_field,4. Question No. (Describe question briefly),0,0.0,
+annotated,91814768_91814769-q31,91814768_91814769,geometry,New York. NY 10016 -5895,0,0.6,0.40476190476190405
+annotated,91814768_91814769-q31,91814768_91814769,learned,One,0,0.0,0.045667655034339526
+annotated,91814768_91814769-q31,91814768_91814769,oracle_menu,New York. NY 10016 -5895,0,0.6,
+annotated,92380595-q78,92380595,simple_field,12/ 14/ 89 Signed:,0,0.5555555555555556,
+annotated,92380595-q78,92380595,geometry,12/ 14/ 89,1,1.0,1.0
+annotated,92380595-q78,92380595,learned,12/ 14/ 89,1,1.0,1.0
+annotated,92380595-q78,92380595,oracle_menu,12/ 14/ 89,1,1.0,
+annotated,92380595-q63,92380595,simple_field,),0,0.0,
+annotated,92380595-q63,92380595,geometry,"475,592",1,1.0,1.0
+annotated,92380595-q63,92380595,learned,"475,592",1,1.0,1.0
+annotated,92380595-q63,92380595,oracle_menu,"475,592",1,1.0,
+annotated,93106788-q7,93106788,simple_field,CAPTION: SPACE: DATE:,0,0.0,
+annotated,93106788-q7,93106788,geometry,on,0,0.0,0.0
+annotated,93106788-q7,93106788,learned,CAPTION:,0,0.0,0.0
+annotated,93106788-q7,93106788,oracle_menu,NPT- 533- 7,1,1.0,
+annotated,93106788-q0,93106788,simple_field,- No coupon ad on backing page.,0,0.0,
+annotated,93106788-q0,93106788,geometry,YOU,0,0.0,0.0
+annotated,93106788-q0,93106788,learned,SURE,0,0.0,0.0
+annotated,93106788-q0,93106788,oracle_menu,YOU,0,0.0,
+cal,train_6,14641e151bfc4aaae4f9dc994136,simple_field,The single turn sensitivity potentiometer supplied on the Oriel #7072 amplifier,0,0.0,
+cal,train_6,14641e151bfc4aaae4f9dc994136,geometry,the,0,0.0,
+cal,train_6,14641e151bfc4aaae4f9dc994136,learned,a,0,0.0,
+cal,train_6,14641e151bfc4aaae4f9dc994136,oracle_menu,5.,1,1.0,
+cal,train_25,a5e096df9cbbeca4c5dbcf2a2ccd,simple_field,brought together various elements of the BAT organization with the,0,0.0,
+cal,train_25,a5e096df9cbbeca4c5dbcf2a2ccd,geometry,less,0,0.0,
+cal,train_25,a5e096df9cbbeca4c5dbcf2a2ccd,learned,specific,0,0.0,
+cal,train_25,a5e096df9cbbeca4c5dbcf2a2ccd,oracle_menu,"Headquarters,",0,0.6875,
+cal,train_26,a5e096df9cbbeca4c5dbcf2a2ccd,simple_field,"flowfield. Specifically, the multiple jet geometry of an Actron-type",0,0.0,
+cal,train_26,a5e096df9cbbeca4c5dbcf2a2ccd,geometry,oversimplification.,0,0.0,
+cal,train_26,a5e096df9cbbeca4c5dbcf2a2ccd,learned,a,0,0.0,
+cal,train_26,a5e096df9cbbeca4c5dbcf2a2ccd,oracle_menu,oversimplification.,0,0.0,
+cal,train_27,a5e096df9cbbeca4c5dbcf2a2ccd,simple_field,associated laboratory experiment designs to generate discriminating,0,0.0,
+cal,train_27,a5e096df9cbbeca4c5dbcf2a2ccd,geometry,is,0,0.0,
+cal,train_27,a5e096df9cbbeca4c5dbcf2a2ccd,learned,is,0,0.0,
+cal,train_27,a5e096df9cbbeca4c5dbcf2a2ccd,oracle_menu,influence of the test chamber (glass mouth) geometry. It is possible,0,0.7794117647058824,
+cal,train_66,36586aa6293c56dde8ab67878751,simple_field,Significance: A previous aging study showed that a contaminant from the tobacco rod,0,0.0,
+cal,train_66,36586aa6293c56dde8ab67878751,geometry,rod,0,0.0,
+cal,train_66,36586aa6293c56dde8ab67878751,learned,A,0,0.0,
+cal,train_66,36586aa6293c56dde8ab67878751,oracle_menu,rod,0,0.0,
+cal,train_67,36586aa6293c56dde8ab67878751,simple_field,Subject: Monthly Highlights -,0,0.0,
+cal,train_67,36586aa6293c56dde8ab67878751,geometry,the,0,0.0,
+cal,train_67,36586aa6293c56dde8ab67878751,learned,A,0,0.0,
+cal,train_67,36586aa6293c56dde8ab67878751,oracle_menu,the,0,0.0,
+cal,train_68,36586aa6293c56dde8ab67878751,simple_field,"June 18, 1992",1,1.0,
+cal,train_68,36586aa6293c56dde8ab67878751,geometry,"June 18, 1992",1,1.0,
+cal,train_68,36586aa6293c56dde8ab67878751,learned,"June 18, 1992",1,1.0,
+cal,train_68,36586aa6293c56dde8ab67878751,oracle_menu,"June 18, 1992",1,1.0,
+cal,train_85,14641e151bfc4aaae4f9dc994136,simple_field,"Richmond, Virginia",0,0.0,
+cal,train_85,14641e151bfc4aaae4f9dc994136,geometry,allows,0,0.0,
+cal,train_85,14641e151bfc4aaae4f9dc994136,learned,filter,0,0.0,
+cal,train_85,14641e151bfc4aaae4f9dc994136,oracle_menu,allows,0,0.0,
+cal,train_86,14641e151bfc4aaae4f9dc994136,simple_field,"To: W. E. Claflin Date: June 19, 1990",0,0.0,
+cal,train_86,14641e151bfc4aaae4f9dc994136,geometry,"June 19, 1990",1,1.0,
+cal,train_86,14641e151bfc4aaae4f9dc994136,learned,"June 19, 1990",1,1.0,
+cal,train_86,14641e151bfc4aaae4f9dc994136,oracle_menu,"June 19, 1990",1,1.0,
+cal,train_87,14641e151bfc4aaae4f9dc994136,simple_field,Modifications to Eight-Port Sidestream Instrument,1,1.0,
+cal,train_87,14641e151bfc4aaae4f9dc994136,geometry,Modifications,0,0.0,
+cal,train_87,14641e151bfc4aaae4f9dc994136,learned,Modifications to Eight-Port Sidestream Instrument,1,1.0,
+cal,train_87,14641e151bfc4aaae4f9dc994136,oracle_menu,Modifications to Eight-Port Sidestream Instrument,1,1.0,
+cal,train_88,14641e151bfc4aaae4f9dc994136,simple_field,"To: W. E. Claflin Date: June 19, 1990",0,0.0,
+cal,train_88,14641e151bfc4aaae4f9dc994136,geometry,attenuator,0,0.0,
+cal,train_88,14641e151bfc4aaae4f9dc994136,learned,(Merix,0,0.0,
+cal,train_88,14641e151bfc4aaae4f9dc994136,oracle_menu,attenuator,0,0.0,
+cal,train_125,35c94f14ae40a342da2e503cc8e5,simple_field,-800 1800,0,0.0,
+cal,train_125,35c94f14ae40a342da2e503cc8e5,geometry,ConGUIDE,0,0.0,
+cal,train_125,35c94f14ae40a342da2e503cc8e5,learned,ConGUIDE,0,0.0,
+cal,train_125,35c94f14ae40a342da2e503cc8e5,oracle_menu,coke,1,1.0,
+cal,train_136,35c94f14ae40a342da2e503cc8e5,simple_field,are wholesome beverages pro- remove certain minerals and im-,0,0.0,
+cal,train_136,35c94f14ae40a342da2e503cc8e5,geometry,"short,",0,0.0,
+cal,train_136,35c94f14ae40a342da2e503cc8e5,learned,bonation also enhances a person's,0,0.0,
+cal,train_136,35c94f14ae40a342da2e503cc8e5,oracle_menu,1772,1,1.0,
+cal,train_137,35c94f14ae40a342da2e503cc8e5,simple_field,ADDITIONAL INFORMATION,0,0.0,
+cal,train_137,35c94f14ae40a342da2e503cc8e5,geometry,Company,0,0.0,
+cal,train_137,35c94f14ae40a342da2e503cc8e5,learned,remove certain minerals and im-,0,0.0,
+cal,train_137,35c94f14ae40a342da2e503cc8e5,oracle_menu,laws of more than 155 countries,0,0.7419354838709677,
+cal,train_138,35c94f14ae40a342da2e503cc8e5,simple_field,"treated water, beverage syrup and",0,0.0,
+cal,train_138,35c94f14ae40a342da2e503cc8e5,geometry,"tinctive ""sparkling"" quality and",0,0.0,
+cal,train_138,35c94f14ae40a342da2e503cc8e5,learned,(438-2653),0,0.0,
+cal,train_138,35c94f14ae40a342da2e503cc8e5,oracle_menu,"tinctive ""sparkling"" quality and that ""bubbling"" effect as the drink",0,0.5964912280701755,
+cal,train_140,35c94f14ae40a342da2e503cc8e5,simple_field,dioxide-has been used. Carbon,0,0.0,
+cal,train_140,35c94f14ae40a342da2e503cc8e5,geometry,Coca Cola UST,0,0.8461538461538461,
+cal,train_140,35c94f14ae40a342da2e503cc8e5,learned,A,0,0.0,
+cal,train_140,35c94f14ae40a342da2e503cc8e5,oracle_menu,Coca-cola USA,1,1.0,
+cal,train_142,35c94f14ae40a342da2e503cc8e5,simple_field,capita daily consumption of soft (1-800-438-2653),0,0.0,
+cal,train_142,35c94f14ae40a342da2e503cc8e5,geometry,1979,0,0.0,
+cal,train_142,35c94f14ae40a342da2e503cc8e5,learned,(1-800-438-2653),0,0.0,
+cal,train_142,35c94f14ae40a342da2e503cc8e5,oracle_menu,drinks is approximately two and one-half six-ounce servings. As,0,0.8412698412698413,
+cal,train_144,35c94f14ae40a342da2e503cc8e5,simple_field,57 such servings to equal the Center,0,0.0,
+cal,train_144,35c94f14ae40a342da2e503cc8e5,geometry,Center,0,0.0,
+cal,train_144,35c94f14ae40a342da2e503cc8e5,learned,Consumer Information Center,0,0.0,
+cal,train_144,35c94f14ae40a342da2e503cc8e5,oracle_menu,(1-800-438-2653),1,1.0,
+cal,train_150,35c94f14ae40a342da2e503cc8e5,simple_field,Dear Mr. Thomas :,0,0.6470588235294117,
+cal,train_150,35c94f14ae40a342da2e503cc8e5,geometry,you.,0,0.0,
+cal,train_150,35c94f14ae40a342da2e503cc8e5,learned,"Your interest is appreciated. Sincerely,",0,0.0,
+cal,train_150,35c94f14ae40a342da2e503cc8e5,oracle_menu,Mr. W. Thomas,1,1.0,
+cal,train_151,35c94f14ae40a342da2e503cc8e5,simple_field,Division of,0,0.0,
+cal,train_151,35c94f14ae40a342da2e503cc8e5,geometry,Coca,0,0.0,
+cal,train_151,35c94f14ae40a342da2e503cc8e5,learned,Consumer Correspondence KB: CW,0,0.0,
+cal,train_151,35c94f14ae40a342da2e503cc8e5,oracle_menu,Kimberly Boyer,1,1.0,
+cal,train_152,35c94f14ae40a342da2e503cc8e5,simple_field,"March 4, 1991",1,1.0,
+cal,train_152,35c94f14ae40a342da2e503cc8e5,geometry,Consumer Information Center,0,0.0,
+cal,train_152,35c94f14ae40a342da2e503cc8e5,learned,Consumer Information Center,0,0.0,
+cal,train_152,35c94f14ae40a342da2e503cc8e5,oracle_menu,"March 4, 1991",1,1.0,
+cal,train_160,35c94f14ae40a342da2e503cc8e5,simple_field,asked about phosphoric acid in,0,0.0,
+cal,train_160,35c94f14ae40a342da2e503cc8e5,geometry,in,0,0.0,
+cal,train_160,35c94f14ae40a342da2e503cc8e5,learned,acid,0,0.0,
+cal,train_160,35c94f14ae40a342da2e503cc8e5,oracle_menu,"the mineral phosphorus, which is",0,0.53125,
+cal,train_161,35c94f14ae40a342da2e503cc8e5,simple_field,"products, meats, meat substitutes happens in the mouth. In the",0,0.0,
+cal,train_161,35c94f14ae40a342da2e503cc8e5,geometry,peo-,0,0.0,
+cal,train_161,35c94f14ae40a342da2e503cc8e5,learned,a,0,0.0,
+cal,train_161,35c94f14ae40a342da2e503cc8e5,oracle_menu,peo-,0,0.0,
+cal,train_167,eac9bb2c10f356d7258440b2e5f1,simple_field,"""Beverage",0,0.0,
+cal,train_167,eac9bb2c10f356d7258440b2e5f1,geometry,Refer,0,0.0,
+cal,train_167,eac9bb2c10f356d7258440b2e5f1,learned,.,0,0.0,
+cal,train_167,eac9bb2c10f356d7258440b2e5f1,oracle_menu,Latin America,1,1.0,
+cal,train_168,eac9bb2c10f356d7258440b2e5f1,simple_field,favorable impact of changes in foreign currency exchange rates was primarily due to a weaker U.S.,0,0.0,
+cal,train_168,eac9bb2c10f356d7258440b2e5f1,geometry,The,0,0.0,
+cal,train_168,eac9bb2c10f356d7258440b2e5f1,learned,data,0,0.0,
+cal,train_168,eac9bb2c10f356d7258440b2e5f1,oracle_menu,The,0,0.0,
+cal,train_169,eac9bb2c10f356d7258440b2e5f1,simple_field,volume for the Bottling,0,0.0,
+cal,train_169,eac9bb2c10f356d7258440b2e5f1,geometry,to,0,0.0,
+cal,train_169,eac9bb2c10f356d7258440b2e5f1,learned,&,0,0.0,
+cal,train_169,eac9bb2c10f356d7258440b2e5f1,oracle_menu,to,0,0.0,
+cal,train_170,35c94f14ae40a342da2e503cc8e5,simple_field,Coca-cola USA,0,0.0,
+cal,train_170,35c94f14ae40a342da2e503cc8e5,geometry,Center,0,0.0,
+cal,train_170,35c94f14ae40a342da2e503cc8e5,learned,Coca Cola Ulsys,0,0.0,
+cal,train_170,35c94f14ae40a342da2e503cc8e5,oracle_menu,"Atlanta, Georgia 30301",1,1.0,
+cal,train_171,35c94f14ae40a342da2e503cc8e5,simple_field,Coca-cola USA,0,0.0,
+cal,train_171,35c94f14ae40a342da2e503cc8e5,geometry,Company,0,0.0,
+cal,train_171,35c94f14ae40a342da2e503cc8e5,learned,"Atlanta, Georgia 30301",0,0.0,
+cal,train_171,35c94f14ae40a342da2e503cc8e5,oracle_menu,Company,0,0.0,
+cal,train_184,18fbd2727f4b7445f4a653cde046,simple_field,"Dear Michael Jacobson,",0,0.7272727272727273,
+cal,train_184,18fbd2727f4b7445f4a653cde046,geometry,hustled,0,0.0,
+cal,train_184,18fbd2727f4b7445f4a653cde046,learned,I,0,0.0,
+cal,train_184,18fbd2727f4b7445f4a653cde046,oracle_menu,"Dear Michael Jacobson,",0,0.7272727272727273,
+cal,train_185,18fbd2727f4b7445f4a653cde046,simple_field,17 March 1975,1,1.0,
+cal,train_185,18fbd2727f4b7445f4a653cde046,geometry,hustled,0,0.0,
+cal,train_185,18fbd2727f4b7445f4a653cde046,learned,I,0,0.0,
+cal,train_185,18fbd2727f4b7445f4a653cde046,oracle_menu,17 March 1975,1,1.0,
+cal,train_186,18fbd2727f4b7445f4a653cde046,simple_field,P.s. Endowed is most recent Fayette,0,0.0,
+cal,train_186,18fbd2727f4b7445f4a653cde046,geometry,trade,0,0.0,
+cal,train_186,18fbd2727f4b7445f4a653cde046,learned,I,0,0.0,
+cal,train_186,18fbd2727f4b7445f4a653cde046,oracle_menu,trade,0,0.0,
+cal,train_188,18fbd2727f4b7445f4a653cde046,simple_field,fill in and mail the coupon below. Or,0,0.0,
+cal,train_188,18fbd2727f4b7445f4a653cde046,geometry,fill in and mail the coupon below. Or,0,0.0,
+cal,train_188,18fbd2727f4b7445f4a653cde046,learned,1,0,0.0,
+cal,train_188,18fbd2727f4b7445f4a653cde046,oracle_menu,is available for $3.50. For your copy:,0,0.6052631578947368,
+cal,train_189,18fbd2727f4b7445f4a653cde046,simple_field,dle elementary school level children,0,0.7346938775510203,
+cal,train_189,18fbd2727f4b7445f4a653cde046,geometry,The,0,0.0,
+cal,train_189,18fbd2727f4b7445f4a653cde046,learned,1,0,0.0,
+cal,train_189,18fbd2727f4b7445f4a653cde046,oracle_menu,dle elementary school level children and older.,0,0.9183673469387755,
+cal,train_197,a0d8a5d21715e155833009a1f611,simple_field,given few details and were sworn to,0,0.0,
+cal,train_197,a0d8a5d21715e155833009a1f611,geometry,not,0,0.0,
+cal,train_197,a0d8a5d21715e155833009a1f611,learned,"Pepsico, which is marketing Slice",0,0.0,
+cal,train_197,a0d8a5d21715e155833009a1f611,oracle_menu,"Atlanta,",0,0.875,
+cal,train_198,a0d8a5d21715e155833009a1f611,simple_field,most significant soft drink develop- going to make the move to challenge,0,0.0,
+cal,train_198,a0d8a5d21715e155833009a1f611,geometry,trying,0,0.0,
+cal,train_198,a0d8a5d21715e155833009a1f611,learned,a,0,0.0,
+cal,train_198,a0d8a5d21715e155833009a1f611,oracle_menu,trying,0,0.0,
+cal,train_207,2a48612cfa47ef25c69592a40772,simple_field,"and, of course, we would have no record of this material.",0,0.0,
+cal,train_207,2a48612cfa47ef25c69592a40772,geometry,"bottlers,",1,1.0,
+cal,train_207,2a48612cfa47ef25c69592a40772,learned,A,0,0.0,
+cal,train_207,2a48612cfa47ef25c69592a40772,oracle_menu,"bottlers,",1,1.0,
+cal,train_217,6aad3e257b77c81295f51e2a6856,simple_field,15-Aug-06 ANNA H 15102 ACTOS 15MG 6/7CT BLISTER/SLV C11705 Jeff,0,0.0,
+cal,train_217,6aad3e257b77c81295f51e2a6856,geometry,ACTOS 15MG 6/7CT BLISTER/SLV C11705,0,0.0,
+cal,train_217,6aad3e257b77c81295f51e2a6856,learned,ACTOS 15MG 6/7CT BLISTER/SLV C11705,0,0.0,
+cal,train_217,6aad3e257b77c81295f51e2a6856,oracle_menu,ACTOS 15MG 6/7CT BLISTER/SLV C11705,0,0.0,
+cal,train_224,e54ab5284fc24b20e4c40555a069,simple_field,"December 4, 1978",0,0.0,
+cal,train_224,e54ab5284fc24b20e4c40555a069,geometry,the,0,0.0,
+cal,train_224,e54ab5284fc24b20e4c40555a069,learned,and the hearings themselves. In the next six months the Agency approach to analyzing,0,0.0,
+cal,train_224,e54ab5284fc24b20e4c40555a069,oracle_menu,the,0,0.0,
+cal,train_227,2fe8e71ea6378af8f54ebd74c9f0,simple_field,Of HEALTH,0,0.0,
+cal,train_227,2fe8e71ea6378af8f54ebd74c9f0,geometry,the,0,0.0,
+cal,train_227,2fe8e71ea6378af8f54ebd74c9f0,learned,I,0,0.0,
+cal,train_227,2fe8e71ea6378af8f54ebd74c9f0,oracle_menu,\ Mr. John R. Alm,0,0.8823529411764706,
+cal,train_228,2fe8e71ea6378af8f54ebd74c9f0,simple_field,President and Chief Operating Officer,1,1.0,
+cal,train_228,2fe8e71ea6378af8f54ebd74c9f0,geometry,\,0,0.0,
+cal,train_228,2fe8e71ea6378af8f54ebd74c9f0,learned,\,0,0.0,
+cal,train_228,2fe8e71ea6378af8f54ebd74c9f0,oracle_menu,President and Chief Operating Officer,1,1.0,
+cal,train_229,2fe8e71ea6378af8f54ebd74c9f0,simple_field,"Americans live longer, better and healthier lives.",0,0.8620689655172413,
+cal,train_229,2fe8e71ea6378af8f54ebd74c9f0,geometry,HealthierUS,0,0.0,
+cal,train_229,2fe8e71ea6378af8f54ebd74c9f0,learned,"Americans live longer, better and healthier lives.",0,0.8620689655172413,
+cal,train_229,2fe8e71ea6378af8f54ebd74c9f0,oracle_menu,"Americans live longer, better and healthier lives.",0,0.8620689655172413,
+cal,train_230,2fe8e71ea6378af8f54ebd74c9f0,simple_field,Thank you for your letter regarding our recent meeting concerning the nation's obesity epidemic. I,0,0.0,
+cal,train_230,2fe8e71ea6378af8f54ebd74c9f0,geometry,the,0,0.0,
+cal,train_230,2fe8e71ea6378af8f54ebd74c9f0,learned,I,0,0.0,
+cal,train_230,2fe8e71ea6378af8f54ebd74c9f0,oracle_menu,the,0,0.0,
+cal,train_232,2a48612cfa47ef25c69592a40772,simple_field,song cause,0,0.0,
+cal,train_232,2a48612cfa47ef25c69592a40772,geometry,cause,0,0.0,
+cal,train_232,2a48612cfa47ef25c69592a40772,learned,I,0,0.0,
+cal,train_232,2a48612cfa47ef25c69592a40772,oracle_menu,it cools my throat ...,0,0.8181818181818181,
+cal,train_234,2489f5ff4af980a087bdd3952a46,simple_field,"Washington Ecology Center -3- November 1, 1972",0,0.0,
+cal,train_234,2489f5ff4af980a087bdd3952a46,geometry,Ms. Catherine Lerza,0,0.0,
+cal,train_234,2489f5ff4af980a087bdd3952a46,learned,Ms. Catherine Lerza Washington Ecology Center,0,0.0,
+cal,train_234,2489f5ff4af980a087bdd3952a46,oracle_menu,"November 1, 1972",1,1.0,
+cal,train_235,2489f5ff4af980a087bdd3952a46,simple_field,Ms. Catherine Lerza,0,0.0,
+cal,train_235,2489f5ff4af980a087bdd3952a46,geometry,our,0,0.0,
+cal,train_235,2489f5ff4af980a087bdd3952a46,learned,"Again, we appreciate your interest in our developments and hope the above will be helpful.",0,0.0,
+cal,train_235,2489f5ff4af980a087bdd3952a46,oracle_menu,Public Relations Assistant,1,1.0,
+cal,train_236,2489f5ff4af980a087bdd3952a46,simple_field,The CocaCola Company,0,0.0,
+cal,train_236,2489f5ff4af980a087bdd3952a46,geometry,program,0,0.0,
+cal,train_236,2489f5ff4af980a087bdd3952a46,learned,1734,0,0.0,
+cal,train_236,2489f5ff4af980a087bdd3952a46,oracle_menu,Ms. Catherine Lerza,1,1.0,
+cal,train_237,2489f5ff4af980a087bdd3952a46,simple_field,"ning in 1968, it was test-marketed in chocolate and caramel flavors",0,0.0,
+cal,train_237,2489f5ff4af980a087bdd3952a46,geometry,Saci,1,1.0,
+cal,train_237,2489f5ff4af980a087bdd3952a46,learned,"ning in 1968, it was test-marketed in chocolate and caramel flavors",0,0.0,
+cal,train_237,2489f5ff4af980a087bdd3952a46,oracle_menu,Saci,1,1.0,
+cal,train_238,2489f5ff4af980a087bdd3952a46,simple_field,"Washington Ecology Center -3- November 1, 1972",0,0.0,
+cal,train_238,2489f5ff4af980a087bdd3952a46,geometry,our,0,0.0,
+cal,train_238,2489f5ff4af980a087bdd3952a46,learned,and,0,0.0,
+cal,train_238,2489f5ff4af980a087bdd3952a46,oracle_menu,-3-,1,1.0,
+cal,train_249,1f1f91e42050384cfff49ef25f50,simple_field,Source: https://www.industrydocuments.ucsf.edu/docs/pkpj0226,0,0.0,
+cal,train_249,1f1f91e42050384cfff49ef25f50,geometry,Series,0,0.0,
+cal,train_249,1f1f91e42050384cfff49ef25f50,learned,.,0,0.0,
+cal,train_249,1f1f91e42050384cfff49ef25f50,oracle_menu,Soft Drink Ingredient Series,1,1.0,
+cal,train_250,1f1f91e42050384cfff49ef25f50,simple_field,Source: https://www.industrydocuments.ucsf.edu/docs/pkpj0226,0,0.0,
+cal,train_250,1f1f91e42050384cfff49ef25f50,geometry,Soft,0,0.0,
+cal,train_250,1f1f91e42050384cfff49ef25f50,learned,1,0,0.0,
+cal,train_250,1f1f91e42050384cfff49ef25f50,oracle_menu,Soft,0,0.0,
+cal,train_251,1f1f91e42050384cfff49ef25f50,simple_field,ARRI1 1987,0,0.0,
+cal,train_251,1f1f91e42050384cfff49ef25f50,geometry,ARRI1 1987,0,0.0,
+cal,train_251,1f1f91e42050384cfff49ef25f50,learned,1,0,0.0,
+cal,train_251,1f1f91e42050384cfff49ef25f50,oracle_menu,ARRI1 1987,0,0.0,
+cal,train_264,182bdb12e8fbee92dfb4d47f1120,simple_field,"July 28, 1972",1,1.0,
+cal,train_264,182bdb12e8fbee92dfb4d47f1120,geometry,the,0,0.0,
+cal,train_264,182bdb12e8fbee92dfb4d47f1120,learned,1346,0,0.0,
+cal,train_264,182bdb12e8fbee92dfb4d47f1120,oracle_menu,"July 28, 1972",1,1.0,
+cal,train_270,1f1f91e42050384cfff49ef25f50,simple_field,relation to birth defects reinforce the,0,0.0,
+cal,train_270,1f1f91e42050384cfff49ef25f50,geometry,Nutrition,0,0.0,
+cal,train_270,1f1f91e42050384cfff49ef25f50,learned,"20,",0,0.0,
+cal,train_270,1f1f91e42050384cfff49ef25f50,oracle_menu,Nutrition,0,0.0,
+cal,train_273,1f1f91e42050384cfff49ef25f50,simple_field,"More Information 7. Neims, A. H., and R. W. von Borstel,",0,0.0,
+cal,train_273,1f1f91e42050384cfff49ef25f50,geometry,of,0,0.0,
+cal,train_273,1f1f91e42050384cfff49ef25f50,learned,"text, University of Florida, July 18,",0,0.5675675675675675,
+cal,train_273,1f1f91e42050384cfff49ef25f50,oracle_menu,"text, University of Florida, July 18,",0,0.5675675675675675,
+cal,train_274,1f1f91e42050384cfff49ef25f50,simple_field,"N.Y., 1983",0,0.0,
+cal,train_274,1f1f91e42050384cfff49ef25f50,geometry,Nutrition,0,0.0,
+cal,train_274,1f1f91e42050384cfff49ef25f50,learned,"20,",0,0.0,
+cal,train_274,1f1f91e42050384cfff49ef25f50,oracle_menu,1983,1,1.0,
+cal,train_275,182bdb12e8fbee92dfb4d47f1120,simple_field,Source: https://www.industrydocuments.ucsf.edu/docs/Ihpj0226,0,0.0,
+cal,train_275,182bdb12e8fbee92dfb4d47f1120,geometry,Director,0,0.0,
+cal,train_275,182bdb12e8fbee92dfb4d47f1120,learned,Director,0,0.0,
+cal,train_275,182bdb12e8fbee92dfb4d47f1120,oracle_menu,Robert L. Goldsmith,1,1.0,
+cal,train_276,7af4d99fe14c7694a878664711de,simple_field,Food and Drug Administration,0,0.0,
+cal,train_276,7af4d99fe14c7694a878664711de,geometry,78N-0158,1,1.0,
+cal,train_276,7af4d99fe14c7694a878664711de,learned,78N-0158,1,1.0,
+cal,train_276,7af4d99fe14c7694a878664711de,oracle_menu,78N-0158,1,1.0,
+cal,train_279,7af4d99fe14c7694a878664711de,simple_field,"September 27, 1978",1,1.0,
+cal,train_279,7af4d99fe14c7694a878664711de,geometry,Docket No. 78N-0158,0,0.0,
+cal,train_279,7af4d99fe14c7694a878664711de,learned,Docket No. 78N-0158,0,0.0,
+cal,train_279,7af4d99fe14c7694a878664711de,oracle_menu,"September 27, 1978",1,1.0,
+cal,train_281,1f1f91e42050384cfff49ef25f50,simple_field,Historical Background,1,1.0,
+cal,train_281,1f1f91e42050384cfff49ef25f50,geometry,Historical Background,1,1.0,
+cal,train_281,1f1f91e42050384cfff49ef25f50,learned,Historical Background,1,1.0,
+cal,train_281,1f1f91e42050384cfff49ef25f50,oracle_menu,Historical Background,1,1.0,
+cal,train_283,1f1f91e42050384cfff49ef25f50,simple_field,sumed by humans. People the world over,0,0.0,
+cal,train_283,1f1f91e42050384cfff49ef25f50,geometry,have enjoyed beverages made from these,0,0.0,
+cal,train_283,1f1f91e42050384cfff49ef25f50,learned,sumed by humans. People the world over,0,0.0,
+cal,train_283,1f1f91e42050384cfff49ef25f50,oracle_menu,have enjoyed beverages made from these,0,0.0,
+cal,train_287,1f1f91e42050384cfff49ef25f50,simple_field,"the world. Coffee beans, tea leaves, kola",0,0.0,
+cal,train_287,1f1f91e42050384cfff49ef25f50,geometry,"the world. Coffee beans, tea leaves, kola",0,0.0,
+cal,train_287,1f1f91e42050384cfff49ef25f50,learned,"more than 60 plant species throughout the world. Coffee beans, tea leaves, kola",0,0.0,
+cal,train_287,1f1f91e42050384cfff49ef25f50,oracle_menu,Caffeine,1,1.0,
+cal,train_291,1f1f91e42050384cfff49ef25f50,simple_field,legendary Chinese Emperor Shen Nung,0,0.7142857142857143,
+cal,train_291,1f1f91e42050384cfff49ef25f50,geometry,legendary Chinese Emperor Shen Nung,0,0.7142857142857143,
+cal,train_291,1f1f91e42050384cfff49ef25f50,learned,legendary Chinese Emperor Shen Nung,0,0.7142857142857143,
+cal,train_291,1f1f91e42050384cfff49ef25f50,oracle_menu,legendary Chinese Emperor Shen Nung,0,0.7142857142857143,
+cal,train_297,1f1f91e42050384cfff49ef25f50,simple_field,drink by the Aztec Emperor Montezuma.,0,0.0,
+cal,train_297,1f1f91e42050384cfff49ef25f50,geometry,Small amounts of caffeine have been used,0,0.0,
+cal,train_297,1f1f91e42050384cfff49ef25f50,learned,a,0,0.0,
+cal,train_297,1f1f91e42050384cfff49ef25f50,oracle_menu,"A.D. In 1519, the Spanish Conquerors",0,0.6111111111111112,
+cal,train_304,07e8741046947fc628c47577d2d9,simple_field,High,1,1.0,
+cal,train_304,07e8741046947fc628c47577d2d9,geometry,Nathaniel,0,0.0,
+cal,train_304,07e8741046947fc628c47577d2d9,learned,AM,0,0.0,
+cal,train_304,07e8741046947fc628c47577d2d9,oracle_menu,High,1,1.0,
+cal,train_306,07e8741046947fc628c47577d2d9,simple_field,800-891-890,0,0.0,
+cal,train_306,07e8741046947fc628c47577d2d9,geometry,the,0,0.0,
+cal,train_306,07e8741046947fc628c47577d2d9,learned,from,0,0.0,
+cal,train_306,07e8741046947fc628c47577d2d9,oracle_menu,the,0,0.0,
+cal,train_307,07e8741046947fc628c47577d2d9,simple_field,800-891-890,0,0.0,
+cal,train_307,07e8741046947fc628c47577d2d9,geometry,Actos,0,0.0,
+cal,train_307,07e8741046947fc628c47577d2d9,learned,a,0,0.0,
+cal,train_307,07e8741046947fc628c47577d2d9,oracle_menu,Actos,0,0.0,
+cal,train_313,7709531988d770aa3f881528535b,simple_field,Draft Agenda,1,1.0,
+cal,train_313,7709531988d770aa3f881528535b,geometry,Draft Agenda,1,1.0,
+cal,train_313,7709531988d770aa3f881528535b,learned,o,0,0.0,
+cal,train_313,7709531988d770aa3f881528535b,oracle_menu,Draft Agenda,1,1.0,
+cal,train_314,7709531988d770aa3f881528535b,simple_field,00-9:00),0,0.6666666666666667,
+cal,train_314,7709531988d770aa3f881528535b,geometry,(8:00-9:00),0,0.8181818181818181,
+cal,train_314,7709531988d770aa3f881528535b,learned,o,0,0.0,
+cal,train_314,7709531988d770aa3f881528535b,oracle_menu,(8:00-9:00),0,0.8181818181818181,
+cal,train_330,b2617015b98fa1f9fbf8a4686a65,simple_field,SIXTH OBJECTION,1,1.0,
+cal,train_330,b2617015b98fa1f9fbf8a4686a65,geometry,SIXTH OBJECTION,1,1.0,
+cal,train_330,b2617015b98fa1f9fbf8a4686a65,learned,w,0,0.0,
+cal,train_330,b2617015b98fa1f9fbf8a4686a65,oracle_menu,SIXTH OBJECTION,1,1.0,
+cal,train_331,b2617015b98fa1f9fbf8a4686a65,simple_field,"Supplemental Interrogatory No. 2: During a July 25, 2013 hearing before Judge Patrick",0,0.0,
+cal,train_331,b2617015b98fa1f9fbf8a4686a65,geometry,Patrick,0,0.5384615384615384,
+cal,train_331,b2617015b98fa1f9fbf8a4686a65,learned,Patrick,0,0.5384615384615384,
+cal,train_331,b2617015b98fa1f9fbf8a4686a65,oracle_menu,Patrick,0,0.5384615384615384,
+cal,train_332,b2617015b98fa1f9fbf8a4686a65,simple_field,"During a July 25, 2013 hearing before Judge Patrick",0,0.0,
+cal,train_332,b2617015b98fa1f9fbf8a4686a65,geometry,these,0,0.0,
+cal,train_332,b2617015b98fa1f9fbf8a4686a65,learned,"During a July 25, 2013 hearing before Judge Patrick",0,0.0,
+cal,train_332,b2617015b98fa1f9fbf8a4686a65,oracle_menu,these,0,0.0,
+cal,train_333,b2617015b98fa1f9fbf8a4686a65,simple_field,"Response: In addition to the General Objections, Takeda objects to Supplemental Interrogatory",0,0.0,
+cal,train_333,b2617015b98fa1f9fbf8a4686a65,geometry,Patrick,0,0.0,
+cal,train_333,b2617015b98fa1f9fbf8a4686a65,learned,a,0,0.0,
+cal,train_333,b2617015b98fa1f9fbf8a4686a65,oracle_menu,Patrick,0,0.0,
+cal,train_335,0cf966004e6fbf271467aaaf64d2,simple_field,One Takeda Parkway,0,0.0,
+cal,train_335,0cf966004e6fbf271467aaaf64d2,geometry,the,0,0.0,
+cal,train_335,0cf966004e6fbf271467aaaf64d2,learned,9/25/12,0,0.0,
+cal,train_335,0cf966004e6fbf271467aaaf64d2,oracle_menu,the,0,0.0,
+cal,train_337,0cf966004e6fbf271467aaaf64d2,simple_field,"Takeda Global Research & Development Center, Inc. RECEIVED",0,0.0,
+cal,train_337,0cf966004e6fbf271467aaaf64d2,geometry,21-073/S-026,0,0.0,
+cal,train_337,0cf966004e6fbf271467aaaf64d2,learned,21-073/S-026,0,0.0,
+cal,train_337,0cf966004e6fbf271467aaaf64d2,oracle_menu,application,0,0.55,
+cal,train_338,e20065c2630626ec50c1df7e97a9,simple_field,"August 16, 1999",1,1.0,
+cal,train_338,e20065c2630626ec50c1df7e97a9,geometry,Lilly,0,0.0,
+cal,train_338,e20065c2630626ec50c1df7e97a9,learned,2,0,0.0,
+cal,train_338,e20065c2630626ec50c1df7e97a9,oracle_menu,"August 16, 1999",1,1.0,
+cal,train_339,0cf966004e6fbf271467aaaf64d2,simple_field,One Takeda Parkway,0,0.0,
+cal,train_339,0cf966004e6fbf271467aaaf64d2,geometry,Public Health Service,0,0.0,
+cal,train_339,0cf966004e6fbf271467aaaf64d2,learned,Food and Drug Administration,0,0.0,
+cal,train_339,0cf966004e6fbf271467aaaf64d2,oracle_menu,"Attention: Mary Jo Pritza, MPH, PharmD",0,0.7105263157894737,
+cal,train_340,e20065c2630626ec50c1df7e97a9,simple_field,Eli Lilly and Company,0,0.0,
+cal,train_340,e20065c2630626ec50c1df7e97a9,geometry,amend,0,0.0,
+cal,train_340,e20065c2630626ec50c1df7e97a9,learned,1,0,0.0,
+cal,train_340,e20065c2630626ec50c1df7e97a9,oracle_menu,amend,0,0.0,
+cal,train_341,e20065c2630626ec50c1df7e97a9,simple_field,"dated December 14, 1998 (the ""Agreement"").",0,0.0,
+cal,train_341,e20065c2630626ec50c1df7e97a9,geometry,force,0,0.0,
+cal,train_341,e20065c2630626ec50c1df7e97a9,learned,force,0,0.0,
+cal,train_341,e20065c2630626ec50c1df7e97a9,oracle_menu,force,0,0.0,
+cal,train_342,0cf966004e6fbf271467aaaf64d2,simple_field,DEPARTMENT OF HEALTH & HUMAN SERVICES Public Health Service,0,0.0,
+cal,train_342,0cf966004e6fbf271467aaaf64d2,geometry,endpoint,0,0.0,
+cal,train_342,0cf966004e6fbf271467aaaf64d2,learned,endpoint.,0,0.0,
+cal,train_342,0cf966004e6fbf271467aaaf64d2,oracle_menu,endpoint,0,0.0,
+cal,train_343,e20065c2630626ec50c1df7e97a9,simple_field,"dated December 14, 1998 (the ""Agreement"").",0,0.0,
+cal,train_343,e20065c2630626ec50c1df7e97a9,geometry,Agreement,0,0.0,
+cal,train_343,e20065c2630626ec50c1df7e97a9,learned,RE: Amendment #1 to Co-Promotion Agreement,0,0.0,
+cal,train_343,e20065c2630626ec50c1df7e97a9,oracle_menu,Agreement,0,0.0,
+cal,train_356,90b543622056875f4a4afb190c7f,simple_field,"Takeda Pharmaceuticals U.S.A., Inc.",0,0.0,
+cal,train_356,90b543622056875f4a4afb190c7f,geometry,"Takeda Pharmaceuticals U.S.A., Inc.",0,0.0,
+cal,train_356,90b543622056875f4a4afb190c7f,learned,"Takeda Pharmaceuticals U.S.A., Inc. Address : One Takeda Parkway, Deerfield, IL 60015, U.S.A",0,0.0,
+cal,train_356,90b543622056875f4a4afb190c7f,oracle_menu,Stacey Dixon Calahan,1,1.0,
+cal,train_391,6038cfbb9f89852aed8b19f0cd35,simple_field,Confidential - Subject to Protective Ordettps://www.indusir SizetheFts ew/Heats.ucsf.edu/docs/zfkf0226 TAK-TYNANJ-00043882,0,0.0,
+cal,train_391,6038cfbb9f89852aed8b19f0cd35,geometry,Pursuant,0,0.0,
+cal,train_391,6038cfbb9f89852aed8b19f0cd35,learned,"Regulations, Chapter 1, TGRD is required to notify its vendors that certain federal contract",0,0.0,
+cal,train_391,6038cfbb9f89852aed8b19f0cd35,oracle_menu,"Chairman, Division of Clinical Research",0,0.5641025641025641,
+cal,train_392,6038cfbb9f89852aed8b19f0cd35,simple_field,"Takeda Global Research & Development Center, Inc.",0,0.0,
+cal,train_392,6038cfbb9f89852aed8b19f0cd35,geometry,Please,0,0.0,
+cal,train_392,6038cfbb9f89852aed8b19f0cd35,learned,a,0,0.0,
+cal,train_392,6038cfbb9f89852aed8b19f0cd35,oracle_menu,"Richard A. Rudick, M.D.",1,1.0,
+cal,train_393,6038cfbb9f89852aed8b19f0cd35,simple_field,UCF - OFFICE,0,0.0,
+cal,train_393,6038cfbb9f89852aed8b19f0cd35,geometry,Title,0,0.0,
+cal,train_393,6038cfbb9f89852aed8b19f0cd35,learned,UCF - OFFICE,0,0.0,
+cal,train_393,6038cfbb9f89852aed8b19f0cd35,oracle_menu,Title,0,0.0,
+cal,train_418,fb270bef29474bf7c9a55af8edf2,simple_field,From: PLK RCC1 Date and time 10/27/93 09 : 36:07,0,0.0,
+cal,train_418,fb270bef29474bf7c9a55af8edf2,geometry,10/27/93 09 : 36:07,0,0.8947368421052632,
+cal,train_418,fb270bef29474bf7c9a55af8edf2,learned,10/27/93 09 : 36:07,0,0.8947368421052632,
+cal,train_418,fb270bef29474bf7c9a55af8edf2,oracle_menu,10/27/93 09 : 36:07,0,0.8947368421052632,
+cal,train_419,fb270bef29474bf7c9a55af8edf2,simple_field,Pioglitazone statement,1,1.0,
+cal,train_419,fb270bef29474bf7c9a55af8edf2,geometry,by,0,0.0,
+cal,train_419,fb270bef29474bf7c9a55af8edf2,learned,endorsement,0,0.0,
+cal,train_419,fb270bef29474bf7c9a55af8edf2,oracle_menu,by,0,0.0,
+cal,train_420,fb270bef29474bf7c9a55af8edf2,simple_field,From: PLK RCC1 Date and time 10/27/93 09 : 36:07,0,0.0,
+cal,train_420,fb270bef29474bf7c9a55af8edf2,geometry,address,0,0.0,
+cal,train_420,fb270bef29474bf7c9a55af8edf2,learned,-,0,0.0,
+cal,train_420,fb270bef29474bf7c9a55af8edf2,oracle_menu,address,0,0.0,
+cal,train_421,fb270bef29474bf7c9a55af8edf2,simple_field,44 * * *,0,0.0,
+cal,train_421,fb270bef29474bf7c9a55af8edf2,geometry,by,0,0.0,
+cal,train_421,fb270bef29474bf7c9a55af8edf2,learned,10/27/93 09 : 36:07,0,0.0,
+cal,train_421,fb270bef29474bf7c9a55af8edf2,oracle_menu,10/27/93,0,0.875,
+cal,train_422,fb270bef29474bf7c9a55af8edf2,simple_field,44 * * *,0,0.0,
+cal,train_422,fb270bef29474bf7c9a55af8edf2,geometry,by,0,0.0,
+cal,train_422,fb270bef29474bf7c9a55af8edf2,learned,10/27/93 09 : 36:07,0,0.0,
+cal,train_422,fb270bef29474bf7c9a55af8edf2,oracle_menu,by,0,0.0,
+cal,train_423,fb270bef29474bf7c9a55af8edf2,simple_field,From: PLK RCC1 Date and time 10/27/93 09 : 36:07,0,0.0,
+cal,train_423,fb270bef29474bf7c9a55af8edf2,geometry,address,0,0.0,
+cal,train_423,fb270bef29474bf7c9a55af8edf2,learned,-,0,0.0,
+cal,train_423,fb270bef29474bf7c9a55af8edf2,oracle_menu,address,0,0.0,
+cal,train_444,7d91c5b5431b51068f8a51e3abb9,simple_field,20 April 2006 Time: 4:00pm - 5:00pm,0,0.0,
+cal,train_444,7d91c5b5431b51068f8a51e3abb9,geometry,20 April 2006,1,1.0,
+cal,train_444,7d91c5b5431b51068f8a51e3abb9,learned,20 April 2006,1,1.0,
+cal,train_444,7d91c5b5431b51068f8a51e3abb9,oracle_menu,20 April 2006,1,1.0,
+cal,train_445,7d91c5b5431b51068f8a51e3abb9,simple_field,Place: Meeting Room 403,0,0.0,
+cal,train_445,7d91c5b5431b51068f8a51e3abb9,geometry,for,0,0.0,
+cal,train_445,7d91c5b5431b51068f8a51e3abb9,learned,- 5:00pm,0,0.5333333333333333,
+cal,train_445,7d91c5b5431b51068f8a51e3abb9,oracle_menu,4:00pm - 5:00pm,1,1.0,
+cal,train_446,7d91c5b5431b51068f8a51e3abb9,simple_field,Meeting Room 403,1,1.0,
+cal,train_446,7d91c5b5431b51068f8a51e3abb9,geometry,Meeting,0,0.0,
+cal,train_446,7d91c5b5431b51068f8a51e3abb9,learned,Meeting Room 403,1,1.0,
+cal,train_446,7d91c5b5431b51068f8a51e3abb9,oracle_menu,Meeting Room 403,1,1.0,
+cal,train_448,7d91c5b5431b51068f8a51e3abb9,simple_field,Andy will request a literature search for any new articles regarding PPARs and nonclinical bladder data.,0,0.0,
+cal,train_448,7d91c5b5431b51068f8a51e3abb9,geometry,Mondira,1,1.0,
+cal,train_448,7d91c5b5431b51068f8a51e3abb9,learned,a,0,0.0,
+cal,train_448,7d91c5b5431b51068f8a51e3abb9,oracle_menu,Mondira,1,1.0,
+cal,train_449,7d91c5b5431b51068f8a51e3abb9,simple_field,Any new nonclinical data regarding PPAR agonists and bladder safety,0,0.0,
+cal,train_449,7d91c5b5431b51068f8a51e3abb9,geometry,Andy.,0,0.0,
+cal,train_449,7d91c5b5431b51068f8a51e3abb9,learned,A,0,0.0,
+cal,train_449,7d91c5b5431b51068f8a51e3abb9,oracle_menu,Andy.,0,0.0,
+cal,train_450,546a1f5fc7ff6a21ec254c6b7175,simple_field,"Male rat urine has a very high protein content, which is a function of sex",0,0.0,
+cal,train_450,546a1f5fc7ff6a21ec254c6b7175,geometry,>,0,0.0,
+cal,train_450,546a1f5fc7ff6a21ec254c6b7175,learned,>,0,0.0,
+cal,train_450,546a1f5fc7ff6a21ec254c6b7175,oracle_menu,>,0,0.0,
+cal,train_451,546a1f5fc7ff6a21ec254c6b7175,simple_field,"Because rats are quadropeds, they do not eliminate calculi as humans do",0,0.0,
+cal,train_451,546a1f5fc7ff6a21ec254c6b7175,geometry,MDL,0,0.0,
+cal,train_451,546a1f5fc7ff6a21ec254c6b7175,learned,03/06/13,0,0.0,
+cal,train_451,546a1f5fc7ff6a21ec254c6b7175,oracle_menu,MDL,0,0.0,
+cal,train_452,546a1f5fc7ff6a21ec254c6b7175,simple_field,"authorities initially determined this to be quite low; however, Dr. Cohen",0,0.0,
+cal,train_452,546a1f5fc7ff6a21ec254c6b7175,geometry,MDL,0,0.0,
+cal,train_452,546a1f5fc7ff6a21ec254c6b7175,learned,03/06/13,0,0.0,
+cal,train_452,546a1f5fc7ff6a21ec254c6b7175,oracle_menu,0.61.,0,0.8,
+cal,train_453,546a1f5fc7ff6a21ec254c6b7175,simple_field,The correlation observed in Cohen's paper is 0.61. The European,0,0.0,
+cal,train_453,546a1f5fc7ff6a21ec254c6b7175,geometry,The correlation observed in Cohen's paper is 0.61. The European,0,0.0,
+cal,train_453,546a1f5fc7ff6a21ec254c6b7175,learned,The correlation observed in Cohen's paper is 0.61. The European,0,0.0,
+cal,train_453,546a1f5fc7ff6a21ec254c6b7175,oracle_menu,The correlation observed in Cohen's paper is 0.61. The European,0,0.0,
+cal,train_465,b118ea488b3bf4fff3254d36e45b,simple_field,ACTOS FDA RESPONSE TASK FORCE-TPNA,1,1.0,
+cal,train_465,b118ea488b3bf4fff3254d36e45b,geometry,124-13 px,0,0.0,
+cal,train_465,b118ea488b3bf4fff3254d36e45b,learned,124-13,0,0.0,
+cal,train_465,b118ea488b3bf4fff3254d36e45b,oracle_menu,ACTOS FDA RESPONSE TASK FORCE-TPNA,1,1.0,
+cal,train_466,b118ea488b3bf4fff3254d36e45b,simple_field,1. They requested us to propose a method by which to monitor bladder toxicity in,0,0.0,
+cal,train_466,b118ea488b3bf4fff3254d36e45b,geometry,data,0,0.0,
+cal,train_466,b118ea488b3bf4fff3254d36e45b,learned,3,1,1.0,
+cal,train_466,b118ea488b3bf4fff3254d36e45b,oracle_menu,3,1,1.0,
+cal,train_467,b118ea488b3bf4fff3254d36e45b,simple_field,plan,0,0.0,
+cal,train_467,b118ea488b3bf4fff3254d36e45b,geometry,which,0,0.0,
+cal,train_467,b118ea488b3bf4fff3254d36e45b,learned,(long,0,0.0,
+cal,train_467,b118ea488b3bf4fff3254d36e45b,oracle_menu,monitoring,0,0.6666666666666667,
+cal,train_468,b118ea488b3bf4fff3254d36e45b,simple_field,labeling.,0,0.0,
+cal,train_468,b118ea488b3bf4fff3254d36e45b,geometry,is,0,0.0,
+cal,train_468,b118ea488b3bf4fff3254d36e45b,learned,trial,0,0.0,
+cal,train_468,b118ea488b3bf4fff3254d36e45b,oracle_menu,is,0,0.0,
+cal,train_469,26cd73eae651c53c35a565673645,simple_field,"August 1, 2002 Page 7 of 7",0,0.5384615384615384,
+cal,train_469,26cd73eae651c53c35a565673645,geometry,"August 1, 2002",1,1.0,
+cal,train_469,26cd73eae651c53c35a565673645,learned,"August 1, 2002",1,1.0,
+cal,train_469,26cd73eae651c53c35a565673645,oracle_menu,"August 1, 2002",1,1.0,
+cal,train_471,26cd73eae651c53c35a565673645,simple_field,8. COMPETITIVE INTELLIGENCE,0,0.0,
+cal,train_471,26cd73eae651c53c35a565673645,geometry,-,0,0.0,
+cal,train_471,26cd73eae651c53c35a565673645,learned,-,0,0.0,
+cal,train_471,26cd73eae651c53c35a565673645,oracle_menu,August,0,0.75,
+cal,train_476,546a1f5fc7ff6a21ec254c6b7175,simple_field,Offered to conduct a case control study post-approval,0,0.0,
+cal,train_476,546a1f5fc7ff6a21ec254c6b7175,geometry,Offered to conduct a case control study post-approval,0,0.0,
+cal,train_476,546a1f5fc7ff6a21ec254c6b7175,learned,a,0,0.0,
+cal,train_476,546a1f5fc7ff6a21ec254c6b7175,oracle_menu,Offered to conduct a case control study post-approval,0,0.0,
+cal,train_477,546a1f5fc7ff6a21ec254c6b7175,simple_field,hormones,0,0.0,
+cal,train_477,546a1f5fc7ff6a21ec254c6b7175,geometry,hormones,0,0.0,
+cal,train_477,546a1f5fc7ff6a21ec254c6b7175,learned,a,0,0.0,
+cal,train_477,546a1f5fc7ff6a21ec254c6b7175,oracle_menu,hormones,0,0.0,
+cal,train_493,e58e0fffa133ab15ea76371bb741,simple_field,Professor Ele Ferrannini,1,1.0,
+cal,train_493,e58e0fffa133ab15ea76371bb741,geometry,Professor Ele Ferrannini,1,1.0,
+cal,train_493,e58e0fffa133ab15ea76371bb741,learned,Professor Ele Ferrannini Dr Allan Skene,0,0.6153846153846154,
+cal,train_493,e58e0fffa133ab15ea76371bb741,oracle_menu,Professor Ele Ferrannini,1,1.0,
+cal,train_495,e58e0fffa133ab15ea76371bb741,simple_field,The EC stressed that it has been recorded in minutes of previous meetings and teleconferences that,0,0.0,
+cal,train_495,e58e0fffa133ab15ea76371bb741,geometry,is,0,0.0,
+cal,train_495,e58e0fffa133ab15ea76371bb741,learned,2005),0,0.0,
+cal,train_495,e58e0fffa133ab15ea76371bb741,oracle_menu,is,0,0.0,
+cal,train_497,e58e0fffa133ab15ea76371bb741,simple_field,rmandy (JD),0,0.0,
+cal,train_497,e58e0fffa133ab15ea76371bb741,geometry,Minutes,0,0.0,
+cal,train_497,e58e0fffa133ab15ea76371bb741,learned,Minutes of Conference Call,0,0.0,
+cal,train_497,e58e0fffa133ab15ea76371bb741,oracle_menu,"Monday 28"" November 2005",0,0.92,
+cal,train_528,904748d63c21bb7ac1dd363b709c,simple_field,Table 2 Glycemic Parameters in a 26-Week Placebo-Controlled,0,0.6056338028169015,
+cal,train_528,904748d63c21bb7ac1dd363b709c,geometry,HbA,0,0.0,
+cal,train_528,904748d63c21bb7ac1dd363b709c,learned,.,0,0.0,
+cal,train_528,904748d63c21bb7ac1dd363b709c,oracle_menu,HbA,0,0.0,
+cal,train_529,904748d63c21bb7ac1dd363b709c,simple_field,Total Population,0,0.0,
+cal,train_529,904748d63c21bb7ac1dd363b709c,geometry,design,0,0.0,
+cal,train_529,904748d63c21bb7ac1dd363b709c,learned,Glycemic Parameters in a 26-Week Placebo-Controlled,0,0.0,
+cal,train_529,904748d63c21bb7ac1dd363b709c,oracle_menu,Glycemic,1,1.0,
+cal,train_530,904748d63c21bb7ac1dd363b709c,simple_field,double-blind treatment. This run-in period was associated with little change in HbA . and,0,0.0,
+cal,train_530,904748d63c21bb7ac1dd363b709c,geometry,period,0,0.0,
+cal,train_530,904748d63c21bb7ac1dd363b709c,learned,.,0,0.0,
+cal,train_530,904748d63c21bb7ac1dd363b709c,oracle_menu,double-blind,0,0.5454545454545454,
+cal,train_553,520664c6dd1b57ba6060666b786c,simple_field,Pioglitazone: Need to commit to studies to investigate certain signals,1,1.0,
+cal,train_553,520664c6dd1b57ba6060666b786c,geometry,examples:,0,0.0,
+cal,train_553,520664c6dd1b57ba6060666b786c,learned,Specific examples: Pioglitazone: Need to commit to studies to investigate certain signals,0,0.7865168539325843,
+cal,train_553,520664c6dd1b57ba6060666b786c,oracle_menu,Pioglitazone: Need to commit to studies to investigate certain signals,1,1.0,
+cal,train_559,520664c6dd1b57ba6060666b786c,simple_field,event marketing study. Prescribing doctor's name and patient's name are recorded in a,0,0.0,
+cal,train_559,520664c6dd1b57ba6060666b786c,geometry,(prescription,0,0.0,
+cal,train_559,520664c6dd1b57ba6060666b786c,learned,a,0,0.0,
+cal,train_559,520664c6dd1b57ba6060666b786c,oracle_menu,(prescription,0,0.0,
+cal,train_620,a9a73b04973d882cbe20b2e41379,simple_field,"have been treated for 6 months or longer, and over 450 patients for one year or",0,0.0,
+cal,train_620,a9a73b04973d882cbe20b2e41379,geometry,double-blind,0,0.0,
+cal,train_620,a9a73b04973d882cbe20b2e41379,learned,6,0,0.0,
+cal,train_620,a9a73b04973d882cbe20b2e41379,oracle_menu,double-blind,0,0.0,
+cal,train_624,a9a73b04973d882cbe20b2e41379,simple_field,"ACTOS. In U.S. clinical trials, over 4700 patients have received ACTOS, over 3300 patients",0,0.0,
+cal,train_624,a9a73b04973d882cbe20b2e41379,geometry,worldwide,0,0.0,
+cal,train_624,a9a73b04973d882cbe20b2e41379,learned,65,0,0.0,
+cal,train_624,a9a73b04973d882cbe20b2e41379,oracle_menu,ACTOS,1,1.0,
+cal,train_632,28fa2a91c0fee30c36a948c49469,simple_field,"resistant to the entire message than doctors in other cities. Second,",0,0.0,
+cal,train_632,28fa2a91c0fee30c36a948c49469,geometry,there was evidence of a great deal of interference from Avandia reps -,0,0.0,
+cal,train_632,28fa2a91c0fee30c36a948c49469,learned,-,0,0.0,
+cal,train_632,28fa2a91c0fee30c36a948c49469,oracle_menu,Boston,0,0.6666666666666667,
+cal,train_633,61e1d197ee3c8c66961234c66265,simple_field,* Guidance for Contaminated Sites: Trichloroethylene Case,0,0.0,
+cal,train_633,61e1d197ee3c8c66961234c66265,geometry,Assessment,0,0.0,
+cal,train_633,61e1d197ee3c8c66961234c66265,learned,&,0,0.0,
+cal,train_633,61e1d197ee3c8c66961234c66265,oracle_menu,Alliance for Risk,0,0.6071428571428572,
+cal,train_635,28fa2a91c0fee30c36a948c49469,simple_field,"pleased by the entire experience, and were quite favorably disposed to",0,0.0,
+cal,train_635,28fa2a91c0fee30c36a948c49469,geometry,"pleased by the entire experience, and were quite favorably disposed to",0,0.0,
+cal,train_635,28fa2a91c0fee30c36a948c49469,learned,a,0,0.0,
+cal,train_635,28fa2a91c0fee30c36a948c49469,oracle_menu,Philadelphia,0,0.8,
+cal,train_637,6ac0eaa984873fe30d9f0732db75,simple_field,BOO-631-590,0,0.0,
+cal,train_637,6ac0eaa984873fe30d9f0732db75,geometry,Patientinitials,0,0.0,
+cal,train_637,6ac0eaa984873fe30d9f0732db75,learned,Patientinitials Patient number,0,0.0,
+cal,train_637,6ac0eaa984873fe30d9f0732db75,oracle_menu,39,1,1.0,
+cal,train_640,3aa6603c2871a6191699717d7c21,simple_field,as a drug free of liver toxicity.,0,0.0,
+cal,train_640,3aa6603c2871a6191699717d7c21,geometry,Participants,0,0.0,
+cal,train_640,3aa6603c2871a6191699717d7c21,learned,a,0,0.0,
+cal,train_640,3aa6603c2871a6191699717d7c21,oracle_menu,ACTOS,1,1.0,
+cal,train_642,3aa6603c2871a6191699717d7c21,simple_field,"Participants accept ACTOS as an effective glucose control agent, and",0,0.0,
+cal,train_642,3aa6603c2871a6191699717d7c21,geometry,Specific,0,0.0,
+cal,train_642,3aa6603c2871a6191699717d7c21,learned,Specific Findings,0,0.0,
+cal,train_642,3aa6603c2871a6191699717d7c21,oracle_menu,Reaction to IR Information,1,1.0,
+cal,train_657,61e1d197ee3c8c66961234c66265,simple_field,"rats (Johnson et al., 2003); and",0,0.0,
+cal,train_657,61e1d197ee3c8c66961234c66265,geometry,Developing the Safety Range for TCE,0,0.0,
+cal,train_657,61e1d197ee3c8c66961234c66265,learned,*,0,0.0,
+cal,train_657,61e1d197ee3c8c66961234c66265,oracle_menu,Developing the Safety Range for TCE,0,0.0,
+cal,train_664,61e1d197ee3c8c66961234c66265,simple_field,Thank You,1,1.0,
+cal,train_664,61e1d197ee3c8c66961234c66265,geometry,Thank You,1,1.0,
+cal,train_664,61e1d197ee3c8c66961234c66265,learned,#,0,0.0,
+cal,train_664,61e1d197ee3c8c66961234c66265,oracle_menu,Thank You,1,1.0,
+cal,train_665,61e1d197ee3c8c66961234c66265,simple_field,"Dourson, Bernard Gadagbui, John",0,0.5081967213114754,
+cal,train_665,61e1d197ee3c8c66961234c66265,geometry,Michael,0,0.0,
+cal,train_665,61e1d197ee3c8c66961234c66265,learned,#,0,0.0,
+cal,train_665,61e1d197ee3c8c66961234c66265,oracle_menu,"Dourson, Bernard Gadagbui, John",0,0.5081967213114754,
+cal,train_670,61e1d197ee3c8c66961234c66265,simple_field,Contaminated Sites (April 2013),0,0.0,
+cal,train_670,61e1d197ee3c8c66961234c66265,geometry,Workgroup,0,0.0,
+cal,train_670,61e1d197ee3c8c66961234c66265,learned,Guidance,0,0.0,
+cal,train_670,61e1d197ee3c8c66961234c66265,oracle_menu,Trichloroethylene,1,1.0,
+cal,train_671,61e1d197ee3c8c66961234c66265,simple_field,"industry, academia and NGOs, on 6 conference calls",0,0.0,
+cal,train_671,61e1d197ee3c8c66961234c66265,geometry,multiple,0,0.0,
+cal,train_671,61e1d197ee3c8c66961234c66265,learned,over 300 scientists from multiple,0,0.5757575757575757,
+cal,train_671,61e1d197ee3c8c66961234c66265,oracle_menu,over 300 scientists from multiple,0,0.5757575757575757,
+cal,train_673,61e1d197ee3c8c66961234c66265,simple_field,Contaminated Sites (April 2013),0,0.0,
+cal,train_673,61e1d197ee3c8c66961234c66265,geometry,Trichloroethylene,0,0.0,
+cal,train_673,61e1d197ee3c8c66961234c66265,learned,Trichloroethylene (TCE) Risk Assessment Guidance for Contaminated Sites (April 2013),0,0.0,
+cal,train_673,61e1d197ee3c8c66961234c66265,oracle_menu,ARA,1,1.0,
+cal,train_692,03f16c55a594aef0dc31e8384e40,simple_field,"New York, NY",1,1.0,
+cal,train_692,03f16c55a594aef0dc31e8384e40,geometry,"New York, NY",1,1.0,
+cal,train_692,03f16c55a594aef0dc31e8384e40,learned,"New York, NY",1,1.0,
+cal,train_692,03f16c55a594aef0dc31e8384e40,oracle_menu,"New York, NY",1,1.0,
+cal,train_693,03f16c55a594aef0dc31e8384e40,simple_field,. Discuss state of the science,0,0.0,
+cal,train_693,03f16c55a594aef0dc31e8384e40,geometry,. Discuss state of the science,0,0.0,
+cal,train_693,03f16c55a594aef0dc31e8384e40,learned,.,0,0.0,
+cal,train_693,03f16c55a594aef0dc31e8384e40,oracle_menu,White,0,0.625,
+cal,train_694,6f4a697a1ad43435a3cc69e807c5,simple_field,"Conversion factor (CF) ug/mg 1,000 NJDEP default",0,0.0,
+cal,train_694,6f4a697a1ad43435a3cc69e807c5,geometry,Conversion factor (CF),0,0.0,
+cal,train_694,6f4a697a1ad43435a3cc69e807c5,learned,9,0,0.0,
+cal,train_694,6f4a697a1ad43435a3cc69e807c5,oracle_menu,kg,1,1.0,
+cal,train_696,03f16c55a594aef0dc31e8384e40,simple_field,Safety Days,0,0.0,
+cal,train_696,03f16c55a594aef0dc31e8384e40,geometry,Nordic,0,0.0,
+cal,train_696,03f16c55a594aef0dc31e8384e40,learned,Nordic,0,0.0,
+cal,train_696,03f16c55a594aef0dc31e8384e40,oracle_menu,Nordic,0,0.0,
+cal,train_697,6f4a697a1ad43435a3cc69e807c5,simple_field,"Conversion factor (CF) ug/mg 1,000 NJDEP default",0,0.0,
+cal,train_697,6f4a697a1ad43435a3cc69e807c5,geometry,=,0,0.0,
+cal,train_697,6f4a697a1ad43435a3cc69e807c5,learned,70,0,0.0,
+cal,train_697,6f4a697a1ad43435a3cc69e807c5,oracle_menu,kilograms,1,1.0,
+cal,train_698,6f4a697a1ad43435a3cc69e807c5,simple_field,ug/mg = micrograms per milligram,0,0.0,
+cal,train_698,6f4a697a1ad43435a3cc69e807c5,geometry,=,0,0.0,
+cal,train_698,6f4a697a1ad43435a3cc69e807c5,learned,2,0,0.0,
+cal,train_698,6f4a697a1ad43435a3cc69e807c5,oracle_menu,L/d = liters per day,0,0.7,
+cal,train_700,6f4a697a1ad43435a3cc69e807c5,simple_field,Relative source contribution (RSC) unitless 0.2 NJDEP default,0,0.0,
+cal,train_700,6f4a697a1ad43435a3cc69e807c5,geometry,(UF),0,0.0,
+cal,train_700,6f4a697a1ad43435a3cc69e807c5,learned,ug/mg,0,0.0,
+cal,train_700,6f4a697a1ad43435a3cc69e807c5,oracle_menu,"1,000",1,1.0,
+cal,train_701,6f4a697a1ad43435a3cc69e807c5,simple_field,Drinking water ingestion rate (IRDW) L/d 2 NJDEP default,0,0.0,
+cal,train_701,6f4a697a1ad43435a3cc69e807c5,geometry,Calculating,0,0.0,
+cal,train_701,6f4a697a1ad43435a3cc69e807c5,learned,unitless,0,0.0,
+cal,train_701,6f4a697a1ad43435a3cc69e807c5,oracle_menu,Relative source contribution (RSC),0,0.8235294117647058,
+cal,train_703,6f4a697a1ad43435a3cc69e807c5,simple_field,BW kg 70 NJDEP default,0,0.0,
+cal,train_703,6f4a697a1ad43435a3cc69e807c5,geometry,Calculating,0,0.0,
+cal,train_703,6f4a697a1ad43435a3cc69e807c5,learned,Calculating,0,0.0,
+cal,train_703,6f4a697a1ad43435a3cc69e807c5,oracle_menu,Target risk (TR),0,0.6875,
+cal,train_705,6f4a697a1ad43435a3cc69e807c5,simple_field,Notes: kg = kilograms,0,0.0,
+cal,train_705,6f4a697a1ad43435a3cc69e807c5,geometry,(UF),0,0.0,
+cal,train_705,6f4a697a1ad43435a3cc69e807c5,learned,unitless,1,1.0,
+cal,train_705,6f4a697a1ad43435a3cc69e807c5,oracle_menu,unitless,1,1.0,
+cal,train_751,61e1d197ee3c8c66961234c66265,simple_field,Urgent/Immediate Action Action Commerci,0,0.0,
+cal,train_751,61e1d197ee3c8c66961234c66265,geometry,Imminent,0,0.0,
+cal,train_751,61e1d197ee3c8c66961234c66265,learned,Action,0,0.0,
+cal,train_751,61e1d197ee3c8c66961234c66265,oracle_menu,8,1,1.0,
+cal,train_752,61e1d197ee3c8c66961234c66265,simple_field,Urgent/Immediate Action Action Commerci,0,0.0,
+cal,train_752,61e1d197ee3c8c66961234c66265,geometry,Commercial,0,0.0,
+cal,train_752,61e1d197ee3c8c66961234c66265,learned,Commercial,0,0.0,
+cal,train_752,61e1d197ee3c8c66961234c66265,oracle_menu,20,1,1.0,
+cal,train_753,61e1d197ee3c8c66961234c66265,simple_field,Urgent/Immediate Action Action Commerci,0,0.0,
+cal,train_753,61e1d197ee3c8c66961234c66265,geometry,Commerci,0,0.0,
+cal,train_753,61e1d197ee3c8c66961234c66265,learned,Commerci,0,0.0,
+cal,train_753,61e1d197ee3c8c66961234c66265,oracle_menu,60,1,1.0,
+cal,train_773,b1c32fea249922948895878bc5a9,simple_field,9/18/2013 Company Confidential,0,0.0,
+cal,train_773,b1c32fea249922948895878bc5a9,geometry,collection of AE data,0,0.0,
+cal,train_773,b1c32fea249922948895878bc5a9,learned,A study based on,0,0.0,
+cal,train_773,b1c32fea249922948895878bc5a9,oracle_menu,Spain,1,1.0,
+cal,train_774,b1c32fea249922948895878bc5a9,simple_field,frames to physicians for,0,0.0,
+cal,train_774,b1c32fea249922948895878bc5a9,geometry,Spain,0,0.0,
+cal,train_774,b1c32fea249922948895878bc5a9,learned,Spain,0,0.0,
+cal,train_774,b1c32fea249922948895878bc5a9,oracle_menu,Observational Studies,1,1.0,
+cal,train_775,b1c32fea249922948895878bc5a9,simple_field,Or study (IIS) affiliated with Lilly,0,0.0,
+cal,train_775,b1c32fea249922948895878bc5a9,geometry,specified,0,0.0,
+cal,train_775,b1c32fea249922948895878bc5a9,learned,A,0,0.0,
+cal,train_775,b1c32fea249922948895878bc5a9,oracle_menu,Investigator Initiated,0,0.7586206896551724,
+cal,train_792,4d9b1234525c571f14df69a91890,simple_field,"regards, Charles",0,0.0,
+cal,train_792,4d9b1234525c571f14df69a91890,geometry,additional,0,0.0,
+cal,train_792,4d9b1234525c571f14df69a91890,learned,a,0,0.0,
+cal,train_792,4d9b1234525c571f14df69a91890,oracle_menu,tomorrow,1,1.0,
+cal,train_793,4d9b1234525c571f14df69a91890,simple_field,"regards, Charles",0,0.0,
+cal,train_793,4d9b1234525c571f14df69a91890,geometry,"regards,",0,0.0,
+cal,train_793,4d9b1234525c571f14df69a91890,learned,Disproportionality Analysis Actos.doo,0,0.0,
+cal,train_793,4d9b1234525c571f14df69a91890,oracle_menu,updated,1,1.0,
+cal,train_794,4d9b1234525c571f14df69a91890,simple_field,RE: disproportionality report,0,0.8620689655172413,
+cal,train_794,4d9b1234525c571f14df69a91890,geometry,MDL,0,0.0,
+cal,train_794,4d9b1234525c571f14df69a91890,learned,PM,0,0.0,
+cal,train_794,4d9b1234525c571f14df69a91890,oracle_menu,disproportionality report,1,1.0,
+cal,train_808,6aaaabdcca6a80c87498065449e0,simple_field,"John Cowden, Ph.D.",0,0.0,
+cal,train_808,6aaaabdcca6a80c87498065449e0,geometry,American',0,0.0,
+cal,train_808,6aaaabdcca6a80c87498065449e0,learned,Council,0,0.0,
+cal,train_808,6aaaabdcca6a80c87498065449e0,oracle_menu,americanchemistry.com,0,0.7307692307692308,
+cal,train_809,6aaaabdcca6a80c87498065449e0,simple_field,conducting chemical assessments.,0,0.0,
+cal,train_809,6aaaabdcca6a80c87498065449e0,geometry,scientifically,0,0.0,
+cal,train_809,6aaaabdcca6a80c87498065449e0,learned,for,0,0.0,
+cal,train_809,6aaaabdcca6a80c87498065449e0,oracle_menu,"January 28, 2013",1,1.0,
+cal,train_810,6aaaabdcca6a80c87498065449e0,simple_field,Docket ORD@epa.gov; cowden.john @epa.gov; lee.janices @epa.gov,0,0.935483870967742,
+cal,train_810,6aaaabdcca6a80c87498065449e0,geometry,improve,0,0.0,
+cal,train_810,6aaaabdcca6a80c87498065449e0,learned,a,0,0.0,
+cal,train_810,6aaaabdcca6a80c87498065449e0,oracle_menu,"John Cowden, Ph.D.",1,1.0,
+cal,train_811,6aaaabdcca6a80c87498065449e0,simple_field,to,0,0.0,
+cal,train_811,6aaaabdcca6a80c87498065449e0,geometry,and,0,0.0,
+cal,train_811,6aaaabdcca6a80c87498065449e0,learned,and,0,0.0,
+cal,train_811,6aaaabdcca6a80c87498065449e0,oracle_menu,and,0,0.0,
+cal,train_852,a8804aecdb980c27f4ffa0e1b092,simple_field,4. Please provide the public with an estimate of the additionalcosts each,0,0.0,
+cal,train_852,a8804aecdb980c27f4ffa0e1b092,geometry,terms,0,0.0,
+cal,train_852,a8804aecdb980c27f4ffa0e1b092,learned,a,0,0.0,
+cal,train_852,a8804aecdb980c27f4ffa0e1b092,oracle_menu,16,1,1.0,
+cal,train_853,a8804aecdb980c27f4ffa0e1b092,simple_field,NRDC on OMBRA Bulle tin June 2006 16,0,0.0,
+cal,train_853,a8804aecdb980c27f4ffa0e1b092,geometry,terms,0,0.0,
+cal,train_853,a8804aecdb980c27f4ffa0e1b092,learned,a,0,0.0,
+cal,train_853,a8804aecdb980c27f4ffa0e1b092,oracle_menu,terms,0,0.0,
+cal,train_855,a8804aecdb980c27f4ffa0e1b092,simple_field,"1200 New York Avenue , NW, Suite 400,",0,0.0,
+cal,train_855,a8804aecdb980c27f4ffa0e1b092,geometry,"1200 New York Avenue , NW, Suite 400,",0,0.0,
+cal,train_855,a8804aecdb980c27f4ffa0e1b092,learned,"1200 New York Avenue , NW, Suite 400, Washington, DC, 20005",0,0.0,
+cal,train_855,a8804aecdb980c27f4ffa0e1b092,oracle_menu,Natural Reso urc es Defense Council,0,0.9428571428571428,
+cal,train_856,a8804aecdb980c27f4ffa0e1b092,simple_field,"June 15, 2006",1,1.0,
+cal,train_856,a8804aecdb980c27f4ffa0e1b092,geometry,NRDC,0,0.0,
+cal,train_856,a8804aecdb980c27f4ffa0e1b092,learned,NRDC,0,0.0,
+cal,train_856,a8804aecdb980c27f4ffa0e1b092,oracle_menu,"June 15, 2006",1,1.0,
+cal,train_857,a8804aecdb980c27f4ffa0e1b092,simple_field,Dr. Nancy Beck,1,1.0,
+cal,train_857,a8804aecdb980c27f4ffa0e1b092,geometry,wish,0,0.0,
+cal,train_857,a8804aecdb980c27f4ffa0e1b092,learned,public,0,0.0,
+cal,train_857,a8804aecdb980c27f4ffa0e1b092,oracle_menu,wish,0,0.0,
+cal,train_858,a8804aecdb980c27f4ffa0e1b092,simple_field,"June 15, 2006",0,0.0,
+cal,train_858,a8804aecdb980c27f4ffa0e1b092,geometry,Comments,0,0.0,
+cal,train_858,a8804aecdb980c27f4ffa0e1b092,learned,a,0,0.0,
+cal,train_858,a8804aecdb980c27f4ffa0e1b092,oracle_menu,Comments,0,0.0,
+cal,train_859,a8804aecdb980c27f4ffa0e1b092,simple_field,"June 15, 2006",0,0.0,
+cal,train_859,a8804aecdb980c27f4ffa0e1b092,geometry,a,0,0.0,
+cal,train_859,a8804aecdb980c27f4ffa0e1b092,learned,response,0,0.0,
+cal,train_859,a8804aecdb980c27f4ffa0e1b092,oracle_menu,a,0,0.0,
+cal,train_860,a8804aecdb980c27f4ffa0e1b092,simple_field,"June 15, 2006",0,0.0,
+cal,train_860,a8804aecdb980c27f4ffa0e1b092,geometry,NRDC,0,0.0,
+cal,train_860,a8804aecdb980c27f4ffa0e1b092,learned,NRDC,0,0.0,
+cal,train_860,a8804aecdb980c27f4ffa0e1b092,oracle_menu,Re: NRDC Comments on the OMB Proposed Risk Assessment Bulletin,1,1.0,
+cal,train_924,6aaaabdcca6a80c87498065449e0,simple_field,Nancy Beck @americanchemistry.com.,0,0.6,
+cal,train_924,6aaaabdcca6a80c87498065449e0,geometry,at,0,0.0,
+cal,train_924,6aaaabdcca6a80c87498065449e0,learned,Beck,0,0.0,
+cal,train_924,6aaaabdcca6a80c87498065449e0,oracle_menu,Nancy Beck @americanchemistry.com.,0,0.6,
+cal,train_925,6aaaabdcca6a80c87498065449e0,simple_field,ARASP Regulatory and Technical Affairs.,0,0.0,
+cal,train_925,6aaaabdcca6a80c87498065449e0,geometry,Regulatory and Technical Affairs.,0,0.0,
+cal,train_925,6aaaabdcca6a80c87498065449e0,learned,Technical,0,0.0,
+cal,train_925,6aaaabdcca6a80c87498065449e0,oracle_menu,"Kimberly Wise, Ph.D.",1,1.0,
+cal,train_962,089a82c73bd918a85e2618319fd0,simple_field,. Consumer Product Safety Commission,0,0.0,
+cal,train_962,089a82c73bd918a85e2618319fd0,geometry,Sponsors,0,0.0,
+cal,train_962,089a82c73bd918a85e2618319fd0,learned,.,0,0.0,
+cal,train_962,089a82c73bd918a85e2618319fd0,oracle_menu,68%,1,1.0,
+cal,train_971,1300c99c17d7fc46fd663edfd105,simple_field,"ordered deadline of March 31, 2017, after considering comments received",0,0.0,
+cal,train_971,1300c99c17d7fc46fd663edfd105,geometry,refined,0,0.0,
+cal,train_971,1300c99c17d7fc46fd663edfd105,learned,a,0,0.0,
+cal,train_971,1300c99c17d7fc46fd663edfd105,oracle_menu,refined,0,0.0,
+cal,train_1012,4e1ea9a8724b90235e05b2c79254,simple_field,"Acceptance by Jim Amos, Superintendent of Kemp Factory",0,0.0,
+cal,train_1012,4e1ea9a8724b90235e05b2c79254,geometry,honor,0,0.0,
+cal,train_1012,4e1ea9a8724b90235e05b2c79254,learned,honor the factory is named.,0,0.0,
+cal,train_1012,4e1ea9a8724b90235e05b2c79254,oracle_menu,honor,0,0.0,
+cal,train_1017,6537e93b93eb7323f6cd513a52df,simple_field,TIME TITLE OF PRESENTATION PERSON RESPONSIBLE,0,0.0,
+cal,train_1017,6537e93b93eb7323f6cd513a52df,geometry,IN,0,0.0,
+cal,train_1017,6537e93b93eb7323f6cd513a52df,learned,AGENDA,0,0.0,
+cal,train_1017,6537e93b93eb7323f6cd513a52df,oracle_menu,IN,0,0.0,
+cal,train_1018,6537e93b93eb7323f6cd513a52df,simple_field,9:10 a.m. Godchaux-Henderson Story Larry Mcghee,0,0.5106382978723405,
+cal,train_1018,6537e93b93eb7323f6cd513a52df,geometry,Mcghee,0,0.0,
+cal,train_1018,6537e93b93eb7323f6cd513a52df,learned,Ken Gillis,0,0.0,
+cal,train_1018,6537e93b93eb7323f6cd513a52df,oracle_menu,Godchaux-Henderson Story,1,1.0,
+cal,train_1020,a1a8e7a1a194008fbdcffad8d5ad,simple_field,"- Tuesday, May 6th",0,0.0,
+cal,train_1020,a1a8e7a1a194008fbdcffad8d5ad,geometry,of,0,0.0,
+cal,train_1020,a1a8e7a1a194008fbdcffad8d5ad,learned,"contacting my friends,",0,0.0,
+cal,train_1020,a1a8e7a1a194008fbdcffad8d5ad,oracle_menu,"DECEMBER 11th, 1968",1,1.0,
+cal,train_1022,6537e93b93eb7323f6cd513a52df,simple_field,Great Western Sugar Company,0,0.0,
+cal,train_1022,6537e93b93eb7323f6cd513a52df,geometry,Sugar,0,0.0,
+cal,train_1022,6537e93b93eb7323f6cd513a52df,learned,INTER-OFFICE,0,0.0,
+cal,train_1022,6537e93b93eb7323f6cd513a52df,oracle_menu,C. F. DAVAN,1,1.0,
+cal,train_1029,93b0e0d7cd1d315104e5a17209c3,simple_field,12:15 - 1:30 p.m. - LUNCH,0,0.6799999999999999,
+cal,train_1029,93b0e0d7cd1d315104e5a17209c3,geometry,-,0,0.0,
+cal,train_1029,93b0e0d7cd1d315104e5a17209c3,learned,1:30,0,0.0,
+cal,train_1029,93b0e0d7cd1d315104e5a17209c3,oracle_menu,12:15 - 1:30,0,0.7058823529411764,
+cal,train_1039,4e1ea9a8724b90235e05b2c79254,simple_field,"Acceptance by Jim Amos, Superintendent of Kemp Factory",0,0.0,
+cal,train_1039,4e1ea9a8724b90235e05b2c79254,geometry,honor,0,0.0,
+cal,train_1039,4e1ea9a8724b90235e05b2c79254,learned,honor the factory is named.,0,0.0,
+cal,train_1039,4e1ea9a8724b90235e05b2c79254,oracle_menu,honor,0,0.0,
+cal,train_1040,4e1ea9a8724b90235e05b2c79254,simple_field,Bill Hinkhouse,0,0.0,
+cal,train_1040,4e1ea9a8724b90235e05b2c79254,geometry,whose,0,0.0,
+cal,train_1040,4e1ea9a8724b90235e05b2c79254,learned,of,0,0.0,
+cal,train_1040,4e1ea9a8724b90235e05b2c79254,oracle_menu,whose,0,0.0,
+cal,train_1046,a1a8e7a1a194008fbdcffad8d5ad,simple_field,3 1969,0,0.0,
+cal,train_1046,a1a8e7a1a194008fbdcffad8d5ad,geometry,3,0,0.0,
+cal,train_1046,a1a8e7a1a194008fbdcffad8d5ad,learned,3,0,0.0,
+cal,train_1046,a1a8e7a1a194008fbdcffad8d5ad,oracle_menu,"PARIS, Monday, January 13th 1969",0,0.78125,
+cal,train_1048,a1a8e7a1a194008fbdcffad8d5ad,simple_field,"- Mr. Charles BOINET, Chairman of the Epenancourt Sugar Factory, Head of the",0,0.0,
+cal,train_1048,a1a8e7a1a194008fbdcffad8d5ad,geometry,we,0,0.0,
+cal,train_1048,a1a8e7a1a194008fbdcffad8d5ad,learned,3,0,0.0,
+cal,train_1048,a1a8e7a1a194008fbdcffad8d5ad,oracle_menu,(14,0,0.6666666666666667,
+cal,train_1050,e2448b96d83168c5961c97bc0773,simple_field,Ottawa-Glandorf High School,0,0.7105263157894737,
+cal,train_1050,e2448b96d83168c5961c97bc0773,geometry,Ottawa-Glandorf High School,0,0.7105263157894737,
+cal,train_1050,e2448b96d83168c5961c97bc0773,learned,Ottawa-Glandorf High School,0,0.7105263157894737,
+cal,train_1050,e2448b96d83168c5961c97bc0773,oracle_menu,Ottawa-Glandorf High School Stage Band,1,1.0,
+cal,train_1058,40039ee1b34ba2869185446a8c42,simple_field,Thornton Man Jailed,0,0.0,
+cal,train_1058,40039ee1b34ba2869185446a8c42,geometry,"Thursday,",0,0.0,
+cal,train_1058,40039ee1b34ba2869185446a8c42,learned,delight,0,0.0,
+cal,train_1058,40039ee1b34ba2869185446a8c42,oracle_menu,Toth's,0,0.6666666666666667,
+cal,train_1059,40039ee1b34ba2869185446a8c42,simple_field,am,0,0.0,
+cal,train_1059,40039ee1b34ba2869185446a8c42,geometry,"detained,",0,0.0,
+cal,train_1059,40039ee1b34ba2869185446a8c42,learned,"bery happy.""",0,0.0,
+cal,train_1059,40039ee1b34ba2869185446a8c42,oracle_menu,"detained,",0,0.0,
+cal,train_1060,40039ee1b34ba2869185446a8c42,simple_field,Yugoslavia Pardons,0,0.0,
+cal,train_1060,40039ee1b34ba2869185446a8c42,geometry,Ms.,0,0.0,
+cal,train_1060,40039ee1b34ba2869185446a8c42,learned,that city fell to the Communists last year.,0,0.0,
+cal,train_1060,40039ee1b34ba2869185446a8c42,oracle_menu,Ms.,0,0.0,
+cal,train_1061,40039ee1b34ba2869185446a8c42,simple_field,Yugoslavia Pardons,0,0.0,
+cal,train_1061,40039ee1b34ba2869185446a8c42,geometry,vacationing,0,0.0,
+cal,train_1061,40039ee1b34ba2869185446a8c42,learned,a,0,0.0,
+cal,train_1061,40039ee1b34ba2869185446a8c42,oracle_menu,vacationing,0,0.0,
+cal,train_1062,40039ee1b34ba2869185446a8c42,simple_field,am,0,0.0,
+cal,train_1062,40039ee1b34ba2869185446a8c42,geometry,little,0,0.0,
+cal,train_1062,40039ee1b34ba2869185446a8c42,learned,I,0,0.0,
+cal,train_1062,40039ee1b34ba2869185446a8c42,oracle_menu,Thornton,1,1.0,
+cal,train_1072,02a9c2490ce765c6c0668dd4f2d3,simple_field,Rich Get Richer Down on the Farm,0,0.0,
+cal,train_1072,02a9c2490ce765c6c0668dd4f2d3,geometry,year,0,0.0,
+cal,train_1072,02a9c2490ce765c6c0668dd4f2d3,learned,2,0,0.0,
+cal,train_1072,02a9c2490ce765c6c0668dd4f2d3,oracle_menu,year,0,0.0,
+cal,train_1073,02a9c2490ce765c6c0668dd4f2d3,simple_field,"Washington, D. C., Thursday, July 15, 1971",0,0.5476190476190477,
+cal,train_1073,02a9c2490ce765c6c0668dd4f2d3,geometry,should,0,0.0,
+cal,train_1073,02a9c2490ce765c6c0668dd4f2d3,learned,general-,0,0.0,
+cal,train_1073,02a9c2490ce765c6c0668dd4f2d3,oracle_menu,should,0,0.0,
+cal,train_1082,8223369d93e3b412888e67227113,simple_field,notice. - Star-Herald Photos,0,0.0,
+cal,train_1082,8223369d93e3b412888e67227113,geometry,been,0,0.0,
+cal,train_1082,8223369d93e3b412888e67227113,learned,-,0,0.0,
+cal,train_1082,8223369d93e3b412888e67227113,oracle_menu,been,0,0.0,
+cal,train_1090,265971ff7de83a8c287a802b49ea,simple_field,"discussion with news reporters indicated that the entire 1977 Mckinley, head of Canada's Health Protection Branch,",0,0.0,
+cal,train_1090,265971ff7de83a8c287a802b49ea,geometry,"saccharin caused bladder cancer in rats, states Dr. W. P.",0,0.0,
+cal,train_1090,265971ff7de83a8c287a802b49ea,learned,"saccharin caused bladder cancer in rats, states Dr. W. P.",0,0.0,
+cal,train_1090,265971ff7de83a8c287a802b49ea,oracle_menu,saccharin,1,1.0,
+cal,train_1118,265971ff7de83a8c287a802b49ea,simple_field,"July/September, 1977",1,1.0,
+cal,train_1118,265971ff7de83a8c287a802b49ea,geometry,NEWS,0,0.0,
+cal,train_1118,265971ff7de83a8c287a802b49ea,learned,NEWS,0,0.0,
+cal,train_1118,265971ff7de83a8c287a802b49ea,oracle_menu,"July/September, 1977",1,1.0,
+cal,train_1119,265971ff7de83a8c287a802b49ea,simple_field,"Commerce, was held",0,0.0,
+cal,train_1119,265971ff7de83a8c287a802b49ea,geometry,"Media,""",0,0.0,
+cal,train_1119,265971ff7de83a8c287a802b49ea,learned,a,0,0.0,
+cal,train_1119,265971ff7de83a8c287a802b49ea,oracle_menu,"Media,""",0,0.0,
+cal,train_1120,265971ff7de83a8c287a802b49ea,simple_field,by Governor Reubin Askew to the newly formed Commission House of Representatives asked for hearings on,0,0.0,
+cal,train_1120,265971ff7de83a8c287a802b49ea,geometry,"Reed Irvine, the chairman of ""Accuracy in Media,"" in",0,0.0,
+cal,train_1120,265971ff7de83a8c287a802b49ea,learned,testimony before the Communications Subcommittee of the,0,0.0,
+cal,train_1120,265971ff7de83a8c287a802b49ea,oracle_menu,"Reed Irvine, the chairman of ""Accuracy in Media,"" in",0,0.0,
+cal,train_1121,f4c4b456e58d1cfe48c104e07e9d,simple_field,Don't throw away DIAMOND,0,0.0,
+cal,train_1121,f4c4b456e58d1cfe48c104e07e9d,geometry,Directory,0,0.0,
+cal,train_1121,f4c4b456e58d1cfe48c104e07e9d,learned,ng track of their offspring.,0,0.0,
+cal,train_1121,f4c4b456e58d1cfe48c104e07e9d,oracle_menu,Lovell,1,1.0,
+cal,train_1122,f4c4b456e58d1cfe48c104e07e9d,simple_field,Applications accompanied by,0,0.0,
+cal,train_1122,f4c4b456e58d1cfe48c104e07e9d,geometry,&,0,0.0,
+cal,train_1122,f4c4b456e58d1cfe48c104e07e9d,learned,SERVICE,0,0.0,
+cal,train_1122,f4c4b456e58d1cfe48c104e07e9d,oracle_menu,&,0,0.0,
+cal,train_1123,f4c4b456e58d1cfe48c104e07e9d,simple_field,Applications for Grazing Lease Furniture & Hardware SERVICE,0,0.0,
+cal,train_1123,f4c4b456e58d1cfe48c104e07e9d,geometry,to,0,0.0,
+cal,train_1123,f4c4b456e58d1cfe48c104e07e9d,learned,I,0,0.0,
+cal,train_1123,f4c4b456e58d1cfe48c104e07e9d,oracle_menu,-- Open 7 a.m. to 9 p.m. --,0,0.5925925925925926,
+cal,train_1124,f4c4b456e58d1cfe48c104e07e9d,simple_field,appointment,0,0.0,
+cal,train_1124,f4c4b456e58d1cfe48c104e07e9d,geometry,Thought,0,0.0,
+cal,train_1124,f4c4b456e58d1cfe48c104e07e9d,learned,LIMITED TIME ONLY!,0,0.0,
+cal,train_1124,f4c4b456e58d1cfe48c104e07e9d,oracle_menu,Thought,0,0.0,
+cal,train_1125,315c3a95e912e114de27ff9f6e4b,simple_field,"ills, but it looks as though we're in for a",0,0.0,
+cal,train_1125,315c3a95e912e114de27ff9f6e4b,geometry,caries-sugar,0,0.0,
+cal,train_1125,315c3a95e912e114de27ff9f6e4b,learned,3,0,0.0,
+cal,train_1125,315c3a95e912e114de27ff9f6e4b,oracle_menu,"Obesity, diabetes, heart disease and dental",0,0.86,
+cal,train_1126,315c3a95e912e114de27ff9f6e4b,simple_field,"Apr. 21, 1978 - Continued",0,0.52,
+cal,train_1126,315c3a95e912e114de27ff9f6e4b,geometry,3,0,0.0,
+cal,train_1126,315c3a95e912e114de27ff9f6e4b,learned,3,0,0.0,
+cal,train_1126,315c3a95e912e114de27ff9f6e4b,oracle_menu,"Apr. 21, 1978 - Continued",0,0.52,
+cal,train_1133,8ffa24cd563d738f049ea3868a10,simple_field,PORK LOIN,0,0.0,
+cal,train_1133,8ffa24cd563d738f049ea3868a10,geometry,Clermont IGA Foodliner,0,0.0,
+cal,train_1133,8ffa24cd563d738f049ea3868a10,learned,Clermont IGA Foodliner,0,0.0,
+cal,train_1133,8ffa24cd563d738f049ea3868a10,oracle_menu,$ 1 69,0,0.8333333333333334,
+cal,train_1134,8ffa24cd563d738f049ea3868a10,simple_field,$1 19,1,1.0,
+cal,train_1134,8ffa24cd563d738f049ea3868a10,geometry,LOIN,0,0.0,
+cal,train_1134,8ffa24cd563d738f049ea3868a10,learned,PORK LOIN,0,0.0,
+cal,train_1134,8ffa24cd563d738f049ea3868a10,oracle_menu,$1 19,1,1.0,
+cal,train_1135,8ffa24cd563d738f049ea3868a10,simple_field,PORK LOIN,0,0.0,
+cal,train_1135,8ffa24cd563d738f049ea3868a10,geometry,our,0,0.0,
+cal,train_1135,8ffa24cd563d738f049ea3868a10,learned,GRACE FOR,0,0.0,
+cal,train_1135,8ffa24cd563d738f049ea3868a10,oracle_menu,Mon.-Sat. 7 A.M. to 11 P.M.,0,0.5555555555555556,
+cal,train_1142,7ea8544ca6007d6a642063cb10a6,simple_field,"President June 21, 1976",0,0.5652173913043479,
+cal,train_1142,7ea8544ca6007d6a642063cb10a6,geometry,file,0,0.0,
+cal,train_1142,7ea8544ca6007d6a642063cb10a6,learned,file,0,0.0,
+cal,train_1142,7ea8544ca6007d6a642063cb10a6,oracle_menu,"June 21, 1976",1,1.0,
+cal,train_1144,315c3a95e912e114de27ff9f6e4b,simple_field,"J. W. Tatem, Jr. May 4, 1978",0,0.0,
+cal,train_1144,315c3a95e912e114de27ff9f6e4b,geometry,pressure,0,0.0,
+cal,train_1144,315c3a95e912e114de27ff9f6e4b,learned,a,0,0.0,
+cal,train_1144,315c3a95e912e114de27ff9f6e4b,oracle_menu,"May 4, 1978",1,1.0,
+cal,train_1145,315c3a95e912e114de27ff9f6e4b,simple_field,approach.,0,0.0,
+cal,train_1145,315c3a95e912e114de27ff9f6e4b,geometry,approach.,0,0.0,
+cal,train_1145,315c3a95e912e114de27ff9f6e4b,learned,approach.,0,0.0,
+cal,train_1145,315c3a95e912e114de27ff9f6e4b,oracle_menu,Roberts,0,0.6363636363636364,
+cal,train_1146,315c3a95e912e114de27ff9f6e4b,simple_field,""" to proceed with labeling.",0,0.0,
+cal,train_1146,315c3a95e912e114de27ff9f6e4b,geometry,to,0,0.0,
+cal,train_1146,315c3a95e912e114de27ff9f6e4b,learned,proceed,0,0.0,
+cal,train_1146,315c3a95e912e114de27ff9f6e4b,oracle_menu,to,0,0.0,
+cal,train_1147,315c3a95e912e114de27ff9f6e4b,simple_field,oct. 25-26 Boston,0,0.0,
+cal,train_1147,315c3a95e912e114de27ff9f6e4b,geometry,San,0,0.0,
+cal,train_1147,315c3a95e912e114de27ff9f6e4b,learned,25-26,0,0.0,
+cal,train_1147,315c3a95e912e114de27ff9f6e4b,oracle_menu,Francisco,0,0.6923076923076923,
+cal,train_1149,315c3a95e912e114de27ff9f6e4b,simple_field,"Policy Coordination, noted that time for industry presentations",0,0.0,
+cal,train_1149,315c3a95e912e114de27ff9f6e4b,geometry,would be limited.,0,0.0,
+cal,train_1149,315c3a95e912e114de27ff9f6e4b,learned,"Policy Coordination, noted that time for industry presentations would be limited.",0,0.0,
+cal,train_1149,315c3a95e912e114de27ff9f6e4b,oracle_menu,would be limited.,0,0.0,
+cal,train_1154,7ea8544ca6007d6a642063cb10a6,simple_field,Executive Vice President,1,1.0,
+cal,train_1154,7ea8544ca6007d6a642063cb10a6,geometry,Executive Vice President,1,1.0,
+cal,train_1154,7ea8544ca6007d6a642063cb10a6,learned,James L. Mark Executive Vice President,0,0.631578947368421,
+cal,train_1154,7ea8544ca6007d6a642063cb10a6,oracle_menu,Executive Vice President,1,1.0,
+cal,train_1161,7ea8544ca6007d6a642063cb10a6,simple_field,"June 18, 1976",1,1.0,
+cal,train_1161,7ea8544ca6007d6a642063cb10a6,geometry,charge,0,0.0,
+cal,train_1161,7ea8544ca6007d6a642063cb10a6,learned,I,0,0.0,
+cal,train_1161,7ea8544ca6007d6a642063cb10a6,oracle_menu,"June 18, 1976",1,1.0,
+cal,train_1163,07118e68cb468d39509b77c2c607,simple_field,"Swanson, who recently accompanied him on a tour to promote sweetener.",0,0.0,
+cal,train_1163,07118e68cb468d39509b77c2c607,geometry,.,0,0.0,
+cal,train_1163,07118e68cb468d39509b77c2c607,learned,a,0,0.0,
+cal,train_1163,07118e68cb468d39509b77c2c607,oracle_menu,.,0,0.0,
+cal,train_1167,07118e68cb468d39509b77c2c607,simple_field,Visualize five pounds of sugar - the weight Sugar is being named by some natural-food,0,0.0,
+cal,train_1167,07118e68cb468d39509b77c2c607,geometry,Food,0,0.0,
+cal,train_1167,07118e68cb468d39509b77c2c607,learned,other popular means of sweetening the diet.,0,0.0,
+cal,train_1167,07118e68cb468d39509b77c2c607,oracle_menu,Food,0,0.0,
+cal,train_1168,07118e68cb468d39509b77c2c607,simple_field,"Miss Swanson, movie queen from the silent-film days and nutrient the body needs for energy. However,",0,0.0,
+cal,train_1168,07118e68cb468d39509b77c2c607,geometry,may,0,0.0,
+cal,train_1168,07118e68cb468d39509b77c2c607,learned,may,0,0.0,
+cal,train_1168,07118e68cb468d39509b77c2c607,oracle_menu,"carbohydrates,",0,0.9285714285714286,
+cal,train_1169,07118e68cb468d39509b77c2c607,simple_field,"""You have to hand it to the dentists,"" sald Dufty. ""They ""Sugar Blues,"" named for a",0,0.0,
+cal,train_1169,07118e68cb468d39509b77c2c607,geometry,at,0,0.0,
+cal,train_1169,07118e68cb468d39509b77c2c607,learned,"habit-forming in a psychological way,"" said",0,0.0,
+cal,train_1169,07118e68cb468d39509b77c2c607,oracle_menu,"Fletcher,",0,0.5384615384615384,
+cal,train_1170,07118e68cb468d39509b77c2c607,simple_field,"espouses Oriental yin and yang principles Instead of Western ""Not in a physiological sense, but it",0,0.0,
+cal,train_1170,07118e68cb468d39509b77c2c607,geometry,in,0,0.0,
+cal,train_1170,07118e68cb468d39509b77c2c607,learned,a,0,0.0,
+cal,train_1170,07118e68cb468d39509b77c2c607,oracle_menu,in,0,0.0,
+cal,train_1171,07118e68cb468d39509b77c2c607,simple_field,cago Nutrition Assn.,0,0.0,
+cal,train_1171,07118e68cb468d39509b77c2c607,geometry,cut,0,0.0,
+cal,train_1171,07118e68cb468d39509b77c2c607,learned,"ure, taken from a U.S. Agriculture Depart-",0,0.0,
+cal,train_1171,07118e68cb468d39509b77c2c607,oracle_menu,cut,0,0.0,
+cal,train_1172,0f2d3c124dc56c30c48b04566cd9,simple_field,"purity, but we cannot guarantee that is is entirely fair,",0,0.0,
+cal,train_1172,0f2d3c124dc56c30c48b04566cd9,geometry,purity,0,0.0,
+cal,train_1172,0f2d3c124dc56c30c48b04566cd9,learned,"purity, but we cannot guarantee that is is entirely fair,",0,0.0,
+cal,train_1172,0f2d3c124dc56c30c48b04566cd9,oracle_menu,evaluating,0,0.5882352941176471,
+cal,train_1173,7ea8544ca6007d6a642063cb10a6,simple_field,from the Company last week. I would appreciate your removing,0,0.0,
+cal,train_1173,7ea8544ca6007d6a642063cb10a6,geometry,is,0,0.0,
+cal,train_1173,7ea8544ca6007d6a642063cb10a6,learned,resigned,0,0.0,
+cal,train_1173,7ea8544ca6007d6a642063cb10a6,oracle_menu,is,0,0.0,
+cal,train_1174,0f2d3c124dc56c30c48b04566cd9,simple_field,John E. Hedde,1,1.0,
+cal,train_1174,0f2d3c124dc56c30c48b04566cd9,geometry,payment due to a lower than base period purity. The,0,0.0,
+cal,train_1174,0f2d3c124dc56c30c48b04566cd9,learned,a,0,0.0,
+cal,train_1174,0f2d3c124dc56c30c48b04566cd9,oracle_menu,John E. Hedde,1,1.0,
+cal,train_1177,7ea8544ca6007d6a642063cb10a6,simple_field,"December 28, 1976",1,1.0,
+cal,train_1177,7ea8544ca6007d6a642063cb10a6,geometry,some,0,0.0,
+cal,train_1177,7ea8544ca6007d6a642063cb10a6,learned,a,0,0.0,
+cal,train_1177,7ea8544ca6007d6a642063cb10a6,oracle_menu,"December 28, 1976",1,1.0,
+cal,train_1179,7ea8544ca6007d6a642063cb10a6,simple_field,"C.D. Fleet, Jr.",0,0.0,
+cal,train_1179,7ea8544ca6007d6a642063cb10a6,geometry,some,0,0.0,
+cal,train_1179,7ea8544ca6007d6a642063cb10a6,learned,a,0,0.0,
+cal,train_1179,7ea8544ca6007d6a642063cb10a6,oracle_menu,Mr. Bill Tatem,1,1.0,
+cal,train_1180,7ea8544ca6007d6a642063cb10a6,simple_field,"C.D. Fleet, Jr.",1,1.0,
+cal,train_1180,7ea8544ca6007d6a642063cb10a6,geometry,is,0,0.0,
+cal,train_1180,7ea8544ca6007d6a642063cb10a6,learned,"a food and with a very good group. Very truly yours,",0,0.0,
+cal,train_1180,7ea8544ca6007d6a642063cb10a6,oracle_menu,"C.D. Fleet, Jr.",1,1.0,
+cal,train_1182,7ea8544ca6007d6a642063cb10a6,simple_field,""" is scheduling",0,0.0,
+cal,train_1182,7ea8544ca6007d6a642063cb10a6,geometry,is,0,0.0,
+cal,train_1182,7ea8544ca6007d6a642063cb10a6,learned,scheduling,0,0.0,
+cal,train_1182,7ea8544ca6007d6a642063cb10a6,oracle_menu,healthful,0,0.5294117647058824,
+cal,train_1185,7ea8544ca6007d6a642063cb10a6,simple_field,"1511 K Street, N.W.",0,0.0,
+cal,train_1185,7ea8544ca6007d6a642063cb10a6,geometry,some,0,0.0,
+cal,train_1185,7ea8544ca6007d6a642063cb10a6,learned,a,0,0.0,
+cal,train_1185,7ea8544ca6007d6a642063cb10a6,oracle_menu,"Washington, D.C. 20005",0,0.7272727272727273,
+cal,train_1215,265971ff7de83a8c287a802b49ea,simple_field,Editor-Director of Public Relations,0,0.0,
+cal,train_1215,265971ff7de83a8c287a802b49ea,geometry,Editor-Director of Public Relations,0,0.0,
+cal,train_1215,265971ff7de83a8c287a802b49ea,learned,Secretary-Treasurer,0,0.0,
+cal,train_1215,265971ff7de83a8c287a802b49ea,oracle_menu,J. Nelson Fairbanks,1,1.0,
+cal,train_1217,265971ff7de83a8c287a802b49ea,simple_field,Geneva Conference OFFICERS,0,0.0,
+cal,train_1217,265971ff7de83a8c287a802b49ea,geometry,COWAN,0,0.0,
+cal,train_1217,265971ff7de83a8c287a802b49ea,learned,Managing Editor,1,1.0,
+cal,train_1217,265971ff7de83a8c287a802b49ea,oracle_menu,Managing Editor,1,1.0,
+cal,train_1218,265971ff7de83a8c287a802b49ea,simple_field,Select Committee on,0,0.0,
+cal,train_1218,265971ff7de83a8c287a802b49ea,geometry,the,0,0.0,
+cal,train_1218,265971ff7de83a8c287a802b49ea,learned,"Arthur Kirstein, III",0,0.0,
+cal,train_1218,265971ff7de83a8c287a802b49ea,oracle_menu,17%,1,1.0,
+cal,train_1219,265971ff7de83a8c287a802b49ea,simple_field,United States Department of Agriculture estimates 1977 attack. The American Medical Association is the latest group,0,0.0,
+cal,train_1219,265971ff7de83a8c287a802b49ea,geometry,the,0,0.0,
+cal,train_1219,265971ff7de83a8c287a802b49ea,learned,attack. The American Medical Association is the latest group,0,0.0,
+cal,train_1219,265971ff7de83a8c287a802b49ea,oracle_menu,the,0,0.0,
+cal,train_1220,265971ff7de83a8c287a802b49ea,simple_field,multi-,0,0.0,
+cal,train_1220,265971ff7de83a8c287a802b49ea,geometry,Tour.,0,0.0,
+cal,train_1220,265971ff7de83a8c287a802b49ea,learned,family shelters and barracks) separate rooms must be,0,0.0,
+cal,train_1220,265971ff7de83a8c287a802b49ea,oracle_menu,Tour.,0,0.0,
+cal,train_1222,265971ff7de83a8c287a802b49ea,simple_field,"sugar industry began a week late this year (August 29) but is ners Association, egg producers,",0,0.0,
+cal,train_1222,265971ff7de83a8c287a802b49ea,geometry,"ners Association, egg producers, the National Dairy Council",0,0.0,
+cal,train_1222,265971ff7de83a8c287a802b49ea,learned,"ners Association, egg producers, the National Dairy Council",0,0.0,
+cal,train_1222,265971ff7de83a8c287a802b49ea,oracle_menu,sugar industry began a week late this year (August 29) but is,0,0.5245901639344263,
+cal,train_1223,265971ff7de83a8c287a802b49ea,simple_field,"must be marked ""for",0,0.0,
+cal,train_1223,265971ff7de83a8c287a802b49ea,geometry,This,0,0.0,
+cal,train_1223,265971ff7de83a8c287a802b49ea,learned,"men"" and ""for women"" in English and in the native",0,0.0,
+cal,train_1223,265971ff7de83a8c287a802b49ea,oracle_menu,"Burgess,",0,0.5454545454545454,
+cal,train_1224,315c3a95e912e114de27ff9f6e4b,simple_field,"The Sugar Association, Inc.",0,0.0,
+cal,train_1224,315c3a95e912e114de27ff9f6e4b,geometry,The Sugar,0,0.0,
+cal,train_1224,315c3a95e912e114de27ff9f6e4b,learned,"Association,",0,0.0,
+cal,train_1224,315c3a95e912e114de27ff9f6e4b,oracle_menu,Director Public Relations,1,1.0,
+cal,train_1225,315c3a95e912e114de27ff9f6e4b,simple_field,Director Public Relations,1,1.0,
+cal,train_1225,315c3a95e912e114de27ff9f6e4b,geometry,Director Public Relations,1,1.0,
+cal,train_1225,315c3a95e912e114de27ff9f6e4b,learned,J. R. O' Connell Director Public Relations,0,0.5952380952380952,
+cal,train_1225,315c3a95e912e114de27ff9f6e4b,oracle_menu,Director Public Relations,1,1.0,
+cal,train_1227,315c3a95e912e114de27ff9f6e4b,simple_field,"Fact and Fiction.""",0,0.0,
+cal,train_1227,315c3a95e912e114de27ff9f6e4b,geometry,"""Sugar:",0,0.0,
+cal,train_1227,315c3a95e912e114de27ff9f6e4b,learned,"of ""Sugar: Fact and Fiction.""",0,0.0,
+cal,train_1227,315c3a95e912e114de27ff9f6e4b,oracle_menu,100,1,1.0,
+cal,train_1231,265971ff7de83a8c287a802b49ea,simple_field,"of each shelter. It shall be mounted on wooden, metal or",0,0.0,
+cal,train_1231,265971ff7de83a8c287a802b49ea,geometry,be,0,0.0,
+cal,train_1231,265971ff7de83a8c287a802b49ea,learned,"paper,",0,0.0,
+cal,train_1231,265971ff7de83a8c287a802b49ea,oracle_menu,be,0,0.0,
+cal,train_1232,265971ff7de83a8c287a802b49ea,simple_field,ered by other material. It should be posted at the loca-,0,0.0,
+cal,train_1232,265971ff7de83a8c287a802b49ea,geometry,$ 9.60,1,1.0,
+cal,train_1232,265971ff7de83a8c287a802b49ea,learned,$ 9.60,1,1.0,
+cal,train_1232,265971ff7de83a8c287a802b49ea,oracle_menu,$ 9.60,1,1.0,
+cal,train_1238,f7d8ebe1781517bbcc8f55a60d29,simple_field,GreatWestern United Corporation,0,0.0,
+cal,train_1238,f7d8ebe1781517bbcc8f55a60d29,geometry,several,0,0.0,
+cal,train_1238,f7d8ebe1781517bbcc8f55a60d29,learned,7/6/71,1,1.0,
+cal,train_1238,f7d8ebe1781517bbcc8f55a60d29,oracle_menu,7/6/71,1,1.0,
+cal,train_1239,f7d8ebe1781517bbcc8f55a60d29,simple_field,TO: Blake McFeely DATE: 7/6/71,0,0.0,
+cal,train_1239,f7d8ebe1781517bbcc8f55a60d29,geometry,the,0,0.0,
+cal,train_1239,f7d8ebe1781517bbcc8f55a60d29,learned,dominates,0,0.0,
+cal,train_1239,f7d8ebe1781517bbcc8f55a60d29,oracle_menu,the,0,0.0,

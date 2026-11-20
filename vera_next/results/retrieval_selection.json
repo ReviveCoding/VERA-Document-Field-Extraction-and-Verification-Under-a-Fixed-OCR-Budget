@@ -1,0 +1,12 @@
+{
+  "dev": {
+    "lex": 145,
+    "geometry": 153,
+    "learned": 157,
+    "fusion": 159
+  },
+  "selected": "fusion",
+  "fit_questions": 462,
+  "fit_lines": 15618,
+  "fit_positive": 678
+}

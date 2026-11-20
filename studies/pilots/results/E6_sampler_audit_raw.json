@@ -1,0 +1,162 @@
+[
+  {
+    "seed": 11,
+    "model": "fp32",
+    "sampler": "DDIM40_original",
+    "class_agreement_proxy": 0.21,
+    "sample_seconds_200": 0.01298805099997935,
+    "scope": "exploratory sampler diagnosis, unequal 40 vs 100 evaluation steps; no efficiency comparison claim"
+  },
+  {
+    "seed": 11,
+    "model": "fp32",
+    "sampler": "DDPM100_diagnostic",
+    "class_agreement_proxy": 0.9,
+    "sample_seconds_200": 0.035859462999951575,
+    "scope": "exploratory sampler diagnosis, unequal 40 vs 100 evaluation steps; no efficiency comparison claim"
+  },
+  {
+    "seed": 11,
+    "model": "int8_PTQ_actual",
+    "sampler": "DDIM40_original",
+    "class_agreement_proxy": 0.175,
+    "sample_seconds_200": 0.02440791599997283,
+    "scope": "exploratory sampler diagnosis, unequal 40 vs 100 evaluation steps; no efficiency comparison claim"
+  },
+  {
+    "seed": 11,
+    "model": "int8_PTQ_actual",
+    "sampler": "DDPM100_diagnostic",
+    "class_agreement_proxy": 0.9,
+    "sample_seconds_200": 0.04048221300001842,
+    "scope": "exploratory sampler diagnosis, unequal 40 vs 100 evaluation steps; no efficiency comparison claim"
+  },
+  {
+    "seed": 23,
+    "model": "fp32",
+    "sampler": "DDIM40_original",
+    "class_agreement_proxy": 0.14,
+    "sample_seconds_200": 0.011466341999948781,
+    "scope": "exploratory sampler diagnosis, unequal 40 vs 100 evaluation steps; no efficiency comparison claim"
+  },
+  {
+    "seed": 23,
+    "model": "fp32",
+    "sampler": "DDPM100_diagnostic",
+    "class_agreement_proxy": 0.895,
+    "sample_seconds_200": 0.03341822499999125,
+    "scope": "exploratory sampler diagnosis, unequal 40 vs 100 evaluation steps; no efficiency comparison claim"
+  },
+  {
+    "seed": 23,
+    "model": "int8_PTQ_actual",
+    "sampler": "DDIM40_original",
+    "class_agreement_proxy": 0.12,
+    "sample_seconds_200": 0.014275593999968805,
+    "scope": "exploratory sampler diagnosis, unequal 40 vs 100 evaluation steps; no efficiency comparison claim"
+  },
+  {
+    "seed": 23,
+    "model": "int8_PTQ_actual",
+    "sampler": "DDPM100_diagnostic",
+    "class_agreement_proxy": 0.89,
+    "sample_seconds_200": 0.04807903799996893,
+    "scope": "exploratory sampler diagnosis, unequal 40 vs 100 evaluation steps; no efficiency comparison claim"
+  },
+  {
+    "seed": 37,
+    "model": "fp32",
+    "sampler": "DDIM40_original",
+    "class_agreement_proxy": 0.13,
+    "sample_seconds_200": 0.014000624000004791,
+    "scope": "exploratory sampler diagnosis, unequal 40 vs 100 evaluation steps; no efficiency comparison claim"
+  },
+  {
+    "seed": 37,
+    "model": "fp32",
+    "sampler": "DDPM100_diagnostic",
+    "class_agreement_proxy": 0.835,
+    "sample_seconds_200": 0.0378906260000349,
+    "scope": "exploratory sampler diagnosis, unequal 40 vs 100 evaluation steps; no efficiency comparison claim"
+  },
+  {
+    "seed": 37,
+    "model": "int8_PTQ_actual",
+    "sampler": "DDIM40_original",
+    "class_agreement_proxy": 0.14,
+    "sample_seconds_200": 0.01429211699996813,
+    "scope": "exploratory sampler diagnosis, unequal 40 vs 100 evaluation steps; no efficiency comparison claim"
+  },
+  {
+    "seed": 37,
+    "model": "int8_PTQ_actual",
+    "sampler": "DDPM100_diagnostic",
+    "class_agreement_proxy": 0.835,
+    "sample_seconds_200": 0.04156542099997296,
+    "scope": "exploratory sampler diagnosis, unequal 40 vs 100 evaluation steps; no efficiency comparison claim"
+  },
+  {
+    "seed": 51,
+    "model": "fp32",
+    "sampler": "DDIM40_original",
+    "class_agreement_proxy": 0.125,
+    "sample_seconds_200": 0.010985406000031617,
+    "scope": "exploratory sampler diagnosis, unequal 40 vs 100 evaluation steps; no efficiency comparison claim"
+  },
+  {
+    "seed": 51,
+    "model": "fp32",
+    "sampler": "DDPM100_diagnostic",
+    "class_agreement_proxy": 0.96,
+    "sample_seconds_200": 0.03139589900001738,
+    "scope": "exploratory sampler diagnosis, unequal 40 vs 100 evaluation steps; no efficiency comparison claim"
+  },
+  {
+    "seed": 51,
+    "model": "int8_PTQ_actual",
+    "sampler": "DDIM40_original",
+    "class_agreement_proxy": 0.11,
+    "sample_seconds_200": 0.013937372000100368,
+    "scope": "exploratory sampler diagnosis, unequal 40 vs 100 evaluation steps; no efficiency comparison claim"
+  },
+  {
+    "seed": 51,
+    "model": "int8_PTQ_actual",
+    "sampler": "DDPM100_diagnostic",
+    "class_agreement_proxy": 0.965,
+    "sample_seconds_200": 0.05150790599998345,
+    "scope": "exploratory sampler diagnosis, unequal 40 vs 100 evaluation steps; no efficiency comparison claim"
+  },
+  {
+    "seed": 71,
+    "model": "fp32",
+    "sampler": "DDIM40_original",
+    "class_agreement_proxy": 0.155,
+    "sample_seconds_200": 0.010204128999930617,
+    "scope": "exploratory sampler diagnosis, unequal 40 vs 100 evaluation steps; no efficiency comparison claim"
+  },
+  {
+    "seed": 71,
+    "model": "fp32",
+    "sampler": "DDPM100_diagnostic",
+    "class_agreement_proxy": 0.875,
+    "sample_seconds_200": 0.03319032399997468,
+    "scope": "exploratory sampler diagnosis, unequal 40 vs 100 evaluation steps; no efficiency comparison claim"
+  },
+  {
+    "seed": 71,
+    "model": "int8_PTQ_actual",
+    "sampler": "DDIM40_original",
+    "class_agreement_proxy": 0.13,
+    "sample_seconds_200": 0.012488507000057325,
+    "scope": "exploratory sampler diagnosis, unequal 40 vs 100 evaluation steps; no efficiency comparison claim"
+  },
+  {
+    "seed": 71,
+    "model": "int8_PTQ_actual",
+    "sampler": "DDPM100_diagnostic",
+    "class_agreement_proxy": 0.885,
+    "sample_seconds_200": 0.041629876000001786,
+    "scope": "exploratory sampler diagnosis, unequal 40 vs 100 evaluation steps; no efficiency comparison claim"
+  }
+]

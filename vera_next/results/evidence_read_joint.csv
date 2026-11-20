@@ -1,0 +1,17 @@
+split,old_contains,new_contains,n,legacy_correct,reranked_correct,repairs,harms
+dev,0,0,30,3,3,1,1
+dev,0,1,18,8,9,3,2
+dev,1,0,1,1,1,0,0
+dev,1,1,141,79,79,4,4
+cal,0,0,42,9,9,0,0
+cal,0,1,21,13,14,2,1
+cal,1,0,5,4,2,0,2
+cal,1,1,164,104,106,10,8
+test,0,0,25,7,6,1,2
+test,0,1,24,4,6,3,1
+test,1,0,2,0,0,0,0
+test,1,1,149,72,80,14,6
+external,0,0,71,4,6,2,0
+external,0,1,2,0,0,0,0
+external,1,0,1,1,0,0,1
+external,1,1,19,9,9,0,0

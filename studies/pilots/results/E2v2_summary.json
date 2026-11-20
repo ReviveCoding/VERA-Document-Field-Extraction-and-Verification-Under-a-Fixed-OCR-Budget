@@ -1,0 +1,68 @@
+[
+  {
+    "distribution": "iid",
+    "method": "direct_residual",
+    "runs": 5,
+    "iou_mean": 0.8450394791789281,
+    "iou_sd": 0.001087916213149481,
+    "region_recall_mean": 0.924203730378558,
+    "region_recall_sd": 0.0018595660612110109,
+    "complete_box_coverage_mean": 0.08255555555555556,
+    "complete_box_coverage_sd": 0.003940138494777146
+  },
+  {
+    "distribution": "iid",
+    "method": "constrained_recover_correct",
+    "runs": 5,
+    "iou_mean": 0.823022880979153,
+    "iou_sd": 0.003992347473412962,
+    "region_recall_mean": 0.9044481116591451,
+    "region_recall_sd": 0.0010468781058555101,
+    "complete_box_coverage_mean": 0.052222222222222225,
+    "complete_box_coverage_sd": 0.0039283710065919275
+  },
+  {
+    "distribution": "iid",
+    "method": "development_selected",
+    "runs": 5,
+    "iou_mean": 0.8450394791789281,
+    "iou_sd": 0.001087916213149481,
+    "region_recall_mean": 0.924203730378558,
+    "region_recall_sd": 0.0018595660612110109,
+    "complete_box_coverage_mean": 0.08255555555555556,
+    "complete_box_coverage_sd": 0.003940138494777146
+  },
+  {
+    "distribution": "shift",
+    "method": "direct_residual",
+    "runs": 5,
+    "iou_mean": 0.7410403056152844,
+    "iou_sd": 0.0010218259364120075,
+    "region_recall_mean": 0.873004557167927,
+    "region_recall_sd": 0.0013605440516994375,
+    "complete_box_coverage_mean": 0.1068888888888889,
+    "complete_box_coverage_sd": 0.006638830776128734
+  },
+  {
+    "distribution": "shift",
+    "method": "constrained_recover_correct",
+    "runs": 5,
+    "iou_mean": 0.6799631654223509,
+    "iou_sd": 0.005113160162849707,
+    "region_recall_mean": 0.8709819654872837,
+    "region_recall_sd": 0.005359356589393941,
+    "complete_box_coverage_mean": 0.10333333333333332,
+    "complete_box_coverage_sd": 0.00884537962671703
+  },
+  {
+    "distribution": "shift",
+    "method": "development_selected",
+    "runs": 5,
+    "iou_mean": 0.7410403056152844,
+    "iou_sd": 0.0010218259364120075,
+    "region_recall_mean": 0.873004557167927,
+    "region_recall_sd": 0.0013605440516994375,
+    "complete_box_coverage_mean": 0.1068888888888889,
+    "complete_box_coverage_sd": 0.006638830776128734
+  }
+]

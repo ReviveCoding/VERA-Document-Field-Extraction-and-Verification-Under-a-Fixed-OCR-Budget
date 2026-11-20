@@ -1,0 +1,159 @@
+{
+  "certificate": {
+    "threshold": 0.35000000000000003,
+    "accepted": 242,
+    "errors": 10,
+    "upper_bound": 0.09130246757616352,
+    "valid": true
+  },
+  "grid": [
+    {
+      "threshold": 0.0,
+      "accepted": 0,
+      "errors": 0,
+      "upper_bound": 1.0,
+      "valid": false
+    },
+    {
+      "threshold": 0.05,
+      "accepted": 152,
+      "errors": 1,
+      "upper_bound": 0.053104613030532766,
+      "valid": true
+    },
+    {
+      "threshold": 0.1,
+      "accepted": 181,
+      "errors": 3,
+      "upper_bound": 0.06441306742064928,
+      "valid": true
+    },
+    {
+      "threshold": 0.15000000000000002,
+      "accepted": 202,
+      "errors": 4,
+      "upper_bound": 0.06585173411840448,
+      "valid": true
+    },
+    {
+      "threshold": 0.2,
+      "accepted": 214,
+      "errors": 7,
+      "upper_bound": 0.08329421541808886,
+      "valid": true
+    },
+    {
+      "threshold": 0.25,
+      "accepted": 224,
+      "errors": 9,
+      "upper_bound": 0.09228887761241143,
+      "valid": true
+    },
+    {
+      "threshold": 0.30000000000000004,
+      "accepted": 234,
+      "errors": 9,
+      "upper_bound": 0.08844922613785018,
+      "valid": true
+    },
+    {
+      "threshold": 0.35000000000000003,
+      "accepted": 242,
+      "errors": 10,
+      "upper_bound": 0.09130246757616352,
+      "valid": true
+    },
+    {
+      "threshold": 0.4,
+      "accepted": 244,
+      "errors": 12,
+      "upper_bound": 0.10164437194800828,
+      "valid": false
+    },
+    {
+      "threshold": 0.45,
+      "accepted": 252,
+      "errors": 13,
+      "upper_bound": 0.10377154588654278,
+      "valid": false
+    },
+    {
+      "threshold": 0.5,
+      "accepted": 256,
+      "errors": 13,
+      "upper_bound": 0.10219480273584623,
+      "valid": false
+    },
+    {
+      "threshold": 0.55,
+      "accepted": 261,
+      "errors": 13,
+      "upper_bound": 0.10028995810022995,
+      "valid": false
+    },
+    {
+      "threshold": 0.6000000000000001,
+      "accepted": 264,
+      "errors": 15,
+      "upper_bound": 0.10909401593818836,
+      "valid": false
+    },
+    {
+      "threshold": 0.65,
+      "accepted": 267,
+      "errors": 16,
+      "upper_bound": 0.11273600171115403,
+      "valid": false
+    },
+    {
+      "threshold": 0.7000000000000001,
+      "accepted": 269,
+      "errors": 17,
+      "upper_bound": 0.11667980453973012,
+      "valid": false
+    },
+    {
+      "threshold": 0.75,
+      "accepted": 270,
+      "errors": 17,
+      "upper_bound": 0.11626017071656435,
+      "valid": false
+    },
+    {
+      "threshold": 0.8,
+      "accepted": 270,
+      "errors": 17,
+      "upper_bound": 0.11626017071656435,
+      "valid": false
+    },
+    {
+      "threshold": 0.8500000000000001,
+      "accepted": 270,
+      "errors": 17,
+      "upper_bound": 0.11626017071656435,
+      "valid": false
+    },
+    {
+      "threshold": 0.9,
+      "accepted": 270,
+      "errors": 17,
+      "upper_bound": 0.11626017071656435,
+      "valid": false
+    },
+    {
+      "threshold": 0.9500000000000001,
+      "accepted": 270,
+      "errors": 17,
+      "upper_bound": 0.11626017071656435,
+      "valid": false
+    },
+    {
+      "threshold": 1.0,
+      "accepted": 270,
+      "errors": 17,
+      "upper_bound": 0.11626017071656435,
+      "valid": false
+    }
+  ],
+  "assumptions": "fixed cheap model, original-image independent calibration, IID mixture; no guarantee for shifted distribution or batch-coupled MILP policy"
+}

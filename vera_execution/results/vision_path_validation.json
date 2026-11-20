@@ -1,0 +1,16 @@
+[
+  {
+    "tag": "cc77cd725924ad7c095d0827ef8c",
+    "n": 36864,
+    "equal": 1.0,
+    "relative_l2": 0.0,
+    "max_abs": 0.0
+  },
+  {
+    "tag": "eab67c186f2dc947880724151819",
+    "n": 36864,
+    "equal": 1.0,
+    "relative_l2": 0.0,
+    "max_abs": 0.0
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "selection_fields": 58,
+  "selection_pages": 29,
+  "selection_ids_sha256": "e357cd0668eba885d684d3c4880b1b5e295a7ba9fe6210138ea6018171638bc3",
+  "geo_development_correct": {
+    "040": 17,
+    "041": 17
+  },
+  "geo_variant": "040",
+  "deploy_development_correct": {
+    "02": 17,
+    "01": 17,
+    "03R": 17,
+    "04": 17,
+    "06": 14,
+    "07": 13,
+    "08": 15,
+    "09": 13,
+    "10": 15,
+    "11": 12,
+    "12": 17,
+    "13": 12,
+    "14": 15,
+    "15": 12,
+    "16": 14,
+    "17": 15,
+    "18": 14,
+    "25": 19,
+    "27": 17,
+    "28": 17,
+    "29": 19
+  },
+  "transfer_policy": "25",
+  "locked_at": "2026-11-20T13:50:37.877839+00:00",
+  "prior_test_exposure": true
+}

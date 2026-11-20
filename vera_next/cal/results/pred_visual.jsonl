@@ -1,0 +1,232 @@
+{"arm": "detail_2x2_global", "id": "train_698", "group": "6f4a697a1ad43435a3cc69e807c5", "answer": "Ljng/mg per milligram.", "batch_s": 3.031828029997996, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1082", "group": "8223369d93e3b412888e67227113", "answer": "Great Western Sugar.", "batch_s": 3.031828029997996, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1017", "group": "6537e93b93eb7323f6cd513a52df", "answer": "BOARD ROOM.", "batch_s": 2.8862418720091227, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_392", "group": "6038cfbb9f89852aed8b19f0cd35", "answer": "Richard A. Rudick, M.D.", "batch_s": 2.8862418720091227, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1134", "group": "8ffa24cd563d738f049ea3868a10", "answer": "$19", "batch_s": 2.7480318669986445, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_445", "group": "7d91c5b5431b51068f8a51e3abb9", "answer": "4:00pm -5:00pm", "batch_s": 2.7480318669986445, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_273", "group": "1f1f91e42050384cfff49ef25f50", "answer": "University of Florida", "batch_s": 2.9056833049980924, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_559", "group": "520664c6dd1b57ba6060666b786c", "answer": "PEP (prescription drug monitoring event marketing)", "batch_s": 2.9056833049980924, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_693", "group": "03f16c55a594aef0dc31e8384e40", "answer": "American Chemistry Council", "batch_s": 1.7567276490008226, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1154", "group": "7ea8544ca6007d6a642063cb10a6", "answer": "Executive Vice President", "batch_s": 1.7567276490008226, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1040", "group": "4e1ea9a8724b90235e05b2c79254", "answer": "William M. White, Jr.", "batch_s": 2.4873567699978594, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_270", "group": "1f1f91e42050384cfff49ef25f50", "answer": "Caffeine", "batch_s": 2.4873567699978594, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_151", "group": "35c94f14ae40a342da2e503cc8e5", "answer": "kb:cw", "batch_s": 3.2875948479922954, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_971", "group": "1300c99c17d7fc46fd663edfd105", "answer": "MARCH 31, 2017", "batch_s": 3.2875948479922954, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_640", "group": "3aa6603c2871a6191699717d7c21", "answer": "ACTOS", "batch_s": 3.0014859270013403, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1179", "group": "7ea8544ca6007d6a642063cb10a6", "answer": "Mr. Bill Tatem, C.D. Fleet,", "batch_s": 3.0014859270013403, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_465", "group": "b118ea488b3bf4fff3254d36e45b", "answer": "ACTOS FDA RESPONSE TASK FORCE - T", "batch_s": 2.9493500950047746, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_793", "group": "4d9b1234525c571f14df69a91890", "answer": "STD", "batch_s": 2.9493500950047746, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_169", "group": "eac9bb2c10f356d7258440b2e5f1", "answer": "Year End December 31, 2009", "batch_s": 3.0963165760040283, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_161", "group": "35c94f14ae40a342da2e503cc8e5", "answer": "1200-1600 milligrams", "batch_s": 3.0963165760040283, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_25", "group": "a5e096df9cbbeca4c5dbcf2a2ccd", "answer": "ATB headquarters.", "batch_s": 2.285199466990889, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_275", "group": "182bdb12e8fbee92dfb4d47f1120", "answer": "Robert L. goldsmith", "batch_s": 2.285199466990889, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1172", "group": "0f2d3c124dc56c30c48b04566cd9", "answer": "Is usable for evaluating purity, but we cannot guarantee that is", "batch_s": 3.258809391001705, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1012", "group": "4e1ea9a8724b90235e05b2c79254", "answer": "Jim Amos, Superintendent of Kemp Factory.", "batch_s": 3.258809391001705, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_753", "group": "61e1d197ee3c8c66961234c66265", "answer": "20", "batch_s": 3.8780785300041316, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_291", "group": "1f1f91e42050384cfff49ef25f50", "answer": "Chinese emperor Shen Qun Nung", "batch_s": 3.8780785300041316, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_477", "group": "546a1f5fc7ff6a21ec254c6b7175", "answer": "High protien content", "batch_s": 3.0808897219976643, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1215", "group": "265971ff7de83a8c287a802b49ea", "answer": "J. John A. Yawhgwerf", "batch_s": 3.0808897219976643, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_857", "group": "a8804aecdb980c27f4ffa0e1b092", "answer": "Dr. Nancy Beck", "batch_s": 2.6503612580127083, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_665", "group": "61e1d197ee3c8c66961234c66265", "answer": "Michael Dourson, Bernard Gadagbui, John", "batch_s": 2.6503612580127083, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_335", "group": "0cf966004e6fbf271467aaaf64d2", "answer": "Takeda Global Research & Development Center, INC.", "batch_s": 2.6245549459999893, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_703", "group": "6f4a697a1ad43435a3cc69e807c5", "answer": "Target Risk (TR)", "batch_s": 2.6245549459999893, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_633", "group": "61e1d197ee3c8c66961234c66265", "answer": "Alliance for Risk Assessment", "batch_s": 2.0374373410013504, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1072", "group": "02a9c2490ce765c6c0668dd4f2d3", "answer": "THE EVENING STAR", "batch_s": 2.0374373410013504, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_418", "group": "fb270bef29474bf7c9a55af8edf2", "answer": "10/26/93 15", "batch_s": 2.5703033820027485, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_237", "group": "2489f5ff4af980a087bdd3952a46", "answer": "The coca-cola company", "batch_s": 2.5703033820027485, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_452", "group": "546a1f5fc7ff6a21ec254c6b7175", "answer": "Correlation observed in cohen's paper is 0.", "batch_s": 2.534881908009993, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_529", "group": "904748d63c21bb7ac1dd363b709c", "answer": "GLYCEMIC", "batch_s": 2.534881908009993, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1147", "group": "315c3a95e912e114de27ff9f6e4b", "answer": "San Francisco", "batch_s": 2.172885681997286, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_186", "group": "18fbd2727f4b7445f4a653cde046", "answer": "Bill Wolf, Editor.", "batch_s": 2.172885681997286, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1061", "group": "40039ee1b34ba2869185446a8c42", "answer": "Friday, July 16, 1978", "batch_s": 2.6140121990029, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_236", "group": "2489f5ff4af980a087bdd3952a46", "answer": "Ms. M. Catherine LeRza", "batch_s": 2.6140121990029, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_304", "group": "07e8741046947fc628c47577d2d9", "answer": "High", "batch_s": 2.469311592998565, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1125", "group": "315c3a95e912e114de27ff9f6e4b", "answer": "Sugar may be a scapegoat in obesity, diabetes,", "batch_s": 2.469311592998565, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_228", "group": "2fe8e71ea6378af8f54ebd74c9f0", "answer": "President and Chief Operating Officer", "batch_s": 2.2221777709928574, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_701", "group": "6f4a697a1ad43435a3cc69e807c5", "answer": "Relative Source Contribution (RSC)", "batch_s": 2.2221777709928574, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_694", "group": "6f4a697a1ad43435a3cc69e807c5", "answer": "1000", "batch_s": 2.0119559440063313, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_235", "group": "2489f5ff4af980a087bdd3952a46", "answer": "Public Relations Assistant", "batch_s": 2.0119559440063313, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_297", "group": "1f1f91e42050384cfff49ef25f50", "answer": "Spanish Conquerors", "batch_s": 2.464572330005467, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_66", "group": "36586aa6293c56dde8ab67878751", "answer": "R.J. Reynolds tobacco company.", "batch_s": 2.464572330005467, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1223", "group": "265971ff7de83a8c287a802b49ea", "answer": "Mr. Ray Burgess", "batch_s": 2.211444359010784, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_217", "group": "6aad3e257b77c81295f51e2a6856", "answer": "11791", "batch_s": 2.211444359010784, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_497", "group": "e58e0fffa133ab15ea76371bb741", "answer": "Monday 28th November 2005", "batch_s": 2.591137148992857, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_171", "group": "35c94f14ae40a342da2e503cc8e5", "answer": "The acid in the coca-cola company is beet", "batch_s": 2.591137148992857, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1122", "group": "f4c4b456e58d1cfe48c104e07e9d", "answer": "KEIL'S", "batch_s": 1.9248352020076709, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_249", "group": "1f1f91e42050384cfff49ef25f50", "answer": "Soft Drink Ingredient Series", "batch_s": 1.9248352020076709, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_138", "group": "35c94f14ae40a342da2e503cc8e5", "answer": "Carbon dioxide  produces carbonic dioxide", "batch_s": 2.541411999001866, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_860", "group": "a8804aecdb980c27f4ffa0e1b092", "answer": "Office of Management and Budget 2011", "batch_s": 2.541411999001866, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_227", "group": "2fe8e71ea6378af8f54ebd74c9f0", "answer": "Mr. John R. Alm.", "batch_s": 2.5564053319976665, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_671", "group": "61e1d197ee3c8c66961234c66265", "answer": "Over 300 scientists from multiple international organizations are invited", "batch_s": 2.5564053319976665, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1161", "group": "7ea8544ca6007d6a642063cb10a6", "answer": "June 18, 1976", "batch_s": 2.8204199860047083, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_238", "group": "2489f5ff4af980a087bdd3952a46", "answer": "-3-", "batch_s": 2.8204199860047083, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_137", "group": "35c94f14ae40a342da2e503cc8e5", "answer": "15 countries", "batch_s": 1.7015787860000273, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_637", "group": "6ac0eaa984873fe30d9f0732db75", "answer": "39.", "batch_s": 1.7015787860000273, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1118", "group": "265971ff7de83a8c287a802b49ea", "answer": "July/September, 1977", "batch_s": 2.7502033100026892, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_136", "group": "35c94f14ae40a342da2e503cc8e5", "answer": "1805", "batch_s": 2.7502033100026892, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_185", "group": "18fbd2727f4b7445f4a653cde046", "answer": "17 March 1975", "batch_s": 2.569676808998338, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_88", "group": "14641e151bfc4aaae4f9dc994136", "answer": "June 19, 1990", "batch_s": 2.569676808998338, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1145", "group": "315c3a95e912e114de27ff9f6e4b", "answer": "Dr. Allan Pobes", "batch_s": 1.9789282419951633, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_670", "group": "61e1d197ee3c8c66961234c66265", "answer": "Trichloroethylene.", "batch_s": 1.9789282419951633, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_775", "group": "b1c32fea249922948895878bc5a9", "answer": "Investigator Initiated Trials (IITs)", "batch_s": 2.2084402769978624, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1050", "group": "e2448b96d83168c5961c97bc0773", "answer": "Ottawa-Glandorf High School Stage Band.", "batch_s": 2.2084402769978624, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_553", "group": "520664c6dd1b57ba6060666b786c", "answer": "Pogilitz: Need to commit to studies to investigate", "batch_s": 2.193227634008508, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_420", "group": "fb270bef29474bf7c9a55af8edf2", "answer": "JANETTE LWELCH", "batch_s": 2.193227634008508, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1119", "group": "265971ff7de83a8c287a802b49ea", "answer": "Antuna", "batch_s": 2.023641167994356, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1163", "group": "07118e68cb468d39509b77c2c607", "answer": "John W. Tatem Jr.", "batch_s": 2.023641167994356, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_144", "group": "35c94f14ae40a342da2e503cc8e5", "answer": "1-800-438-2", "batch_s": 2.5492366230027983, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_125", "group": "35c94f14ae40a342da2e503cc8e5", "answer": "Consumer Information", "batch_s": 2.5492366230027983, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_26", "group": "a5e096df9cbbeca4c5dbcf2a2ccd", "answer": "Two distinct mechanisms appear to play a role in the breakup", "batch_s": 2.8214923870109487, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_314", "group": "7709531988d770aa3f881528535b", "answer": "8:00-9:00.", "batch_s": 2.8214923870109487, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_664", "group": "61e1d197ee3c8c66961234c66265", "answer": "Thank you", "batch_s": 2.9312246149929706, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_339", "group": "0cf966004e6fbf271467aaaf64d2", "answer": "Takeda Global Research & Development Center, INC.", "batch_s": 2.9312246149929706, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_343", "group": "e20065c2630626ec50c1df7e97a9", "answer": "Lilly and Company", "batch_s": 2.8463439629995264, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1220", "group": "265971ff7de83a8c287a802b49ea", "answer": "Saturday, November 19, 1977", "batch_s": 2.8463439629995264, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1020", "group": "a1a8e7a1a194008fbdcffad8d5ad", "answer": "FEB 3 1999", "batch_s": 2.348499190004077, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1171", "group": "07118e68cb468d39509b77c2c607", "answer": "William H. Bowen", "batch_s": 2.348499190004077, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1219", "group": "265971ff7de83a8c287a802b49ea", "answer": "24%", "batch_s": 2.561823775002267, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1121", "group": "f4c4b456e58d1cfe48c104e07e9d", "answer": "LOVELL", "batch_s": 2.561823775002267, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_6", "group": "14641e151bfc4aaae4f9dc994136", "answer": "3", "batch_s": 2.6107273570087273, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_276", "group": "7af4d99fe14c7694a878664711de", "answer": "78-N-0158", "batch_s": 2.6107273570087273, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_287", "group": "1f1f91e42050384cfff49ef25f50", "answer": "Caffeine.", "batch_s": 2.0233251139870845, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1239", "group": "f7d8ebe1781517bbcc8f55a60d29", "answer": "Great Western United.", "batch_s": 2.0233251139870845, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_859", "group": "a8804aecdb980c27f4ffa0e1b092", "answer": "National Non-profit Public Interest Organization.", "batch_s": 2.5932317750121, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1177", "group": "7ea8544ca6007d6a642063cb10a6", "answer": "December 28, 1976", "batch_s": 2.5932317750121, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_150", "group": "35c94f14ae40a342da2e503cc8e5", "answer": "Mr. Thomas: Dear Mr. Thomas:", "batch_s": 2.326352023999789, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_87", "group": "14641e151bfc4aaae4f9dc994136", "answer": "Modifications to Eight-Port Sideside Instrument", "batch_s": 2.326352023999789, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_421", "group": "fb270bef29474bf7c9a55af8edf2", "answer": "10/26/93 15", "batch_s": 2.723021747005987, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_313", "group": "7709531988d770aa3f881528535b", "answer": "Draft Agenda.", "batch_s": 2.723021747005987, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_792", "group": "4d9b1234525c571f14df69a91890", "answer": "tomorrow", "batch_s": 3.0787140290049138, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_924", "group": "6aaaabdcca6a80c87498065449e0", "answer": "Kimberly Wise@americanchemistry.com", "batch_s": 3.0787140290049138, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1227", "group": "315c3a95e912e114de27ff9f6e4b", "answer": "100", "batch_s": 2.628871838998748, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_279", "group": "7af4d99fe14c7694a878664711de", "answer": "September 27, 1978", "batch_s": 2.628871838998748, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1168", "group": "07118e68cb468d39509b77c2c607", "answer": "Sugar.", "batch_s": 2.3145595809910446, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_476", "group": "546a1f5fc7ff6a21ec254c6b7175", "answer": "Takeda Europe successfully employed strategy defeated Cohen hypothesis, despite", "batch_s": 2.3145595809910446, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1218", "group": "265971ff7de83a8c287a802b49ea", "answer": "244 million tons.", "batch_s": 2.3641859580093296, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1142", "group": "7ea8544ca6007d6a642063cb10a6", "answer": "June 21, 1976", "batch_s": 2.3641859580093296, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_234", "group": "2489f5ff4af980a087bdd3952a46", "answer": "November 1, 1972", "batch_s": 2.1497920510009862, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1062", "group": "40039ee1b34ba2869185446a8c42", "answer": "Thornton", "batch_s": 2.1497920510009862, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1090", "group": "265971ff7de83a8c287a802b49ea", "answer": "Fruit or sugar", "batch_s": 2.2267257470084587, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_856", "group": "a8804aecdb980c27f4ffa0e1b092", "answer": "June 15, 2006", "batch_s": 2.2267257470084587, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1124", "group": "f4c4b456e58d1cfe48c104e07e9d", "answer": "Dr. Clark A. Burrell", "batch_s": 1.9806640049937414, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1120", "group": "265971ff7de83a8c287a802b49ea", "answer": "Jose M. Antuna", "batch_s": 1.9806640049937414, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_925", "group": "6aaaabdcca6a80c87498065449e0", "answer": "Nancy Beck, Ph.D.", "batch_s": 2.8149675259919604, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_142", "group": "35c94f14ae40a342da2e503cc8e5", "answer": "1,800-438-2", "batch_s": 2.8149675259919604, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1144", "group": "315c3a95e912e114de27ff9f6e4b", "answer": "May 4, 1978", "batch_s": 2.390847948001465, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_68", "group": "36586aa6293c56dde8ab67878751", "answer": "June 18, 1992", "batch_s": 2.390847948001465, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1048", "group": "a1a8e7a1a194008fbdcffad8d5ad", "answer": "46 travellers.", "batch_s": 2.238927894999506, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_808", "group": "6aaaabdcca6a80c87498065449e0", "answer": "January 28, 2013", "batch_s": 2.238927894999506, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_67", "group": "36586aa6293c56dde8ab67878751", "answer": "J. D. Phillips", "batch_s": 1.9146596399950795, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1173", "group": "7ea8544ca6007d6a642063cb10a6", "answer": "Larry McGhee", "batch_s": 1.9146596399950795, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1185", "group": "7ea8544ca6007d6a642063cb10a6", "answer": "Washington, D.C.", "batch_s": 2.062351271000807, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_331", "group": "b2617015b98fa1f9fbf8a4686a65", "answer": "Patrick Hanna", "batch_s": 2.062351271000807, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_189", "group": "18fbd2727f4b7445f4a653cde046", "answer": "Children.", "batch_s": 2.3647904730023583, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1126", "group": "315c3a95e912e114de27ff9f6e4b", "answer": "Apr. 21, 1978", "batch_s": 2.3647904730023583, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_330", "group": "b2617015b98fa1f9fbf8a4686a65", "answer": "SINCLOTURATION", "batch_s": 2.1427205860090908, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_356", "group": "90b543622056875f4a4afb190c7f", "answer": "Stacey Dixon Calahan", "batch_s": 2.1427205860090908, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_160", "group": "35c94f14ae40a342da2e503cc8e5", "answer": "phosphoric acid contains ions that contribute to the tangy taste of", "batch_s": 2.404466912994394, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_493", "group": "e58e0fffa133ab15ea76371bb741", "answer": "Mr Ian Moulesi", "batch_s": 2.404466912994394, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_811", "group": "6aaaabdcca6a80c87498065449e0", "answer": "American Chemistry Council", "batch_s": 1.7154583419905975, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_751", "group": "61e1d197ee3c8c66961234c66265", "answer": "8", "batch_s": 1.7154583419905975, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_853", "group": "a8804aecdb980c27f4ffa0e1b092", "answer": "June 2006", "batch_s": 1.9777383820037358, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1060", "group": "40039ee1b34ba2869185446a8c42", "answer": "Denver Post", "batch_s": 1.9777383820037358, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1180", "group": "7ea8544ca6007d6a642063cb10a6", "answer": "J. L. Mark", "batch_s": 1.7265905469976133, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_642", "group": "3aa6603c2871a6191699717d7c21", "answer": "Reaction to IR Information", "batch_s": 1.7265905469976133, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_453", "group": "546a1f5fc7ff6a21ec254c6b7175", "answer": "Because they are quadrodes.", "batch_s": 1.9924980990035692, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_232", "group": "2a48612cfa47ef25c69592a40772", "answer": "I go cool my throat", "batch_s": 1.9924980990035692, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_471", "group": "26cd73eae651c53c35a565673645", "answer": "August 5", "batch_s": 1.7276973800035194, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_696", "group": "03f16c55a594aef0dc31e8384e40", "answer": "Nordic Fire & Safety Days", "batch_s": 1.7276973800035194, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1169", "group": "07118e68cb468d39509b77c2c607", "answer": "William H. Bowen", "batch_s": 1.758165110994014, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1029", "group": "93b0e0d7cd1d315104e5a17209c3", "answer": "12:15", "batch_s": 1.758165110994014, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_809", "group": "6aaaabdcca6a80c87498065449e0", "answer": "January 28, 2013.", "batch_s": 2.0908641099958913, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_773", "group": "b1c32fea249922948895878bc5a9", "answer": "Spain", "batch_s": 2.0908641099958913, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_635", "group": "28fa2a91c0fee30c36a948c49469", "answer": "In Philadelphia", "batch_s": 2.477499586995691, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_419", "group": "fb270bef29474bf7c9a55af8edf2", "answer": "Plunkett - RCC11 RUPFEL", "batch_s": 2.477499586995691, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_697", "group": "6f4a697a1ad43435a3cc69e807c5", "answer": "kg", "batch_s": 2.57789662500727, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_451", "group": "546a1f5fc7ff6a21ec254c6b7175", "answer": "Raising the pH of male rat urine above 6.5", "batch_s": 2.57789662500727, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_337", "group": "0cf966004e6fbf271467aaaf64d2", "answer": "National Drug Act.", "batch_s": 2.0849439979938325, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1232", "group": "265971ff7de83a8c287a802b49ea", "answer": "$ 9.60", "batch_s": 2.0849439979938325, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_307", "group": "07e8741046947fc628c47577d2d9", "answer": "9", "batch_s": 1.5640557029983029, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_306", "group": "07e8741046947fc628c47577d2d9", "answer": "9", "batch_s": 1.5640557029983029, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_167", "group": "eac9bb2c10f356d7258440b2e5f1", "answer": "Latin America", "batch_s": 2.493156230004388, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_333", "group": "b2617015b98fa1f9fbf8a4686a65", "answer": "July 25, 2013", "batch_s": 2.493156230004388, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_230", "group": "2fe8e71ea6378af8f54ebd74c9f0", "answer": "Personal commitment.", "batch_s": 2.33896944099979, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1046", "group": "a1a8e7a1a194008fbdcffad8d5ad", "answer": "February 8, 1969", "batch_s": 2.33896944099979, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1135", "group": "8ffa24cd563d738f049ea3868a10", "answer": "10 A.M.", "batch_s": 2.0455303530034143, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_673", "group": "61e1d197ee3c8c66961234c66265", "answer": "ARA.", "batch_s": 2.0455303530034143, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1217", "group": "265971ff7de83a8c287a802b49ea", "answer": "President and General Manager", "batch_s": 2.1303366299980553, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_338", "group": "e20065c2630626ec50c1df7e97a9", "answer": "August 16, 1999", "batch_s": 2.1303366299980553, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_251", "group": "1f1f91e42050384cfff49ef25f50", "answer": "SOFT DRINKS AND CAFFEINE", "batch_s": 2.2257923669967568, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_495", "group": "e58e0fffa133ab15ea76371bb741", "answer": "1st October 2009", "batch_s": 2.2257923669967568, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_184", "group": "18fbd2727f4b7445f4a653cde046", "answer": "Bill Wolf, Editor.", "batch_s": 2.1599001709982986, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1146", "group": "315c3a95e912e114de27ff9f6e4b", "answer": "Dr. Allan Pobesr", "batch_s": 2.1599001709982986, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1022", "group": "6537e93b93eb7323f6cd513a52df", "answer": "C. F. DAVAN", "batch_s": 2.167905369991786, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_962", "group": "089a82c73bd918a85e2618319fd0", "answer": "68%", "batch_s": 2.167905369991786, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1073", "group": "02a9c2490ce765c6c0668dd4f2d3", "answer": "JUL 16, 1971", "batch_s": 2.3130296470044414, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_152", "group": "35c94f14ae40a342da2e503cc8e5", "answer": "March 4, 1991", "batch_s": 2.3130296470044414, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_27", "group": "a5e096df9cbbeca4c5dbcf2a2ccd", "answer": "The influence of the test glass (chamber walls)", "batch_s": 2.3787418589927256, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_188", "group": "18fbd2727f4b7445f4a653cde046", "answer": "$3.50 for a child or $2.", "batch_s": 2.3787418589927256, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_197", "group": "a0d8a5d21715e155833009a1f611", "answer": "Atlanta", "batch_s": 2.088150289011537, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1058", "group": "40039ee1b34ba2869185446a8c42", "answer": "THOMAS PARDONSON", "batch_s": 2.088150289011537, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_140", "group": "35c94f14ae40a342da2e503cc8e5", "answer": "Consumer Information Center", "batch_s": 1.8824701810081024, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_281", "group": "1f1f91e42050384cfff49ef25f50", "answer": "Historical Background.", "batch_s": 1.8824701810081024, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_794", "group": "4d9b1234525c571f14df69a91890", "answer": "Disproportionately Analysis Acto doc", "batch_s": 2.079895910996129, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1225", "group": "315c3a95e912e114de27ff9f6e4b", "answer": "Director Public Relations", "batch_s": 2.079895910996129, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1059", "group": "40039ee1b34ba2869185446a8c42", "answer": "Arrested for \"The Great Western\"", "batch_s": 2.1268806949956343, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1170", "group": "07118e68cb468d39509b77c2c607", "answer": "Thursday, Feb. 5, 1976", "batch_s": 2.1268806949956343, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_393", "group": "6038cfbb9f89852aed8b19f0cd35", "answer": "Federal Acquisitions Regulation.", "batch_s": 2.085261376007111, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_469", "group": "26cd73eae651c53c35a565673645", "answer": "August 1, 2002.", "batch_s": 2.085261376007111, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_444", "group": "7d91c5b5431b51068f8a51e3abb9", "answer": "20 April 2006", "batch_s": 2.4658806099905632, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_632", "group": "28fa2a91c0fee30c36a948c49469", "answer": "In Boston", "batch_s": 2.4658806099905632, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_752", "group": "61e1d197ee3c8c66961234c66265", "answer": "20", "batch_s": 2.0610427979991073, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1238", "group": "f7d8ebe1781517bbcc8f55a60d29", "answer": "7/6/71", "batch_s": 2.0610427979991073, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_530", "group": "904748d63c21bb7ac1dd363b709c", "answer": "Patients previously treated with albendam.", "batch_s": 2.089829682998243, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_692", "group": "03f16c55a594aef0dc31e8384e40", "answer": "New York, NY", "batch_s": 2.089829682998243, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_422", "group": "fb270bef29474bf7c9a55af8edf2", "answer": "10/26/93 15", "batch_s": 2.334456718992442, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_168", "group": "eac9bb2c10f356d7258440b2e5f1", "answer": "954 million dollars.", "batch_s": 2.334456718992442, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_250", "group": "1f1f91e42050384cfff49ef25f50", "answer": "SOFT DRINKS AND CAFFEINE", "batch_s": 2.196704513000441, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1133", "group": "8ffa24cd563d738f049ea3868a10", "answer": "$69", "batch_s": 2.196704513000441, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_207", "group": "2a48612cfa47ef25c69592a40772", "answer": "Bottlers, and of course.", "batch_s": 2.246009648006293, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_620", "group": "a9a73b04973d882cbe20b2e41379", "answer": "over 4700 patients", "batch_s": 2.246009648006293, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_391", "group": "6038cfbb9f89852aed8b19f0cd35", "answer": "Vice President, Clinical Research.", "batch_s": 1.9195691019995138, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_224", "group": "e54ab5284fc24b20e4c40555a069", "answer": "Alexander Grant", "batch_s": 1.9195691019995138, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_657", "group": "61e1d197ee3c8c66961234c66265", "answer": "22", "batch_s": 2.3262064139998984, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_341", "group": "e20065c2630626ec50c1df7e97a9", "answer": "TPA - Takeda Pharmaceuticals America, Inc.", "batch_s": 2.3262064139998984, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_229", "group": "2fe8e71ea6378af8f54ebd74c9f0", "answer": "To help help Americans live longer, better and healthier lives.", "batch_s": 2.1939936359995045, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_86", "group": "14641e151bfc4aaae4f9dc994136", "answer": "June 19, 1990", "batch_s": 2.1939936359995045, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_85", "group": "14641e151bfc4aaae4f9dc994136", "answer": "W. E. W. Claflin", "batch_s": 2.0842885169986403, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_852", "group": "a8804aecdb980c27f4ffa0e1b092", "answer": "16", "batch_s": 2.0842885169986403, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_705", "group": "6f4a697a1ad43435a3cc69e807c5", "answer": "Unitless", "batch_s": 2.1288150239997776, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_423", "group": "fb270bef29474bf7c9a55af8edf2", "answer": "FDLR--PLRCC--PELWEL", "batch_s": 2.1288150239997776, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1231", "group": "265971ff7de83a8c287a802b49ea", "answer": "TLC is for temporary labor camps", "batch_s": 1.8742448320117546, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_340", "group": "e20065c2630626ec50c1df7e97a9", "answer": "Dear Alan:", "batch_s": 1.8742448320117546, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_283", "group": "1f1f91e42050384cfff49ef25f50", "answer": "coffee beans, tea leaves, kola nuts, and cocoa", "batch_s": 2.4204842769977404, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_468", "group": "b118ea488b3bf4fff3254d36e45b", "answer": "To supply justification to support maintaining current labeling limitations.", "batch_s": 2.4204842769977404, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_448", "group": "7d91c5b5431b51068f8a51e3abb9", "answer": "Mondira", "batch_s": 2.0743445020052604, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_170", "group": "35c94f14ae40a342da2e503cc8e5", "answer": "Atlanta, Georgia 30301", "batch_s": 2.0743445020052604, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_810", "group": "6aaaabdcca6a80c87498065449e0", "answer": "John Cowden, Ph.D.", "batch_s": 2.535275393005577, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_446", "group": "7d91c5b5431b51068f8a51e3abb9", "answer": "Meeting room 4043", "batch_s": 2.535275393005577, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1123", "group": "f4c4b456e58d1cfe48c104e07e9d", "answer": "8:00 PM", "batch_s": 2.5898851819947595, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_449", "group": "7d91c5b5431b51068f8a51e3abb9", "answer": "May 20", "batch_s": 2.5898851819947595, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_700", "group": "6f4a697a1ad43435a3cc69e807c5", "answer": "1,000", "batch_s": 2.28150959899358, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_450", "group": "546a1f5fc7ff6a21ec254c6b7175", "answer": "Philip Collett.", "batch_s": 2.28150959899358, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_332", "group": "b2617015b98fa1f9fbf8a4686a65", "answer": "3", "batch_s": 2.2430821989983087, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1167", "group": "07118e68cb468d39509b77c2c607", "answer": "Camille J. Stagg.", "batch_s": 2.2430821989983087, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1174", "group": "0f2d3c124dc56c30c48b04566cd9", "answer": "John E. Hedegan", "batch_s": 2.108189709993894, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_467", "group": "b118ea488b3bf4fff3254d36e45b", "answer": "monitoring plan.", "batch_s": 2.108189709993894, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_774", "group": "b1c32fea249922948895878bc5a9", "answer": "Post Marketing Surveillance (PMS)", "batch_s": 2.917981108010281, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_198", "group": "a0d8a5d21715e155833009a1f611", "answer": "Tuesday, January 28, 2014", "batch_s": 2.917981108010281, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1182", "group": "7ea8544ca6007d6a642063cb10a6", "answer": "healthful dieting", "batch_s": 2.5650072330026887, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1018", "group": "6537e93b93eb7323f6cd513a52df", "answer": "Godchaux-Henderson Story.", "batch_s": 2.5650072330026887, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_624", "group": "a9a73b04973d882cbe20b2e41379", "answer": "ACTOS", "batch_s": 1.5914367209916236, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_855", "group": "a8804aecdb980c27f4ffa0e1b092", "answer": "Natural Resources Council", "batch_s": 1.5914367209916236, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1224", "group": "315c3a95e912e114de27ff9f6e4b", "answer": "J. R. O'Connell", "batch_s": 2.3552470750000793, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_264", "group": "182bdb12e8fbee92dfb4d47f1120", "answer": "July 28, 1972", "batch_s": 2.3552470750000793, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_858", "group": "a8804aecdb980c27f4ffa0e1b092", "answer": "National Non-profit Education & Research Council", "batch_s": 2.7157027470093453, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1222", "group": "265971ff7de83a8c287a802b49ea", "answer": "a week late this year (August 29)", "batch_s": 2.7157027470093453, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_466", "group": "b118ea488b3bf4fff3254d36e45b", "answer": "3.", "batch_s": 2.506624984991504, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1039", "group": "4e1ea9a8724b90235e05b2c79254", "answer": "Jim Amos, Superintendent of Kemp Factory.", "batch_s": 2.506624984991504, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_528", "group": "904748d63c21bb7ac1dd363b709c", "answer": "PLAC-TAK0069219", "batch_s": 2.466711019005743, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_1149", "group": "315c3a95e912e114de27ff9f6e4b", "answer": "Kennedy", "batch_s": 2.466711019005743, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_342", "group": "0cf966004e6fbf271467aaaf64d2", "answer": "DISCIPLINE REVIEW LETTER", "batch_s": 2.209761307996814, "batch_n": 2}
+{"arm": "detail_2x2_global", "id": "train_274", "group": "1f1f91e42050384cfff49ef25f50", "answer": "1983", "batch_s": 2.209761307996814, "batch_n": 2}

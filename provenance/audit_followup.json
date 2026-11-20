@@ -1,0 +1,15 @@
+{
+  "unique_scored_questions": 715,
+  "verified_generations": 2860,
+  "new_generations": 2080,
+  "reused": 780,
+  "separate_ocr_questions": 118,
+  "separate_ocr_sources": 59,
+  "code_tasks": 416,
+  "distinct_hidden_inputs_per_task": 64,
+  "paired_comparisons": 52,
+  "same_budget_comparisons": 72,
+  "cal_source_reps": 59,
+  "external_source_pages": 47,
+  "exact_bitmap_overlap": 0
+}

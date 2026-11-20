@@ -1,0 +1,46 @@
+[
+  {
+    "model": "student_fp32",
+    "batch": 1,
+    "runs": 5,
+    "p50_ms_mean": 0.0135096,
+    "p50_ms_sd": 0.0005358016657308938,
+    "p95_ms_mean": 0.03384036999999991,
+    "p95_ms_sd": 0.017062855125849968,
+    "state_dict_bytes_mean": 11933.0,
+    "state_dict_bytes_sd": 0.0
+  },
+  {
+    "model": "student_int8",
+    "batch": 1,
+    "runs": 5,
+    "p50_ms_mean": 0.0450565,
+    "p50_ms_sd": 0.0023834675632363853,
+    "p95_ms_mean": 0.10866720999999988,
+    "p95_ms_sd": 0.04082253446708994,
+    "state_dict_bytes_mean": 6157.0,
+    "state_dict_bytes_sd": 0.0
+  },
+  {
+    "model": "student_fp32",
+    "batch": 32,
+    "runs": 5,
+    "p50_ms_mean": 0.015921300000000003,
+    "p50_ms_sd": 0.0012319158148997038,
+    "p95_ms_mean": 0.03298415,
+    "p95_ms_sd": 0.01613858254111091,
+    "state_dict_bytes_mean": 11933.0,
+    "state_dict_bytes_sd": 0.0
+  },
+  {
+    "model": "student_int8",
+    "batch": 32,
+    "runs": 5,
+    "p50_ms_mean": 0.0453929,
+    "p50_ms_sd": 0.002782844574351932,
+    "p95_ms_mean": 0.0946471099999999,
+    "p95_ms_sd": 0.04508049961534632,
+    "state_dict_bytes_mean": 6157.0,
+    "state_dict_bytes_sd": 0.0
+  }
+]
