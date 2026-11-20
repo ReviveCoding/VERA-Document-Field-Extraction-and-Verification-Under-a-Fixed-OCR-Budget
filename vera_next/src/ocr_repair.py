@@ -6,11 +6,12 @@ from PIL import Image,ImageOps
 from field_linker import train,proposals,features
 from measure import *
 from box_document import metrics
+from tesseract_tsv import read_tsv
 def scan(im,mode,scale):
     t=time.perf_counter()
     if scale!=1:im=im.resize((im.width*scale,im.height*scale),Image.Resampling.LANCZOS)
     im=ImageOps.grayscale(im);buf=io.BytesIO();im.save(buf,format='PNG')
-    raw=subprocess.run(['tesseract','stdin','stdout','-l','eng','--psm',str(mode),'tsv'],input=buf.getvalue(),stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,env={**os.environ,'OMP_THREAD_LIMIT':'1'},check=True).stdout
+    raw=read_tsv(buf.getvalue(),mode,scale)
     words=[];boxes=[];confidence=[]
     for z in csv.DictReader(io.StringIO(raw.decode()),delimiter='\t',quoting=csv.QUOTE_NONE):
         txt=(z['text'] or '').strip()

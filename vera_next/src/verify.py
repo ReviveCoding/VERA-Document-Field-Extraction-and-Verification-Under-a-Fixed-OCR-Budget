@@ -33,9 +33,11 @@ def main():
     for sp,counts in [('dev',[63,77,96]),('test',[72,85,98])]:
         for measure,num in zip([('visual','raw'),('visual','strip'),('incumbent','strip')],counts):
             assert sum(int(z['em']) for z in stage if z['split']==sp and (z['method'],z['format'])==measure)==num
-    routes=rows('routing_cases')
+    routes = defaultdict(list)
+    for row in rows('routing_cases'):
+        routes[row['split'], row['router'], row['budget']].append(row)
     for z in rows('routing_summary'):
-        sub=[r for r in routes if (r['split'],r['router'],r['budget'])==(z['split'],z['router'],z['budget'])]
+        sub = routes[z['split'], z['router'], z['budget']]
         assert len(sub)==int(z['n']);assert sum(int(r['read']) for r in sub)==math.floor(len(sub)*float(z['budget']))
         assert sum(int(r['em']) for r in sub)==int(z['correct'])
     rcs=rows('risk_cases')

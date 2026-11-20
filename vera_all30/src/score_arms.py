@@ -39,14 +39,40 @@ class Table:
     def read(self,i,source,decision):
         raw,conf,sec=self.raw(i,source);a=self.menus[i][source[0]]
         return guard(raw,conf,a['base']) if decision is None else raw if decision else a['base']
-def pre(t,i,source):
-    k,m=source;a=t.menus[i][k];b=a['box'];w,h=t.pages[t.m[i]['page']][:2]
-    l,u,r,v=a['rect'];s=a['base'];p=np.array([min(1,len(s)/50),sum(c.isdigit() for c in s)/max(1,len(s)),(r-l)/w,(v-u)/h,min(1,max(0,a['score'])),float(bool(s)),min(1,len(t.m[i]['q'])/70)])
-    actid=JOINT.index(source);one=np.eye(len(JOINT))[actid]
-    return np.r_[p,one,(one[:,None]*p[:4]).ravel()]
-def post(t,i,source):
-    raw,conf,_=t.raw(i,source);base=t.menus[i][source[0]]['base'];m=source[1]
-    return np.r_[pre(t,i,source),conf/100,float(bool(raw)),min(1,len(raw)/50),min(1,abs(len(raw)-len(base))/30),float(plain(raw)==plain(base)),(conf/100)*np.array([m==r for r in READERS])]
+def pre(t, i, source):
+    location, _ = source
+    choice = t.menus[i][location]
+    width, height = t.pages[t.m[i]['page']][:2]
+    left, top, right, bottom = choice['rect']
+    text = choice['base']
+    action = JOINT.index(source)
+    # Seven shared features, an action indicator, then four interactions per action.
+    features = np.zeros(7 + 5 * len(JOINT))
+    features[:7] = (min(1, len(text) / 50),
+                    sum(c.isdigit() for c in text) / max(1, len(text)),
+                    (right - left) / width, (bottom - top) / height,
+                    min(1, max(0, choice['score'])), float(bool(text)),
+                    min(1, len(t.m[i]['q']) / 70))
+    features[7 + action] = 1
+    start = 7 + len(JOINT) + 4 * action
+    features[start:start + 4] = features[:4]
+    return features
+
+
+def post(t, i, source):
+    raw, confidence, _ = t.raw(i, source)
+    base = t.menus[i][source[0]]['base']
+    shared = pre(t, i, source)
+    start = len(shared)
+    features = np.zeros(start + 5 + len(READERS))
+    features[:start] = shared
+    features[start:start + 5] = (confidence / 100, float(bool(raw)), min(1, len(raw) / 50),
+                                 min(1, abs(len(raw) - len(base)) / 30),
+                                 float(plain(raw) == plain(base)))
+    features[start + 5 + READERS.index(source[1])] = confidence / 100
+    return features
+
+
 def fit(xs,ys):
     if len(set(ys))<2:return float((sum(ys)+1)/(len(ys)+2))
     return make_pipeline(StandardScaler(),LogisticRegression(C=.05,max_iter=400,random_state=31)).fit(np.array(xs),ys)

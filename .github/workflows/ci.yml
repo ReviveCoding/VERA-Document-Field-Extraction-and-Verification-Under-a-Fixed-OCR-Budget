@@ -30,7 +30,17 @@ jobs:
           git ls-files -z -- '*.py' | xargs -0 python -m py_compile
           bash -n vera_all30/run_python.sh
           node --check studies/deployed_ocr/algorithms.js
+      - name: Ensure English Tesseract is installed for native reader parity
+        if: matrix.python == '3.12'
+        run: |
+          if ! command -v tesseract >/dev/null || ! tesseract --list-langs | grep -qx eng; then
+            sudo apt-get update -qq
+            sudo apt-get install -y tesseract-ocr tesseract-ocr-eng
+          fi
       - name: Run regression tests
+        env:
+          OMP_THREAD_LIMIT: "1"
+          VERA_REQUIRE_NATIVE: ${{ matrix.python == '3.12' && '1' || '0' }}
         run: python -m unittest discover -s tests -v
       - name: Verify measurement hashes and replay all three archived audits
         run: python tools/audit.py

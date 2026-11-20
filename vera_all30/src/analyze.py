@@ -1,6 +1,7 @@
 from common import *
 import statistics
 import sqlite3
+from functools import lru_cache
 NBOOT=4000
 def write_csv(path,items):
     with open(path,'w',newline='',encoding='utf-8-sig') as f:
@@ -11,10 +12,23 @@ def grouped(rows):
     for arm in sorted({r['arm'] for r in rows}):
         if (arm,'original') in groups:groups[arm,'FUNSD522']=groups[arm,'original']+groups[arm,'additional']
     return groups
-def bootstrap(vals,groups):
-    unique,idx=np.unique(groups,return_inverse=True);s=np.bincount(idx,weights=vals);n=np.bincount(idx);rng=np.random.default_rng(40631)
-    ii=rng.integers(0,len(n),size=(NBOOT,len(n)))
-    return [float(v) for v in np.quantile(s[ii].sum(1)/n[ii].sum(1),[.025,.975])]
+@lru_cache(maxsize=8)
+def _bootstrap_plan(pages, draws):
+    # Page order determines how field-level differences map back to documents.
+    _, page_index = np.unique(pages, return_inverse=True)
+    page_sizes = np.bincount(page_index)
+    rng = np.random.default_rng(40631)
+    sample = rng.integers(0, len(page_sizes), size=(draws, len(page_sizes)))
+    return page_index, sample, page_sizes[sample].sum(axis=1)
+
+
+def bootstrap(vals, groups):
+    page_index, sample, denominators = _bootstrap_plan(tuple(groups), NBOOT)
+    totals = np.bincount(page_index, weights=vals)
+    means = totals[sample].sum(axis=1) / denominators
+    return np.quantile(means, [.025, .975]).tolist()
+
+
 def contrast(left,right):
     right={r['id']:r for r in right};d=[r['em']-right[r['id']]['em'] for r in left]
     delta=float(np.mean(d));lo,hi=bootstrap(d,[r['page'] for r in left]);di=[r['field_iou']-right[r['id']]['field_iou'] for r in left];ilo,ihi=bootstrap(di,[r['page'] for r in left])
