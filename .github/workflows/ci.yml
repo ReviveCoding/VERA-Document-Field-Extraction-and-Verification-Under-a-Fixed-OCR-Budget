@@ -1,0 +1,56 @@
+name: VERA CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  records:
+    name: Record audits and regression tests (Python ${{ matrix.python }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Check Python, shell and JavaScript syntax
+        run: |
+          git ls-files -z -- '*.py' | xargs -0 python -m py_compile
+          bash -n vera_all30/run_python.sh
+          node --check studies/deployed_ocr/algorithms.js
+      - name: Run regression tests
+        run: python -m unittest discover -s tests -v
+      - name: Verify measurement hashes and replay all three archived audits
+        run: python tools/audit.py
+
+  pilots:
+    name: Pilot integrity tests (CPU)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: studies/pilots/requirements.txt
+      - name: Install the pinned CPU dependencies
+        run: |
+          python -m pip install --only-binary=:all: --index-url https://download.pytorch.org/whl/cpu 'torch==2.10.0'
+          python -m pip install --only-binary=:all: -r studies/pilots/requirements.txt
+      - name: Run pilot integrity tests
+        run: python studies/pilots/src/test_integrity.py

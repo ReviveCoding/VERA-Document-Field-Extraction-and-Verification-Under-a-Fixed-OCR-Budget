@@ -1,5 +1,6 @@
 """Recalculate the released exact-match and localization counts. Python standard library only."""
 import json
+from math import fsum
 from pathlib import Path
 from collections import defaultdict
 
@@ -45,7 +46,7 @@ for part in expected:
             print(" shortlist",name,sum(r["rerank"][name] for r in rs))
 ts=by_group("test")
 for name in ts[0]["controlled"]:
-    print("given proposals",name,sum(r["controlled"][name][0] for r in ts),sum(r["controlled"][name][1] for r in ts)/len(ts))
+    print("given proposals",name,sum(r["controlled"][name][0] for r in ts),fsum(r["controlled"][name][1] for r in ts)/len(ts))
 for name in ts[0]["scan"]:
     print("raw scan",name, [sum(r["scan"][name][i] for r in ts) for i in (1,2,3)])
 print("correct CTC oracle crop",sum(r["reader_oracle"][0] for r in ts))
