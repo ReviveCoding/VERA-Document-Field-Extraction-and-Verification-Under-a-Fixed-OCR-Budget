@@ -7,17 +7,27 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PROVENANCE = ROOT / "provenance"
+# Pin the published inventory as well as the individual files it identifies.
+MEASUREMENT_MANIFEST_SHA256 = "7f464a5e3f6fa1c4e43e9202ce7cbd703b2a764d958b6dab126a70b5264281df"
 
 
-def main():
-    paths = (PROVENANCE / "measurements.sha256").read_text().splitlines()
+def verify_measurements(root, manifest):
+    inventory = manifest.read_text(encoding="utf-8")
+    if hashlib.sha256(inventory.encode("utf-8")).hexdigest() != MEASUREMENT_MANIFEST_SHA256:
+        raise ValueError("Archived measurement inventory checksum mismatch")
+    paths = inventory.splitlines()
     for entry in paths:
         expected, relative = entry.split("  ", 1)
-        path = ROOT / relative
+        path = root / relative
         digest = hashlib.sha256(path.read_bytes()).hexdigest()
         if digest != expected:
             raise ValueError(f"Measurement checksum mismatch: {relative}")
-    print(f"Verified SHA-256 for {len(paths)} archived measurement files.", flush=True)
+    return len(paths)
+
+
+def main():
+    count = verify_measurements(ROOT, PROVENANCE / "measurements.sha256")
+    print(f"Verified SHA-256 for {count} archived measurement files.", flush=True)
 
     for label, script, receipt in (
         ("Primary and full-grid field study", "vera_all30/src/audit_original.py", "audit_primary.json"),
