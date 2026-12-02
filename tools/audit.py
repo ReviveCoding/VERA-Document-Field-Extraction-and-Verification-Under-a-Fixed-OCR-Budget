@@ -19,7 +19,8 @@ def verify_measurements(root, manifest):
     for entry in paths:
         expected, relative = entry.split("  ", 1)
         path = root / relative
-        digest = hashlib.sha256(path.read_bytes()).hexdigest()
+        with path.open("rb") as stream:
+            digest = hashlib.file_digest(stream, "sha256").hexdigest()
         if digest != expected:
             raise ValueError(f"Measurement checksum mismatch: {relative}")
     return len(paths)
