@@ -2,13 +2,27 @@
 import numpy as np
 import pandas as pd
 from measure import *
-def pack(lines,order,word_budget,char_budget):
-    used=0;chars=0;result=[]
-    for j in order:
-        s,ids=lines[j];cost=len(s)+(3 if result else 0);word_count=sum(t!='|' for t in s.split())
-        if not s or used+word_count>word_budget or chars+cost>char_budget:continue
-        result.append(j);used+=word_count;chars+=cost
-    return ' | '.join(lines[j][0] for j in sorted(result))
+def prepare_lines(lines):
+    return [(text, len(text), sum(token != '|' for token in text.split())) for text, _ in lines]
+
+
+def pack_prepared(lines, order, word_budget, char_budget):
+    words = chars = 0
+    selected = []
+    for index in order:
+        text, length, word_count = lines[index]
+        cost = length + (3 if selected else 0)
+        if text and words + word_count <= word_budget and chars + cost <= char_budget:
+            selected.append(index)
+            words += word_count
+            chars += cost
+    return ' | '.join(lines[index][0] for index in sorted(selected))
+
+
+def pack(lines, order, word_budget, char_budget):
+    return pack_prepared(prepare_lines(lines), order, word_budget, char_budget)
+
+
 def main():
     rows=[]
     for sp in ['dev','cal','test','external','annotated']:
@@ -16,10 +30,11 @@ def main():
         for r in inputs(sp):
             i=r['id'];d=ev[i];ctx=r['context'];W=sum(t!='|' for t in ctx.split());C=len(ctx)
             L=[(' '.join(r['ocr'][j] for j in ids),ids) for ids in d['line_ids']]
+            prepared = prepare_lines(L)
             for arm in ['legacy','lex','geometry','learned','fusion','fusion_full']:
                 if arm=='legacy':value=ctx
                 elif arm=='fusion_full':value=d['contexts']['fusion']
-                else:value=pack(L,d['order'][arm],W,C)
+                else:value=pack_prepared(prepared,d['order'][arm],W,C)
                 words=sum(t!='|' for t in value.split());chars=len(value)
                 if arm!='fusion_full':assert words<=W and chars<=C
                 rows.append(dict(split=sp,arm=arm,id=i,group=r['group'],page=r['page'],char_cap=C,word_cap=W,chars=chars,words=words,contains=int(any(support(u,value) for u in g[i]))))
