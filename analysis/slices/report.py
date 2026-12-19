@@ -55,5 +55,5 @@ add(table(ct,['dataset','arm','raw_score','dev_prevalence','dev_sigmoid'],['시�
 '운영 트래픽·수동 심사 정답·서비스 대기열·장기간의 수집 시점·인구통계 라벨은 기록에 없다. 따라서 실제 A/B 효과, 시간에 따른 드리프트, 인구집단 공정성, 금전적 ROI는 추정 범위 밖이다. 이 보고서의 판독 시간은 운영 SLA와 구분한다. 과거 중복 Tesseract 호출 89회의 개별 시간은 없지만 평가 문항별 보존 판독 시간은 있다.',
 '## 재현 자료',
 'ZIP의 data/에는 전체 슬라이스, 비교별 문서 기여, 표본 제외 민감도, 실제 답이 바뀐 96건, 문자 오류율, 신뢰도 구간별 정답률, 선택적 처리, 보정 전후 점수, 승인 손익, 양식 혼합비, 예산별 재계산, 선행 994건 비교를 실었다. 원안 재현 ZIP을 푼 폴더를 첫 번째 인수로 지정해 analyze.py, extend.py 순서로 실행하면 된다. report.py는 생성된 표를 이용해 본문을 구성한다.',
-'[원안 보고서](https://chatgpt.com/library?file_id=libfile_fde3_f-d23eda342d748191834583f14ac36fca_ff6a3d996f2c8191b0fad313f27925d8&account_id=personal) · [선행 배포 OCR 실측](https://chatgpt.com/library?file_id=libfile_fde3_f-ade1ec0be9a0819199973b0af3312528_ff6a3d996f2c8191b0fad313f27925d8&account_id=personal) · [원안 문항별 재현 묶음](https://chatgpt.com/library?file_id=libfile_fde3_f-289aff0ef4908191b659d3e8ca8bf750_ff6a3d996f2c8191b0fad313f27925d8&account_id=personal)')
+'The original report, deployed OCR measurements and item-level reproduction files are held separately. Check the source archive against `provenance/sources.sha256` in the VERA repository.')
 report.write_text('\n\n'.join(txt)+'\n')
