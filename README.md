@@ -40,7 +40,7 @@ The primary audit covers 118 development fields, 522 FUNSD test fields and 287 e
 
 ## Reproducing inference and slice analysis
 
-The record audits operate on stored outputs. To regenerate pixel-based results, use a separate working copy with the original scans, OCR database and fitted weights from the [comprehensive evidence archive](https://chatgpt.com/library?file_id=libfile_fde3_f-b999460f8470819188fe332572f402d8_ff6a3d996f2c8191b0fad313f27925d8&account_id=personal). Its seven component hashes are listed in `provenance/sources.sha256`. For the primary run, extract the original-records component into that working copy and overlay the repository's `vera_all30/src/`, `vera_next/src/` and `vera_all30/run_python.sh` before replay. The original archive also holds the archived source version for comparison.
+The record audits operate on stored outputs. To regenerate pixel-based results, use a separate working copy with the original scans, OCR database and fitted weights from the separately held comprehensive evidence archive. Its seven component hashes are listed in the [source checksum list](provenance/sources.sha256). For the primary run, extract the original-records component into that working copy and overlay the repository's `vera_all30/src/`, `vera_next/src/` and `vera_all30/run_python.sh` before replay. The original archive also holds the archived source version for comparison.
 
 The experiment order and cache restoration procedure are in [the original run instructions](docs/original_run.txt). For the follow-up study see [the follow-up instructions](docs/followup_run_ko.md). Model revisions, weight digests and measured dependency versions are recorded in [source_audit.json](vera_all30/results/source_audit.json) and [runtime.json](vera_all30/results/runtime.json). The CPU launcher uses the active Python environment. Set `VERA_PYTHON` or `VERA_EXTRA_PYTHONPATH` to select another interpreter or dependency directory.
 
@@ -53,4 +53,4 @@ python3 analysis/slices/analyze.py /path/to/extracted-original-records /path/to/
 python3 analysis/slices/extend.py /path/to/extracted-original-records /path/to/new-slice-output
 ```
 
-The [English technical report](https://chatgpt.com/space/page_657baea267588191b5fd40b23364badc) documents model revisions, historical baselines, statistical intervals and limitations.
+The separate English technical report documents model revisions, historical baselines, statistical intervals and limitations.
