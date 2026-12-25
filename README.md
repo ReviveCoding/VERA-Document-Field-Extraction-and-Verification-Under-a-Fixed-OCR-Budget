@@ -54,3 +54,5 @@ python3 analysis/slices/extend.py /path/to/extracted-original-records /path/to/n
 ```
 
 The separate English technical report documents model revisions, historical baselines, statistical intervals and limitations.
+
+[Technical report](TECHNICAL_REPORT.md)
