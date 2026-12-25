@@ -1,0 +1,196 @@
+% Build with pdfLaTeX. All tables and references are embedded.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.92]{helvet}
+\usepackage{courier,geometry,booktabs,tabularx,xcolor,graphicx,hyperref}
+\geometry{top=1.08in,bottom=1.02in,left=1.04in,right=1.04in,headheight=16pt,headsep=23pt,footskip=34pt}
+\definecolor{Ink}{HTML}{162F46}
+\definecolor{Teal}{HTML}{006E68}
+\definecolor{Mist}{HTML}{EDF5F3}
+\definecolor{Muted}{HTML}{455D6A}
+\hypersetup{pdftitle={Finding a field before spending another OCR call},pdfauthor={Jinwoo Bae},colorlinks=true,urlcolor=Teal,linkcolor=Teal,pdfdisplaydoctitle=true}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\renewcommand{\arraystretch}{1.28}
+\setlength{\tabcolsep}{4.5pt}
+\raggedbottom
+\setlength{\emergencystretch}{3em}
+\newcommand{\sub}[1]{\par\medskip{\large\bfseries\sffamily\color{Ink}#1\par}\nobreak}
+\newcommand{\kicker}[1]{{\sffamily\bfseries\small\color{Teal}#1\par}\nobreak}
+\newcommand{\chaptertitle}[2]{\newpage\pdfbookmark[0]{#2}{part\thepage}\kicker{#1}\vspace{1pt}{\raggedright\color{Ink}\sffamily\fontsize{21}{24}\selectfont\bfseries #2\par}\vspace{5pt}}
+\newcommand{\mathline}[1]{\par\begingroup
+\setlength{\fboxsep}{9pt}\sbox0{$\displaystyle #1$}
+\colorbox{Mist}{\makebox[\dimexpr\linewidth-2\fboxsep\relax][c]{\color{Ink}\ifdim\wd0>.92\linewidth\resizebox{.92\linewidth}{!}{\usebox0}\else\usebox0\fi}}\par\endgroup}
+\newcommand{\entry}[2]{\par\noindent\hangindent=2.7em\hangafter=1\makebox[2.7em][l]{\textsf{\bfseries\color{Muted}#1}}#2\par}
+\makeatletter
+\def\ps@research{\def\@oddhead{\hbox to\textwidth{\color{Teal}\rule{15pt}{3pt}\hspace{7pt}\small\sffamily\bfseries RESEARCH\hfill\color{Muted}\footnotesize VERA}}
+\def\@oddfoot{\hbox to\textwidth{\sffamily\footnotesize\color{Muted}Jinwoo Bae\hfill Technical report\quad\textcolor{Teal}{\bfseries\thepage}}}
+\let\@evenhead\@oddhead\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{research}
+\begin{document}
+\color{Ink}
+\linespread{1.075}\selectfont
+
+
+\pdfbookmark[0]{Finding a field before spending another OCR call}{opening}
+
+\kicker{01\quad RESEARCH QUESTION}
+
+{\raggedright\fontsize{25}{28}\selectfont\sffamily\bfseries Finding a field before spending another OCR call\par}
+
+{\small\sffamily Jinwoo Bae\quad\textcolor{Muted}{25 December 2026}\par}
+
+\textcolor{Teal}{\rule{\linewidth}{.9pt}}
+
+VERA asks whether a wrong answer comes from looking in the wrong place or reading the right place incorrectly. Replacing the field locator while holding Tesseract fixed isolates the first mechanism. A separate policy selects a reader before seeing the final labels.
+
+\sub{Main finding}
+
+The geometry arm recovered 59 VRDU fields and lost seven. On FUNSD there were 16 recoveries and 14 losses. A policy that places a premium on preserving a correct field faces different tradeoffs across these form collections.
+
+\sub{Paired field evidence}
+
+The primary audit covers 118 development fields, 522 FUNSD test fields and 287 external fields from 60 VRDU forms. Arm 02 reads a fixed-right crop. Arm 04 uses GeoLayoutLM relations to locate the value. Count a fix only when the baseline was wrong and the alternative was correct. Count a loss for the reverse transition. The exact-match change is fixes minus losses divided by all fields.
+
+\medskip
+
+\par\begingroup\sffamily\footnotesize\setlength{\parskip}{0pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.36\dimexpr\linewidth-18pt\relax}>{\raggedright\arraybackslash}p{0.4\dimexpr\linewidth-18pt\relax}>{\raggedright\arraybackslash}p{0.24\dimexpr\linewidth-18pt\relax}@{}}
+\toprule
+\bfseries\color{Teal} Comparison & \bfseries\color{Teal} Endpoint & \bfseries\color{Teal} Study scope \\
+\midrule
+Fixed-right and relation-guided crops & Field exact match at fixed OCR cost & Two test sets \\
+\bottomrule
+\end{tabular}\par\endgroup
+
+\vfill{\small\sffamily\color{Muted}Source revision\quad\href{https://github.com/ReviveCoding/VERA-Document-Field-Extraction-and-Verification-Under-a-Fixed-OCR-Budget/tree/c15c51ccd4fefbc1ccb6cb8f815ace1004787b83}{\texttt{c15c51ccd4fe}}\hfill Recorded evidence \enspace 2\quad Analysis \enspace 3\quad Audit \enspace 4\par}
+
+\normalsize
+
+\chaptertitle{02\quad EVIDENCE}{Experimental record}
+
+\begingroup 
+
+\sub{Changing the locator}
+
+\par\begingroup\sffamily\footnotesize\setlength{\parskip}{0pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.17\dimexpr\linewidth-36pt\relax}>{\raggedright\arraybackslash}p{0.17\dimexpr\linewidth-36pt\relax}>{\raggedright\arraybackslash}p{0.18\dimexpr\linewidth-36pt\relax}>{\raggedright\arraybackslash}p{0.14\dimexpr\linewidth-36pt\relax}>{\raggedright\arraybackslash}p{0.34\dimexpr\linewidth-36pt\relax}@{}}
+\toprule
+\bfseries\color{Teal} Dataset & \bfseries\color{Teal} Fixed right & \bfseries\color{Teal} GeoLayoutLM & \bfseries\color{Teal} Fixes / losses & \bfseries\color{Teal} Change in points, paired 95\% interval \\
+\midrule
+FUNSD & 87/522 & 89/522 & 16 / 14 & +0.38 [\ensuremath{-}1.76, 2.91] \\
+VRDU & 30/287 & 82/287 & 59 / 7 & +18.12 [12.16, 25.38] \\
+\bottomrule
+\end{tabular}\par\endgroup
+
+The intervals follow the original document-paired comparison. Registration numbers and registrant names account for 44 of the 52 net additional correct fields on VRDU. The small FUNSD difference shows that improvement depends on form structure.
+
+\sub{What the selected policy achieved}
+
+The development-selected reader policy scored 74/522 on FUNSD and 25/287 on VRDU. Both fall below fixed-right. The favorable locator result belongs to a separately specified arm. In the earlier supplied-OCR experiment, the learned geometric linker achieved 115/522 versus 32/522 for directional alignment. That comparison holds candidate text fixed and cannot measure an additional read's value.
+
+\sub{Numerical check}
+
+\mathline{59-7=82-30=52,\qquad16-14=89-87=2}
+
+The paired and marginal calculations agree on both collections. Outside the two largest VRDU field types the net change is eight fields. Without the number of remaining fields this count cannot be converted to a rate.
+
+\endgroup
+
+\chaptertitle{03\quad ANALYSIS}{When does a better locator justify its losses?}
+
+Value a repaired field at one and charge $\lambda$ for replacing an originally correct value with an incorrect one. Unchanged outcomes contribute zero. Keep the same reader and number of admissible calls when interpreting this locator comparison.
+
+\sub{Proposition}
+
+The average net value changes sign at the ratio of fixes to losses when the loss count is positive. The two break-even penalties are about 1.14 and 8.43 respectively.
+
+\mathline{G(\lambda)=\frac{F-\lambda L}{N},\qquad G(\lambda)>0\ \Longleftrightarrow\ \lambda<F/L .}
+
+\textbf{Derivation.} Sum the contribution of each of the four possible exact-match transitions. The two concordant cells vanish. Divide by all scheduled fields, then solve the inequality for $L>0$. With zero losses and at least one fix, every finite penalty leaves the contrast positive. A claim across documents still requires document-level uncertainty.
+
+\sub{Sensitivity to assumptions}
+
+\par\begingroup\sffamily\small\setlength{\parskip}{0pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.34\dimexpr\linewidth-18pt\relax}>{\raggedright\arraybackslash}p{0.32\dimexpr\linewidth-18pt\relax}>{\raggedright\arraybackslash}p{0.34\dimexpr\linewidth-18pt\relax}@{}}
+\toprule
+\bfseries\color{Teal} Loss penalty & \bfseries\color{Teal} FUNSD per 100 & \bfseries\color{Teal} VRDU per 100 \\
+\midrule
+1 & 0.383142 & 18.118467 \\
+1.5 & \ensuremath{-}0.957854 & 16.898955 \\
+2 & \ensuremath{-}2.298851 & 15.679443 \\
+4 & \ensuremath{-}7.662835 & 10.801394 \\
+8 & \ensuremath{-}18.390805 & 1.045296 \\
+9 & \ensuremath{-}21.072797 & \ensuremath{-}1.393728 \\
+\bottomrule
+\end{tabular}\par\endgroup
+
+At twice the loss penalty, the sign differs across datasets. Concentration of recoveries in a few VRDU fields makes the result sensitive to the mix of form types. These weights are hypothetical and leave the recorded exact-match criterion unchanged.
+
+\chaptertitle{04\quad VERIFICATION}{Dependence within a group}
+
+\kicker{Audit unit\quad source document}
+
+Join field IDs inside document IDs and compare the evidence boxes before OCR. Verify fixed read counts and score normalization. Resample complete documents, carrying every field and both reader outcomes together. Check that a selected policy uses only the development record to choose the reader.
+
+\sub{Statistical considerations}
+
+When several observations share the same source, the independent sampling unit can be much larger than a row. For a paired comparison let $S_g$ be the sum of signed differences within group $g$ and $N_g$ the number of eligible rows. The row-weighted target and the equal-group target are
+
+\mathline{\widehat D_r=\frac{\sum_g S_g}{\sum_g N_g},\qquad \widehat D_g=\frac1G\sum_g\frac{S_g}{N_g}.}
+
+The first estimates a change for a typical row. The second gives each source equal influence regardless of its length. When a study specifies one target, the other is a sensitivity analysis. Equal-sized groups make the two estimates coincide.
+
+For a paired cluster bootstrap, sample group identifiers with replacement. Copy all observations of the selected group into both arms with the same multiplicity. Recompute the complete statistic within each draw, including any ratio or class average. A rowwise draw would detach measurements that share circumstances. With only a few independent groups, report individual differences and the result of omitting each group.
+
+\sub{Replay}
+
+Run {\small\texttt{python3 tools/\allowbreak{}audit.py}} to reconcile the 27,170 field-by-condition records, evidence regions and reader calls. Historical arm 03 survives only as aggregates. The measured 03R reconstruction remains a separate arm. The audited November 2026 VERA report describes these comparisons in sections 1 to 3.
+
+\chaptertitle{05\quad SOURCES}{Evidence and references}
+
+\sub{VERA}
+
+{\small\sffamily\color{Muted}The repository links below identify the evidence revision. The additional calculations on pages 2 and 3 use the stated inputs and assumptions.\par}
+
+\begingroup\small\raggedright
+
+\entry{R1}{\href{https://github.com/ReviveCoding/VERA-Document-Field-Extraction-and-Verification-Under-a-Fixed-OCR-Budget/blob/c15c51ccd4fefbc1ccb6cb8f815ace1004787b83/README.md}{Project documentation}}
+
+\entry{R2}{\href{https://github.com/ReviveCoding/VERA-Document-Field-Extraction-and-Verification-Under-a-Fixed-OCR-Budget/blob/c15c51ccd4fefbc1ccb6cb8f815ace1004787b83/analysis/slices/data/paired_contrasts.csv}{analysis/\allowbreak{}slices/\allowbreak{}data/\allowbreak{}paired\_\allowbreak{}contrasts.csv}}
+
+\entry{R3}{\href{https://github.com/ReviveCoding/VERA-Document-Field-Extraction-and-Verification-Under-a-Fixed-OCR-Budget/blob/c15c51ccd4fefbc1ccb6cb8f815ace1004787b83/analysis/slices/data/paired_slices.csv}{analysis/\allowbreak{}slices/\allowbreak{}data/\allowbreak{}paired\_\allowbreak{}slices.csv}}
+
+\entry{R4}{\href{https://github.com/ReviveCoding/VERA-Document-Field-Extraction-and-Verification-Under-a-Fixed-OCR-Budget/blob/c15c51ccd4fefbc1ccb6cb8f815ace1004787b83/provenance/audit_primary.json}{provenance/\allowbreak{}audit\_\allowbreak{}primary.json}}
+
+\entry{R5}{\href{https://github.com/ReviveCoding/VERA-Document-Field-Extraction-and-Verification-Under-a-Fixed-OCR-Budget/blob/c15c51ccd4fefbc1ccb6cb8f815ace1004787b83/tools/audit.py}{tools/\allowbreak{}audit.py}}
+
+\entry{A1}{Jinwoo Bae. VERA. Audited Technical Report, November 2026, sections 1 to 3. Field recovery and verification.}
+
+\endgroup
+
+\sub{Methods and data}
+
+FUNSD and VRDU [M1, M2] define different form collections. GeoLayoutLM [M3] supplies the geometric relations. Matched transitions [M4] identify fixes and losses. The interval calculation must additionally preserve the grouping by document.
+
+\begingroup\small\raggedright
+
+\entry{M1}{\href{https://arxiv.org/abs/1905.13538}{Guillaume Jaume, Hazim Kemal Ekenel, Jean-Philippe Thiran (2019). FUNSD: A Dataset for Form Understanding in Noisy Scanned Documents. arXiv 1905.13538.}}
+
+\entry{M2}{\href{https://arxiv.org/abs/2211.15421}{Zilong Wang et al. (2022). VRDU: A Benchmark for Visually-rich Document Understanding. arXiv 2211.15421.}}
+
+\entry{M3}{\href{https://arxiv.org/abs/2304.10759}{Chuwei Luo et al. (2023). GeoLayoutLM: Geometric Pre-training for Visual Information Extraction. arXiv 2304.10759.}}
+
+\entry{M4}{\href{https://doi.org/10.1007/BF02295996}{Q. McNemar (1947). Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages. Psychometrika. 10.1007/BF02295996}}
+
+\entry{M5}{\href{https://doi.org/10.1214/aos/1176344552}{B. Efron (1979). Bootstrap Methods: Another Look at the Jackknife. Annals of Statistics. 10.1214/aos/1176344552}}
+
+\endgroup
+
+\vfill\textcolor{Teal}{\rule{\linewidth}{.5pt}}
+
+{\small\sffamily\href{https://github.com/ReviveCoding/VERA-Document-Field-Extraction-and-Verification-Under-a-Fixed-OCR-Budget}{ReviveCoding / VERA}\par}
+
+\end{document}
