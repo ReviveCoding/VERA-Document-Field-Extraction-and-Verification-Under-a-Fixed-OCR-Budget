@@ -58,3 +58,9 @@ The separate English technical report documents model revisions, historical base
 ## Technical report
 
 [PDF](TECHNICAL_REPORT.pdf) · [LaTeX source](TECHNICAL_REPORT.tex) · [Short report](TECHNICAL_REPORT.md)
+
+## Pretrained weights and inference
+
+The field models are available for CPU inference on prepared candidates and cropped text lines. The release contains eight rankers, three geometry networks and the CTC reader.
+
+[Download the weights](https://github.com/ReviveCoding/VERA-Document-Field-Extraction-and-Verification-Under-a-Fixed-OCR-Budget/releases/tag/field-weights-v1) · [Run inference and reproduce the checks](WEIGHTS.md) · [Inference code](infer_fields.py)
