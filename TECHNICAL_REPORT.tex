@@ -16,27 +16,33 @@
 \setlength{\tabcolsep}{4.5pt}
 \raggedbottom
 \setlength{\emergencystretch}{3em}
-\newcommand{\sub}[1]{\par\medskip{\large\bfseries\sffamily\color{Ink}#1\par}\nobreak}
+\newcommand{\sub}[1]{\subsection{#1}}
 \newcommand{\kicker}[1]{{\sffamily\bfseries\small\color{Teal}#1\par}\nobreak}
-\newcommand{\chaptertitle}[2]{\newpage\pdfbookmark[0]{#2}{part\thepage}\kicker{#1}\vspace{1pt}{\raggedright\color{Ink}\sffamily\fontsize{21}{24}\selectfont\bfseries #2\par}\vspace{5pt}}
+
 \newcommand{\mathline}[1]{\par\begingroup
 \setlength{\fboxsep}{9pt}\sbox0{$\displaystyle #1$}
 \colorbox{Mist}{\makebox[\dimexpr\linewidth-2\fboxsep\relax][c]{\color{Ink}\ifdim\wd0>.92\linewidth\resizebox{.92\linewidth}{!}{\usebox0}\else\usebox0\fi}}\par\endgroup}
 \newcommand{\entry}[2]{\par\noindent\hangindent=2.7em\hangafter=1\makebox[2.7em][l]{\textsf{\bfseries\color{Muted}#1}}#2\par}
+\setcounter{secnumdepth}{1}
+\clubpenalty=7000\widowpenalty=7000\displaywidowpenalty=7000
 \makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{-2.6ex plus -.6ex minus -.1ex}{.7ex}{\raggedright\color{Ink}\LARGE\sffamily\bfseries}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{0pt}{-1.6ex plus -.2ex}{.2ex}{\raggedright\color{Teal}\large\sffamily\bfseries}}
 \def\ps@research{\def\@oddhead{\hbox to\textwidth{\color{Teal}\rule{15pt}{3pt}\hspace{7pt}\small\sffamily\bfseries RESEARCH\hfill\color{Muted}\footnotesize VERA}}
 \def\@oddfoot{\hbox to\textwidth{\sffamily\footnotesize\color{Muted}Jinwoo Bae\hfill Technical report\quad\textcolor{Teal}{\bfseries\thepage}}}
 \let\@evenhead\@oddhead\let\@evenfoot\@oddfoot}
 \makeatother
 \pagestyle{research}
 \begin{document}
+
+
 \color{Ink}
 \linespread{1.075}\selectfont
 
 
 \pdfbookmark[0]{Finding a field before spending another OCR call}{opening}
 
-\kicker{01\quad RESEARCH QUESTION}
+\kicker{RESEARCH QUESTION}
 
 {\raggedright\fontsize{25}{28}\selectfont\sffamily\bfseries Finding a field before spending another OCR call\par}
 
@@ -46,11 +52,11 @@
 
 VERA asks whether a wrong answer comes from looking in the wrong place or reading the right place incorrectly. Replacing the field locator while holding Tesseract fixed isolates the first mechanism. A separate policy selects a reader before seeing the final labels.
 
-\sub{Main finding}
+\textsf{\bfseries\color{Teal}Principal finding.}\enspace
 
 The geometry arm recovered 59 VRDU fields and lost seven. On FUNSD there were 16 recoveries and 14 losses. A policy that places a premium on preserving a correct field faces different tradeoffs across these form collections.
 
-\sub{Paired field evidence}
+\section{Paired field evidence}
 
 The primary audit covers 118 development fields, 522 FUNSD test fields and 287 external fields from 60 VRDU forms. Arm 02 reads a fixed-right crop. Arm 04 uses GeoLayoutLM relations to locate the value. Count a fix only when the baseline was wrong and the alternative was correct. Count a loss for the reverse transition. The exact-match change is fixes minus losses divided by all fields.
 
@@ -65,11 +71,29 @@ Fixed-right and relation-guided crops & Field exact match at fixed OCR cost & Tw
 \bottomrule
 \end{tabular}\par\endgroup
 
-\vfill{\small\sffamily\color{Muted}Source revision\quad\href{https://github.com/ReviveCoding/VERA-Document-Field-Extraction-and-Verification-Under-a-Fixed-OCR-Budget/tree/c15c51ccd4fefbc1ccb6cb8f815ace1004787b83}{\texttt{c15c51ccd4fe}}\hfill Recorded evidence \enspace 2\quad Analysis \enspace 3\quad Audit \enspace 4\par}
+
 
 \normalsize
 
-\chaptertitle{02\quad EVIDENCE}{Experimental record}
+
+
+\section{The field, document and action as evaluation units}
+
+The field question identifies what to read. The locator chooses the crop and a reader maps it to text. A final decision may accept, reread or refer the value. A field can be answered correctly by a different crop even when the first reader is unchanged. Conversely, a large overlap gain may leave the exact string wrong because of a single character. The paired locator experiment is informative only with the reader, normalization and eligibility rules held fixed.
+
+\subsection{Separating exact-match changes}
+
+Let $L$ mean that a candidate crop satisfies a localization criterion and $Y$ denote exact transcription. For arm $j$ write $p_j=P_j(L)$, $a_j=P_j(Y\mid L)$ and $b_j=P_j(Y\mid L^c)$. Conditioning and adding two common cross-terms gives
+
+\mathline{P_1(Y)-P_0(Y)=(p_1-p_0)(a_0-b_0)+p_1(a_1-a_0)+(1-p_1)(b_1-b_0).}
+
+The first term changes the crop mix at old conditional reading rates. The other terms change reading rates within the two sets. Arm assignment changes which fields satisfy $L$, so these terms describe composition and conditional outcomes. They are not causal effects of moving an individual crop. For that question the same field must be reread on controlled crops.
+
+\subsection{The cost of another observation}
+
+Suppose reading again costs $c$ and an accepted error costs $h$. Conditional on the current evidence let $f$ be the chance of correcting a wrong value and $l$ the chance of corrupting a correct value, both unconditional on the current unknown truth. A second read has positive expected net benefit if $h(f-l)>c$. A confidence score estimating only the current error probability omits both recoverability and the risk of a new failure.
+
+\section{Results for the specified comparison}
 
 \begingroup 
 
@@ -99,7 +123,39 @@ The paired and marginal calculations agree on both collections. Outside the two 
 
 \endgroup
 
-\chaptertitle{03\quad ANALYSIS}{When does a better locator justify its losses?}
+
+
+\section{An additional reader-action comparison}
+
+\par\begingroup\sffamily\footnotesize\setlength{\parskip}{0pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.19\dimexpr\linewidth-63pt\relax}>{\raggedright\arraybackslash}p{0.19\dimexpr\linewidth-63pt\relax}>{\raggedright\arraybackslash}p{0.12\dimexpr\linewidth-63pt\relax}>{\raggedright\arraybackslash}p{0.1\dimexpr\linewidth-63pt\relax}>{\raggedright\arraybackslash}p{0.1\dimexpr\linewidth-63pt\relax}>{\raggedright\arraybackslash}p{0.08\dimexpr\linewidth-63pt\relax}>{\raggedright\arraybackslash}p{0.09\dimexpr\linewidth-63pt\relax}>{\raggedright\arraybackslash}p{0.13\dimexpr\linewidth-63pt\relax}@{}}
+\toprule
+\bfseries\color{Teal} Split & \bfseries\color{Teal} Reference & \bfseries\color{Teal} Cases & \bfseries\color{Teal} Old & \bfseries\color{Teal} New & \bfseries\color{Teal} Fix & \bfseries\color{Teal} Loss & \bfseries\color{Teal} Net pp \\
+\midrule
+gate & baseline02 & 60 & 13 & 15 & 2 & 0 & 3.33 \\
+gate & primary29 & 60 & 15 & 15 & 0 & 0 & 0 \\
+select & baseline02 & 58 & 17 & 19 & 2 & 0 & 3.45 \\
+select & primary29 & 58 & 19 & 19 & 0 & 0 & 0 \\
+additional & baseline02 & 429 & 72 & 66 & 3 & 9 & \ensuremath{-}1.40 \\
+additional & primary29 & 429 & 68 & 66 & 0 & 2 & \ensuremath{-}0.47 \\
+FUNSD522 & baseline02 & 522 & 87 & 79 & 4 & 12 & \ensuremath{-}1.53 \\
+FUNSD522 & primary29 & 522 & 81 & 79 & 0 & 2 & \ensuremath{-}0.38 \\
+original & baseline02 & 93 & 15 & 13 & 1 & 3 & \ensuremath{-}2.15 \\
+original & primary29 & 93 & 13 & 13 & 0 & 0 & 0 \\
+external & baseline02 & 287 & 30 & 25 & 0 & 5 & \ensuremath{-}1.74 \\
+external & primary29 & 287 & 25 & 25 & 0 & 0 & 0 \\
+\bottomrule
+\end{tabular}\par\endgroup
+
+The rows use a separate paired action file. Old and new are exact counts. Net pp is $100(\mathrm{fix}-\mathrm{loss})/n$. The two reference rows within each split reuse the same candidate. Gate and select rows must stay distinct from downstream evaluation. The original 93 and additional 429 rows together make up the 522 FUNSD cases.
+
+Against reference 02 the candidate gains two in the small gate sample and two in selection. On all 522 FUNSD fields it instead repairs four and loses twelve, for a net loss of eight. Against the primary 29 action it loses two on FUNSD and ties on the external 287 fields. This comparison concerns the added action. The earlier relation-guided crop contrast holds the reading policy fixed and has a different result.
+
+\subsection{Document-level uncertainty}
+
+If document $d$ contributes $n_d$ fields and signed exact-match difference $S_d$, the field-weighted estimate is $\sum S_d/\sum n_d$. Draw documents with replacement and reconstruct numerator and denominator together. The mean of $S_d/n_d$ weights documents equally and can change the estimate. A shared page structure can affect several fields together, so treating all 522 indicators as independent would understate uncertainty when errors cluster within a form.
+
+\section{When does a better locator justify its losses?}
 
 Value a repaired field at one and charge $\lambda$ for replacing an originally correct value with an incorrect one. Unchanged outcomes contribute zero. Keep the same reader and number of admissible calls when interpreting this locator comparison.
 
@@ -129,33 +185,109 @@ The average net value changes sign at the ratio of fixes to losses when the loss
 
 At twice the loss penalty, the sign differs across datasets. Concentration of recoveries in a few VRDU fields makes the result sensitive to the mix of form types. These weights are hypothetical and leave the recorded exact-match criterion unchanged.
 
-\chaptertitle{04\quad VERIFICATION}{Dependence within a group}
+
+
+\section{Field recovery across the two document collections}
+
+\subsection{What a field reader observes}
+
+{\small\sffamily\color{Muted}A1, pp. 3, 4\par}\nopagebreak
+
+The input is a page image and a question naming a field. The system must return one value string. It does not receive the correct box in an operational arm. FUNSD uses the original scans. VRDU uses grayscale first pages rendered from the original PDFs at scale min(1.5, 1600 / longest PDF page dimension). Score flat first-page fields having one distinct string. Multiple acceptable boxes for the same value may be retained. Repeated fields, conflicting string values and later pages are excluded.
+
+Tesseract PSM3 produces a shared word-and-coordinate representation. The system finds a question-label anchor, generates word and line-group candidates and scores up to 48 of them using relative direction, distance, overlap, dimensions and text. Global candidate selection can also use ink components. The baseline crop adds 0.6\% of page width at each side and 0.4\% of page height at top and bottom. Arm 02 adds a right margin of twice max(1, round(min(0.70 x crop height, 0.035 x page width))). Coordinates are clipped. The crop is magnified 3 x for a single PSM7 read. If the new text is nonempty and average word confidence is at least 75, return it. Otherwise return the selected candidate's first text.
+
+Use natural annotations, target replacements and neighbor controls. Correct the observed copy probability with page-excluded sensitivity and false-positive rates. BCE for the edit signal has weight 0.16. There were 524 real edit observations and 144 controls.
+
+Exact match (EM) compares full values after lowercasing and collapsing whitespace. ANLS is one minus Levenshtein distance divided by the longer string length, contributing only above 0.5. Character error rate (CER) divides total edits by total reference characters and can exceed one. Box IoU is intersection area divided by union area, taking the largest of the allowed truth-box overlaps. Score the selected field and the actual read crop separately. Brier is mean squared probability error. Ten-bin expected calibration error (ECE) weights the confidence/accuracy difference by bin size.
+
+Let F count baseline errors the alternative corrects and L count baseline successes it loses. The change in EM is 100(F - L)/N pp. Paired intervals use 4,000 resamples of whole documents for the original field study, 5,000 for the supplied-OCR main comparison and 2,000 source resamples in the extended DocVQA work. These intervals condition on fitted models and do not include training-seed uncertainty.
+
+\subsection{Historical and reconstructed controllers}
+
+{\small\sffamily\color{Muted}A1, pp. 5, 6\par}\nopagebreak
+
+Arm 01 uses the base crop. Arm 02 defines the primary operational control. The historical paired controller (03) scored 73/429 in the original record. Its weights and individual predictions were unavailable. The observed reconstruction (03R) trained on 72 paired edits, 432 action supervision records and 1,173 unique training reads. It chose the base crop for all 927 fields. The score register retains this identity distinction.
+
+The historical base and fixed-right scores were 13 and 15 on the first 93, then 70 and 75 on the additional 429. A refit on all original training pages reproduced 13/15 and 69/74. All 93 normalized base strings agreed on the first cohort. After separating development pages, 60/93 strings and 91/93 correctness indicators agreed. Tied totals can conceal changed predictions.
+
+Arm 05 is a gold-coordinate diagnostic. Arms 06/16, 21/26 and 02/27 are equivalent controls in this implementation. Arm 30 is the external test of arm 25. Across all common arms the archive contains 927 x 29 + 287 = 27,170 field/condition rows.
+
+\subsection{Localizing and transcribing a value}
+
+{\small\sffamily\color{Muted}A1, pp. 7, 8\par}\nopagebreak
+
+At fixed-right IoU below 0.5, 21/380 FUNSD fields were correct. With IoU at least 0.5, 66/142 were correct. Even gold location yielded only 180/522 correct PSM7 raw strings on FUNSD. On VRDU, changing PSM7 to PSM6 changed raw correctness from 29 to 28 at fixed-right and from 100 to 134 at gold location. The resulting location-by-reader interaction was +12.20 pp (95\% interval +8.61 to +15.85).
+
+The CTC reader cannot produce at least 72 FUNSD and 12 VRDU references given its time-step limit and alphabet. Of the other 450 FUNSD references it transcribed six correctly. Official TrOCR and PSM7 each got 77/522 raw answers on the fixed-right crop, with 19 unique gains in each direction. Confidence scores from the two readers have different interpretations.
+
+At fixed-right there was at least one correct reader for 99/522 FUNSD and 35/287 VRDU fields. The actual preselector returned 74 and 25. The original joint selector chose one of seven location/reader combinations, then considered fallback. Its retrospective ceiling was 109 and 58 versus actual 81 and 25. The eighth combination added official TrOCR at the global ABC box. It required 809 additional unique regions, 203 batches and 194.2 s of additional batch time. The one-read selector was refitted on the same development splits.
+
+Region Tesseract ran 10,418 times on 10,187 unique page/box/mode combinations. The 231 repeated calls arose during recovery. Individual times survive for 10,329 calls. The missing 89 times concern early duplicate attempts. Every selected evaluation read has a retained crop and attributed measured time. Tesseract times are per call, neural times are allocated from batches, and shared page OCR and relation inference have separate records.
+
+The replay budgets incremental processing after shared page OCR and baseline linking, with document budgets proportional to the number of fields. Features, selection, reading and relation inference are charged. A timeout returns the first answer. VRDU fixed-right scored 30 at 0.5, 1 and 2 seconds per field. Geo scored 26, 43 and 67, then 82 without a deadline. These are replays of measured time. They exclude training and batch waiting and do not estimate online tail latency.
+
+\subsection{Risk estimation before another read}
+
+{\small\sffamily\color{Muted}A1, pp. 10, 11\par}\nopagebreak
+
+The 809 final test fields comprise 522 FUNSD questions and 287 external questions. No duplicate question IDs or empty references were found. Twelve normalized FUNSD question/answer pairs also occurred in training, versus zero external pairs. The externally frozen policy was selected before scoring VRDU. Development tied arms 25 and 29 at 19/58. The fixed order chose arm 25. It lost five external answers and fixed none against arm 02 (-1.74 pp, 95\% interval -3.57 to -0.34).
+
+Fixed hash ordering of unseen-template split SD\_\allowbreak{}0 yielded 36 FARA registration PDFs and 24 ad-buy PDFs. The 60 original documents were verified by blob identity, size and SHA-256. Registration effects exceeded ad-buy effects by 42.21 pp (10,000 document draws stratified by family, 95\% interval +32.54 to +52.46). Holding within-family rates fixed, a registration field share of 0\%, 50\% or 100\% would produce +2.23, +23.34 or +44.44 pp. Registration number and registrant name each remained positive after Holm adjustment across 96 exploratory comparisons (p about 0.016). Broadcast start and end dates and station address together scored 0/62 for both methods.
+
+For one-to five-character values, the aggregate changed 7 to 31 of 51. Registrations changed 4 to 28 of 38 and ad buys remained 3/13. For 16-35 characters, registrations changed 2 to 20 of 38 and ad buys remained 17/57. Geo read just 1/31 external fields of at least 36 characters. Form family and answer length are correlated. Only 62/522 FUNSD fields had more than 250 page words, compared with 250/287 VRDU fields. Jensen-Shannon divergence was 0.490 bits for binned page word counts and 0.024 bits for binned reference lengths.
+
+Of 257 external baseline errors, 233 had zero selected-field overlap with the reference box. Geo had zero overlap on 155 of its 205 errors. Repeated strings can yield exact text away from the true box. At baseline confidence threshold 75, accepted FUNSD reads fixed 28 first answers and lost three. Rejecting other reads missed two fixes and prevented 12 losses. Accepted VRDU reads fixed 11 and lost three, while rejections prevented one loss.
+
+Plain LSTM added five correct FUNSD fields over the unordered MLP with no losses. PHT added to LSTM changed FUNSD by -2 and VRDU by +1, with both intervals spanning zero. Exact duplication left PHT unchanged by construction. Local ABC gained 0.01080 mean FUNSD field IoU against direct regression (95\% interval +0.00610 to +0.01597). String EM changed by +5 fields on FUNSD and -2 on VRDU. Global ABC after reselection changed 71 to 56 on FUNSD and 40 to 33 on VRDU while external mean box IoU improved 0.099 to 0.135. Nine FUNSD 16-35-character values were lost with no fixes. Observation-error correction after target-plus-neighbor replacement changed 63 to 77 on FUNSD with no losses. Thirteen of 14 fixes had at most 15 characters, and natural-label MLP also scored 77. External registrations moved in the opposite direction (22 to 16).
+
+A sigmoid was fitted separately per reader on 118 development fields for this post-hoc calibration analysis. Raw confidence at least 90 selected 107/287 external fields for PSM7, with 27/107 correct. TrOCR selected 171/287, with 21/171 correct. VRDU AUROC was 0.809 and 0.671 respectively. Probability scaling changes the reported risk without changing the chosen answer. Low prevalence can improve Brier even under a constant predictor.
+
+\subsection{Form-level patterns and reader selection}
+
+{\small\sffamily\color{Muted}A1, pp. 12, 13\par}\nopagebreak
+
+Geo won, tied and lost on 35, 22 and three VRDU documents. Equal-field weighting gives +18.12 pp, equal-document weighting +28.88 pp. Leave-one-document-out estimates span +17.25 to +19.07 pp. FUNSD had nine wins, 29 ties and nine losses, and the leave-one-out interval spans -0.20 to +0.83 pp. VRDU ANLS improved 0.133 to 0.346 and CER fell 1.111 to 0.952. On FUNSD ANLS rose 0.318 to 0.336 and CER rose 0.798 to 0.806. CER weights longer strings more and can exceed one with insertions. With a unit reward per fix, the break-even loss penalty before compute cost is 8.43 on VRDU and 1.14 on FUNSD.
+
+The archive contains 128 overlapping groups x 39 paired comparisons = 4,992 rows. Of these, 1,059 had positive EM differences: 391 FUNSD and 668 VRDU. In 362 the pointwise 95\% lower bound exceeded zero. These counts include subgroups of the same documents. Slice intervals used 4,000 paired document resamples, with 6,000 two-sided document sign flips for groups with ten or more documents. Holm adjustment used method, dataset and slicing variable families. Geo versus fixed-right also had 96 exploratory contrasts adjusted together. Pointwise intervals are not simultaneous. There were no operating traffic, longitudinal, demographic or human-review outcomes from which to estimate live A/B effects, fairness, financial return or drift.
+
+The methodological contribution is to measure localization, transcription, answer replacement and cost on the very same fields, with operational decisions frozen before external scoring. The experiments expose differences between candidate availability and selection, between a legible crop and the correct field, and between equal reads and equal elapsed time. GeoLayoutLM and TrOCR are existing models. ABC and PHT are adaptations of earlier work. Broad literature priority or general superiority requires independent corroboration.
+
+\subsection{Earlier supplied-OCR experiments}
+
+{\small\sffamily\color{Muted}A1, pp. 15, 16, 17\par}\nopagebreak
+
+This study used Azure prebuilt-read transcriptions for FUNSD and distributed OCR for VRDU. The scan pairs matched by CRC32 on 199 files. The annotation field name was supplied, with question and answer boxes withheld in automatic conditions. Its normalization used NFKC, uppercasing and whitespace collapse. VRDU used first-page single-value EM. It has a different population from the primary 287-field PDF experiment. This earlier stage reported the official Geo and TrOCR work as pending. Chapter 3 records the later completed official-model comparisons.
+
+The directional rule to geometry boosting comparison changed 32 to 115/522, with 96 fixes and 13 losses (+15.90 pp, 95\% document interval +11.46 to +20.36). Retraining with automatic OCR candidates and character features gave 26 more on development but seven fewer on test (50 fixes, 57 losses). The natural-label model used different negatives and scored 125/522. Against geometry boosting its +1.92 pp interval was -0.34 to +3.92. The 35-answer advantage over an older Tesseract control (90/522) combines changes to fitting, candidates and OCR.
+
+On 110 training documents, 219 target/neighbor pairs yielded 1,095 candidate observations. A gold target copied the injected value in 112/219 positive controls. The negative-control rate was 1/219. Only 26/219 perturbed target candidates responded after excluding baseline and neighbor effects. Replacement contributed 25\% to the natural-label loss. A four-document-fold correction estimated sensitivity and false-positive rates. The 72 earlier pairs lacked verified overlap with these 219 and were kept separate. Restricting training to readable pairs improved supplied-candidate location by two versus natural labels but lost 12 field strings (-2.30 pp, interval -4.53 to -0.16).
+
+PHT used eight observations of ink along the question-to-field path. OCR reranking substitutes word-box occupancy. Plain to PHT reranking changed FUNSD by -0.57 pp (three fixes, six losses, interval -1.81 to +0.64). With supplied candidates, ABC exceeded direct regression by 0.00574 IoU (0.00282 to 0.00845). On automatic candidates the difference was 0.00059 (-0.00103 to +0.00223). The latter yielded 15, 22 and 23 field hits at IoU \textgreater{}=0.5 for unchanged, direct and ABC boxes.
+
+Only 40/522 automatically found question anchors met IoU \textgreater{}=0.5. A candidate with sufficient answer overlap existed for 292. Supplying the right question anchor raised boosting location hits from 15 to 136. The earlier in-house CTC used eight width-three filters, ten units per direction and 57 symbols. Across 14 epochs it sampled 1,700 of 6,148 crops per epoch. Epoch 13 was selected by development CER. With gold boxes it scored 14/522 versus template-nearest 26/522, with 12,870 edits in 13,109 reference characters. With fully automatic location, boosting plus nearest scored 4/522 and plus CTC 2/522. Preselection and joint policies each scored 3/522 and post-read scored 4/522. These earlier policy runs replayed outputs without field timing.
+
+On the supplied-OCR external subset, natural-label boosting got 9/33 ad-buy and 1/102 registration fields correct. The geometric and OCR-retrained models obtained 9/33 and 0/102, and 2/33 and 1/102 respectively. There was an exact candidate for 125/135 external fields, making selection the larger observed bottleneck. The earlier gold-crop Tesseract diagnostic on 429 fields produced 153 single-line and 163 block raw matches, or 137 and 149 after the original replacement rule.
+
+\section{Reproducing the comparison}
 
 \kicker{Audit unit\quad source document}
 
 Join field IDs inside document IDs and compare the evidence boxes before OCR. Verify fixed read counts and score normalization. Resample complete documents, carrying every field and both reader outcomes together. Check that a selected policy uses only the development record to choose the reader.
 
-\sub{Statistical considerations}
-
-When several observations share the same source, the independent sampling unit can be much larger than a row. For a paired comparison let $S_g$ be the sum of signed differences within group $g$ and $N_g$ the number of eligible rows. The row-weighted target and the equal-group target are
-
-\mathline{\widehat D_r=\frac{\sum_g S_g}{\sum_g N_g},\qquad \widehat D_g=\frac1G\sum_g\frac{S_g}{N_g}.}
-
-The first estimates a change for a typical row. The second gives each source equal influence regardless of its length. When a study specifies one target, the other is a sensitivity analysis. Equal-sized groups make the two estimates coincide.
-
-For a paired cluster bootstrap, sample group identifiers with replacement. Copy all observations of the selected group into both arms with the same multiplicity. Recompute the complete statistic within each draw, including any ratio or class average. A rowwise draw would detach measurements that share circumstances. With only a few independent groups, report individual differences and the result of omitting each group.
-
 \sub{Replay}
 
 Run {\small\texttt{python3 tools/\allowbreak{}audit.py}} to reconcile the 27,170 field-by-condition records, evidence regions and reader calls. Historical arm 03 survives only as aggregates. The measured 03R reconstruction remains a separate arm. The audited November 2026 VERA report describes these comparisons in sections 1 to 3.
 
-\chaptertitle{05\quad SOURCES}{Evidence and references}
 
-\sub{VERA}
 
-{\small\sffamily\color{Muted}The repository links below identify the evidence revision. The additional calculations on pages 2 and 3 use the stated inputs and assumptions.\par}
+\section{Study records and references}
+
+\subsection{Source files at the evidence revision}
 
 \begingroup\small\raggedright
+
+
 
 \entry{R1}{\href{https://github.com/ReviveCoding/VERA-Document-Field-Extraction-and-Verification-Under-a-Fixed-OCR-Budget/blob/c15c51ccd4fefbc1ccb6cb8f815ace1004787b83/README.md}{Project documentation}}
 
@@ -167,15 +299,27 @@ Run {\small\texttt{python3 tools/\allowbreak{}audit.py}} to reconcile the 27,170
 
 \entry{R5}{\href{https://github.com/ReviveCoding/VERA-Document-Field-Extraction-and-Verification-Under-a-Fixed-OCR-Budget/blob/c15c51ccd4fefbc1ccb6cb8f815ace1004787b83/tools/audit.py}{tools/\allowbreak{}audit.py}}
 
-\entry{A1}{Jinwoo Bae. VERA. Audited Technical Report, November 2026, sections 1 to 3. Field recovery and verification.}
+
+
+\entry{E1}{\href{https://github.com/ReviveCoding/VERA-Document-Field-Extraction-and-Verification-Under-a-Fixed-OCR-Budget/blob/c15c51ccd4fefbc1ccb6cb8f815ace1004787b83/analysis/positive/joint_full_grid_comparison.csv}{analysis/\allowbreak{}positive/\allowbreak{}joint\_\allowbreak{}full\_\allowbreak{}grid\_\allowbreak{}comparison.csv}}
+
+\entry{A1}{Jinwoo Bae. \emph{VERA. Audited technical report}. Author archive. Page references identify the material adapted in the experimental account.}
 
 \endgroup
 
-\sub{Methods and data}
+\subsection{Methods and data}
+
+
 
 FUNSD and VRDU [M1, M2] define different form collections. GeoLayoutLM [M3] supplies the geometric relations. Matched transitions [M4] identify fixes and losses. The interval calculation must additionally preserve the grouping by document.
 
+
+
+\textsf{\color{Teal}[S1]} An additional OCR action should be valued by the expected cost of the resulting decision, including regressions on correct fields.
+
 \begingroup\small\raggedright
+
+
 
 \entry{M1}{\href{https://arxiv.org/abs/1905.13538}{Guillaume Jaume, Hazim Kemal Ekenel, Jean-Philippe Thiran (2019). FUNSD: A Dataset for Form Understanding in Noisy Scanned Documents. arXiv 1905.13538.}}
 
@@ -187,9 +331,15 @@ FUNSD and VRDU [M1, M2] define different form collections. GeoLayoutLM [M3] supp
 
 \entry{M5}{\href{https://doi.org/10.1214/aos/1176344552}{B. Efron (1979). Bootstrap Methods: Another Look at the Jackknife. Annals of Statistics. 10.1214/aos/1176344552}}
 
+
+
+\entry{S1}{\href{https://www.ijcai.org/Proceedings/01/Papers/133.pdf}{Charles Elkan (2001). The foundations of cost-sensitive learning. IJCAI, 973-978.}}
+
 \endgroup
 
-\vfill\textcolor{Teal}{\rule{\linewidth}{.5pt}}
+\medskip\textcolor{Teal}{\rule{\linewidth}{.5pt}}
+
+
 
 {\small\sffamily\href{https://github.com/ReviveCoding/VERA-Document-Field-Extraction-and-Verification-Under-a-Fixed-OCR-Budget}{ReviveCoding / VERA}\par}
 
